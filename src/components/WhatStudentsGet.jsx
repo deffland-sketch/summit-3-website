@@ -10,8 +10,10 @@ import { ElementTag } from './ElementTag'
  *
  * Sources: 2030 Strategy Source of Truth (Oct 2026); Summit Sierra and Summit 780
  * design blueprints (SY27); SXSW EDU 2026 Expeditions deck. The two-thirds figure is
- * from the Expeditions program FAQ and the source of truth. The 91% and 2,245 figures
- * are from the Sierra 11/9 site visit deck (Nov 2026).
+ * from the Expeditions program FAQ and the source of truth. The 89%, 2,245 and 113 figures
+ * are from the Strategy and 3-Year Priorities source of truth deck (Nov 2026), the
+ * source of truth for every number on the site. The 404, 369 and 203 breakdown is
+ * from the Sierra 11/9 site visit deck.
  */
 
 const arc = [
@@ -25,7 +27,7 @@ const placements = [
   '404 college course enrollments',
   '369 internships and placements',
   '203 industry credentials',
-  '157 in the healthcare pipeline',
+  '113 students in the new healthcare program',
 ]
 
 const keep = [
@@ -77,7 +79,7 @@ export default function WhatStudentsGet() {
           </p>
         </motion.div>
 
-        {/* The three elements, at every school today */}
+        {/* The three pillars, at every school today */}
         <div className="grid lg:grid-cols-3 lg:items-start gap-5 mb-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -93,7 +95,7 @@ export default function WhatStudentsGet() {
               practice and feedback, and discussion and dialogue.
             </p>
             <p className="text-sm text-black/70 leading-relaxed">
-              It is the element that personalizes next, by flexing time around each student.
+              It is the pillar that personalizes next, by flexing time around each student.
             </p>
           </motion.div>
           <motion.div
@@ -117,7 +119,7 @@ export default function WhatStudentsGet() {
             </p>
             <div className="mt-auto pt-5">
               <div className="rounded-lg bg-teal/[0.08] px-4 py-3 flex items-baseline gap-3">
-                <p className="text-3xl font-bold text-teal-ink shrink-0">91%</p>
+                <p className="text-3xl font-bold text-teal-ink shrink-0">89%</p>
                 <p className="text-sm text-black/75 leading-snug">of Summit students trust their mentor</p>
               </div>
             </div>

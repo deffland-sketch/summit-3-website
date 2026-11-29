@@ -25,6 +25,7 @@ const elementStatus = {
   ccl: {
     what: 'Expeditions, internships, college courses, and industry credentials.',
     status: 'Already personal to each student, and still improving',
+    future: 'Over time, a student can leave for an internship when it’s the right opportunity for them, any week of the year.',
   },
 }
 
@@ -65,9 +66,14 @@ export default function NextStep() {
             Excellent, Personalized Learning for Every Student
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Different students need different amounts of different things to learn, and we are
-            building a school model where they get that. Every choice about teaching, learning, time,
-            and resources lines up with what we want students to know, do, and become.
+            Different students need different amounts of different supports, by day, by week, and
+            across the year, and we are building a school model where they get that. Every choice
+            about teaching, learning, time, and resources is intentionally aligned to what we want
+            students to know, do, and become.
+          </p>
+          <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
+            Today, student needs must largely be met within a fixed schedule. In the next model, the
+            schedule is built from each student&rsquo;s needs.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
             Time flexes around each student, starting with the academic core. Educator roles and
@@ -76,14 +82,14 @@ export default function NextStep() {
         </motion.div>
 
 
-        {/* The three elements: all at every school today; the academic core is next */}
+        {/* The three pillars: all at every school today; the academic core is next */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.1 }}
           className="mb-16"
         >
-          <p className="font-bold text-black/80 mb-4">All three elements exist at every Summit school today.</p>
+          <p className="font-bold text-black/80 mb-4">All three pillars exist at every Summit school today.</p>
           <ul className="grid md:grid-cols-3 gap-5">
             {ELEMENT_KEYS.map((k) => {
               const st = elementStatus[k]
@@ -97,6 +103,7 @@ export default function NextStep() {
                   <ElementTag element={k} size="base" />
                   <p className="text-sm md:text-base text-black/70 leading-relaxed mt-2">{st.what}</p>
                   <p className={`mt-4 text-sm font-bold ${st.next ? 'text-indigo' : 'text-black/65'}`}>{st.status}</p>
+                  {st.future && <p className="mt-2 text-sm text-black/70 leading-relaxed">{st.future}</p>}
                 </li>
               )
             })}

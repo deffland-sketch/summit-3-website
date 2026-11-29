@@ -13,9 +13,10 @@ Single-page narrative website for Summit Public Schools' next step (a school mod
   `src/how-it-works.jsx` → `HowItWorks.jsx`, served at `/how-it-works/`)
 - `npm run dev` / `npm run build` / `npm run lint`
 
-## The model: three elements
+## The model: three pillars
 
-The site is organized around three model elements, the one taxonomy and the one color coding:
+The site is organized around three pillars (the visible term, matching the Nov 2026 source of
+truth; code still calls them "elements"), the one taxonomy and the one color coding:
 **Academic Core** (indigo, darkest), **Mentoring** (teal, medium), **Career-Connected Learning**
 (orange, lightest). Lunch is a light neutral gray outside the three, shown in schedules but never
 on a key or legend.
@@ -51,8 +52,10 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
    Student": the school model, the three elements and where each stands (no
    "what good looks like" framework on the site until it is built as part of codifying the model), time by day/week/season (how the academic core flexes) with the Sierra
    "Live now" link, and Learning Experiences in three element columns
-5. **Motivation** (`#purpose-to-motivation`, mint, above Amara's week by choice) — Purpose + Relevance + Competence =
-   Motivation (neutral accents), 69% stat, self-determination theory source line
+5. **Motivation** (`#purpose-to-motivation`, mint, above Amara's week by choice) — "What Gets Students
+   Started, and What Keeps Them Going": Purpose + Relevance = Motivation (relevance built by a
+   personalized academic core), then the three needs (relatedness, competence, guided autonomy),
+   neutral accents, 69% stat, self-determination theory source line
 6. **AWeek** (`#a-week`) — "A Week Built Around Amara", blocks colored by element (Lunch gray, off the key),
    tabbed against a traditional bell schedule
 8. **Sierra** (`#sierra`, peach/10) — first proof point of the evolved Summit model (Cady's framing; never "the first school flexing time"), eyebrow "The first proof point" (the one
@@ -122,7 +125,11 @@ pass there and `-ink` would be wrong.
   action are used verbatim. No em-dashes, no "not X but Y," no deficit framing of educators. Never:
   landed, deliver(ed/able), spine, ship(ping), seat, "accelerat*" for student outcomes, "pathways"
   for groups of schools, or participant counts for the Fall 2025 focus groups.
-- Model terms: "academic core" (never "academic foundations"); "Career-Connected Learning" is the
+- Numbers: the "Summit's Next Step: Strategy and 3-Year Priorities" source of truth deck (Nov 2026)
+  is the source of truth for every number on the site.
+- Use universal language over Summit program terms: "clear next step" (never "Concrete Next Step").
+- Model terms: "pillars" for the three parts of the model in visible copy (never "elements");
+  "academic core" (never "academic foundations"); "Career-Connected Learning" is the
   element and Expeditions is Summit's program within it; "practice and feedback" (never "applied
   practice"); "learning experiences" (never "experience types", never "eight"). Educator roles
   are "flexible enough for educators to specialize in certain capacities", never sized ("one or
