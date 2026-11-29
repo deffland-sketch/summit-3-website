@@ -53,6 +53,11 @@ export default function WhySummit() {
           </p>
         </motion.div>
 
+        {/* Who we are */}
+        <p className="text-center font-bold text-black/70 mb-8">
+          Seven schools &middot; 3,040 students &middot; Grades 6&ndash;12 &middot; California and Washington
+        </p>
+
         {/* Stats: comparison stats with peer contrast */}
         <div className="grid md:grid-cols-2 gap-6 mb-10">
           {/* Salary */}
@@ -137,9 +142,9 @@ export default function WhySummit() {
             transition={{ duration: 0.4, delay: 0.42 }}
             className="text-center p-5"
           >
-            <p className="text-3xl md:text-4xl font-bold text-indigo mb-1">99%</p>
+            <p className="text-3xl md:text-4xl font-bold text-indigo mb-1">98%</p>
             <p className="text-sm text-black/60 font-bold">Four-year college acceptance</p>
-            <p className="text-xs text-black/55 mt-1">Class of 2025</p>
+            <p className="text-xs text-black/55 mt-1">2026</p>
           </motion.div>
         </div>
 

@@ -108,6 +108,9 @@ export default function Close() {
             The tools exist. The team is in place. The track record is real. We're inviting you to
             invest in the proof point the field has been waiting for.
           </p>
+          <p className="text-xl md:text-2xl font-bold">
+            We are preparing students to build the world as it could be.
+          </p>
         </motion.div>
 
         <motion.div

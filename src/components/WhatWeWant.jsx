@@ -61,7 +61,8 @@ export default function WhatWeWant() {
             Every Summit student builds the foundations of a fulfilled life: purposeful work,
             financial independence, strong relationships, community, and health. They leave with
             three things: the academics that open doors, the skills that make a life navigable, and
-            a pathway toward what comes next.
+            a pathway toward what comes next. We measure graduate readiness through the skills,
+            knowledge, and habits students develop and demonstrate.
           </p>
         </motion.div>
 
