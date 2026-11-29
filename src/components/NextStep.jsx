@@ -62,7 +62,7 @@ export default function NextStep() {
           className="max-w-3xl mb-10"
         >
           <h2 id="next-step-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
-            Excellent and Personal Learning for Every Student
+            Excellent, Personalized Learning for Every Student
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
             Different students need different amounts of different things to learn, and we are

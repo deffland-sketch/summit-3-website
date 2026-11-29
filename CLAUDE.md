@@ -47,7 +47,7 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
    Core; A Long-Term Mentor with one-on-one check-ins and the 91% tile; Career-Connected Learning
    through Expeditions with expose/explore/pursue and the 2,245 placements), "2 in 3", Keep and
    Build, sources
-4. **NextStep** (`#next-step`, nav "What's next") — "Excellent and Personal Learning for Every
+4. **NextStep** (`#next-step`, nav "What's next") — "Excellent, Personalized Learning for Every
    Student": the school model, the three elements and where each stands (no
    "what good looks like" framework on the site until it is built as part of codifying the model), time by day/week/season (how the academic core flexes) with the Sierra
    "Live now" link, and Learning Experiences in three element columns
