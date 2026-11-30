@@ -20,8 +20,8 @@ const steps = [
   },
   {
     title: 'Relevance',
-    builtBy: 'Built by a personalized academic core',
-    body: 'A personalized academic core puts academic work next to the experiences that give it meaning. A student headed into a clinical internship gets the biology she needs before she goes, and one back from a design internship gets the geometry it called for.',
+    builtBy: 'Built by personalized deep learning experiences',
+    body: 'Personalized deep learning experiences put academic work next to the experiences that give it meaning. A student headed into a clinical internship gets the biology she needs before she goes, and one back from a design internship gets the geometry it called for.',
   },
   {
     title: 'Motivation',
@@ -67,7 +67,7 @@ export default function Motivation() {
             career-connected learning.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
-            Flexible time carries that purpose into the academic core, so a student&rsquo;s math,
+            Flexible time carries that purpose into deep learning experiences, so a student&rsquo;s math,
             science, reading and writing connect to the pathway they are building. Our focus now is
             competence: making sure every student builds the skills to direct their own learning.
           </p>

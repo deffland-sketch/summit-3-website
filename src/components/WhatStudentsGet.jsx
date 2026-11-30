@@ -3,9 +3,12 @@ import { useRef } from 'react'
 import { ElementTag } from './ElementTag'
 
 /*
- * What Students Get: the model. The three elements every Summit student gets
- * (the academic core, a long-term mentor, and career-connected learning through
- * Expeditions), the 2-in-3 stat, and what the community asked us to keep and build.
+ * Building From the Foundation We Already Have (id what-students-get). Follows the
+ * 11/30 C+ session (deck slides 7 to 9): graduate-level outcomes persist; today every
+ * learning experience falls into one of three buckets (mentoring, career-connected
+ * learning, deep learning experiences); mentoring and career-connected learning are
+ * already personal and powerful; deep learning growth varies; in Summit's Next Step
+ * the buckets go away. Slide 8 starting-point figures stay off the public site.
  * The portrait of a graduate is its own section (WhatWeWant.jsx).
  *
  * Sources: 2030 Strategy Source of Truth (Oct 2026); Summit Sierra and Summit 780
@@ -13,7 +16,8 @@ import { ElementTag } from './ElementTag'
  * from the Expeditions program FAQ and the source of truth. The 89%, 2,245 and 113 figures
  * are from the Strategy and 3-Year Priorities source of truth deck (Nov 2026), the
  * source of truth for every number on the site. The 404, 369 and 203 breakdown is
- * from the Sierra 11/9 site visit deck.
+ * from the Sierra 11/9 site visit deck. The 93%, 83% and results figures are from
+ * slide 7 of the source of truth deck (Nov 2026).
  */
 
 const arc = [
@@ -28,6 +32,21 @@ const placements = [
   '369 internships and placements',
   '203 industry credentials',
   '113 students in the new healthcare program',
+]
+
+// Mentoring today, from slide 7 of the source of truth deck.
+const mentorStats = [
+  { n: '89%', label: 'of students trust their mentor' },
+  { n: '93%', label: 'completed a Personalized Learning Plan meeting' },
+  { n: '83%', label: 'say their mentor helps them plan for life after high school' },
+]
+
+// The results, from slide 7 of the source of truth deck. The 98% four-year
+// acceptance figure lives in Why Summit.
+const results = [
+  { n: '99%', label: 'graduation rate, with 607 graduates' },
+  { n: '92–99%', label: 'college and career readiness across Summit schools, compared with 55.6% for the state' },
+  { n: '193 of 252', label: 'University of California applicants admitted' },
 ]
 
 const keep = [
@@ -60,48 +79,34 @@ export default function WhatStudentsGet() {
           className="max-w-3xl mb-10"
         >
           <h2 id="what-students-get-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5">
-            What Students Get
+            Building From the Foundation We Already Have
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Every Summit student gets three things: the academic core, mentoring, and
-            career-connected learning.
+            Every Summit student works toward the same graduate-level outcomes: knowledge, skills,
+            habits, experiences, and a viable pathway. In Summit&rsquo;s model today, every learning
+            experience falls into one of three buckets: mentoring, career-connected learning, and
+            deep learning experiences.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Mentoring and career-connected learning are already deeply personal to each student.
-            Every Summit student has a mentor from middle school to graduation, takes part in
-            career-connected learning through Expeditions three times a year, and builds a
-            personalized plan for life after high school.
+            Mentoring and career-connected learning are already happening in personalized and
+            powerful ways. Every Summit student has a mentor from middle school to graduation, takes
+            part in career-connected learning through Expeditions three times a year, and builds a
+            viable pathway for life after high school. These experiences help students name what
+            they care about and who they want to become.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
-            That plan is the student&rsquo;s pathway, and it changes as they grow. Before a student
+            That pathway is the student&rsquo;s own, and it changes as they grow. Before a student
             can choose a direction, they have to trust an adult enough to say what they want, and
             they have to try enough real things to know.
           </p>
         </motion.div>
 
-        {/* The three pillars, at every school today */}
+        {/* The three buckets in today's model: two going well, one uneven */}
         <div className="grid lg:grid-cols-3 lg:items-start gap-5 mb-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.5, delay: 0.05 }}
-            className="bg-white rounded-xl border border-black/8 border-t-4 border-t-indigo p-6 flex flex-col"
-          >
-            <ElementTag element="academic" size="xs" className="mb-2" />
-            <h3 className="text-xl font-bold text-indigo mb-1">The Academic Core</h3>
-            <p className="text-sm font-bold italic text-indigo mb-4">College-ready academics at every school</p>
-            <p className="text-sm text-black/70 leading-relaxed mb-3">
-              Math, science, reading and writing, and history, taught through direct instruction,
-              practice and feedback, and discussion and dialogue.
-            </p>
-            <p className="text-sm text-black/70 leading-relaxed">
-              It is the pillar that personalizes next, by flexing time around each student.
-            </p>
-          </motion.div>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={inView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.5, delay: 0.1 }}
             className="bg-white rounded-xl border border-black/8 border-t-4 border-t-teal p-6 flex flex-col"
           >
             <ElementTag element="mentoring" size="xs" className="mb-2" />
@@ -118,17 +123,21 @@ export default function WhatStudentsGet() {
               has known a student for years hears things a new adult never would.
             </p>
             <div className="mt-auto pt-5">
-              <div className="rounded-lg bg-teal/[0.08] px-4 py-3 flex items-baseline gap-3">
-                <p className="text-3xl font-bold text-teal-ink shrink-0">89%</p>
-                <p className="text-sm text-black/75 leading-snug">of Summit students trust their mentor</p>
-              </div>
+              <ul className="rounded-lg bg-teal/[0.08] px-4 py-3 space-y-2">
+                {mentorStats.map((m) => (
+                  <li key={m.n} className="flex items-baseline gap-3">
+                    <p className="text-2xl font-bold text-teal-ink shrink-0 w-14">{m.n}</p>
+                    <p className="text-sm text-black/75 leading-snug">{m.label}</p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </motion.div>
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            transition={{ duration: 0.5, delay: 0.15 }}
             className="bg-white rounded-xl border border-black/8 border-t-4 border-t-orange p-6 flex flex-col"
           >
             <ElementTag element="ccl" size="xs" className="mb-2" />
@@ -174,6 +183,25 @@ export default function WhatStudentsGet() {
               </div>
             </div>
           </motion.div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={inView ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.5, delay: 0.3 }}
+            className="bg-white rounded-xl border border-black/8 border-t-4 border-t-indigo p-6 flex flex-col"
+          >
+            <ElementTag element="academic" size="xs" className="mb-2" />
+            <h3 className="text-xl font-bold text-indigo mb-1">Deep Learning Experiences</h3>
+            <p className="text-sm font-bold italic text-indigo mb-4">College-ready academics for every student</p>
+            <p className="text-sm text-black/70 leading-relaxed mb-3">
+              Reading, writing, math, science, and history, through direct instruction, practice and
+              feedback, and discussion and dialogue.
+            </p>
+            <p className="text-sm text-black/70 leading-relaxed">
+              Students arrive at Summit from very different starting points, and how much they grow
+              while they are here varies. Some students experience extraordinary academic growth. The
+              next step is making that growth consistent for every student.
+            </p>
+          </motion.div>
         </div>
 
         {/* Proof point */}
@@ -187,8 +215,27 @@ export default function WhatStudentsGet() {
           <p className="text-4xl md:text-5xl font-bold text-indigo shrink-0">2 in 3</p>
           <p className="text-sm md:text-base text-black/70 leading-relaxed">
             More than two thirds of Summit students name Expeditions as a top influence on
-            their plan after high school.
+            their pathway after high school.
           </p>
+        </motion.div>
+
+        {/* The results */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
+          transition={{ duration: 0.5 }}
+          className="mb-16"
+        >
+          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-5">The Results</h3>
+          <ul className="grid md:grid-cols-3 gap-5">
+            {results.map((r) => (
+              <li key={r.n} className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/15 p-6">
+                <p className="text-3xl md:text-4xl font-bold text-indigo mb-2">{r.n}</p>
+                <p className="text-sm md:text-base text-black/70 leading-relaxed">{r.label}</p>
+              </li>
+            ))}
+          </ul>
         </motion.div>
 
         {/* What our community told us */}
@@ -229,13 +276,19 @@ export default function WhatStudentsGet() {
           </div>
           <p className="text-base text-black/75 leading-relaxed mt-5 max-w-3xl">
             These signals match what families across the country are asking for, and what employers
-            now expect from graduates. Flexible time brings the same personalization students already
-            get from mentoring and career-connected learning to the academic core.
+            now expect from graduates.
+          </p>
+          <p className="text-base md:text-lg text-black/80 leading-relaxed mt-5 max-w-3xl">
+            In Summit&rsquo;s Next Step, those three buckets go away. Students will still have
+            mentoring, career-connected learning, and deep learning experiences, including reading,
+            writing, and math practice. The model won&rsquo;t be organized or measured by bucket,
+            because there are so many kinds of learning experiences, and every one of them maps to
+            our graduate-level outcomes.
           </p>
         </motion.div>
 
         <p className="text-xs text-black/60 mt-10">
-          Sources: SY26&ndash;27 verified Expeditions roster data; Summit SY25 and SY26 spring student surveys.
+          Sources: SY26&ndash;27 verified Expeditions roster data; Summit SY25 and SY26 spring student surveys; Summit Public Schools 2026 progress data.
         </p>
       </div>
     </section>

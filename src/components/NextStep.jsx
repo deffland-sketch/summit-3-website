@@ -6,7 +6,7 @@ import { LearningExperiences } from './LearningExperiences'
 
 /*
  * The Next Step: the school model, the three model elements (all at every
- * Summit school today; the academic core personalizes next), how
+ * Summit school today; deep learning experiences become as personal as the other two), how
  * time flexes by day, week, and season, and the learning experiences under each
  * element. The "Live now" line points to Sierra (#sierra), the evolved model proof
  * point.
@@ -15,16 +15,16 @@ import { LearningExperiences } from './LearningExperiences'
 const elementStatus = {
   academic: {
     what: 'Math, science, reading and writing, and history.',
-    status: 'Personalizes next, by flexing time around each student',
+    status: 'Becoming more personal as time flexes around each student',
     next: true,
   },
   mentoring: {
     what: 'A long-term mentor and a constant mentor group.',
-    status: 'Already personal to each student, and still improving',
+    status: 'Already personal to each student, and going deeper',
   },
   ccl: {
     what: 'Expeditions, internships, college courses, and industry credentials.',
-    status: 'Already personal to each student, and still improving',
+    status: 'Already personal to each student, and going deeper',
     future: 'Over time, a student can leave for an internship when it’s the right opportunity for them, any week of the year.',
   },
 }
@@ -72,24 +72,27 @@ export default function NextStep() {
             students to know, do, and become.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Today, student needs must largely be met within a fixed schedule. In the next model, the
-            schedule is built from each student&rsquo;s needs.
+            Today, student needs must largely be met within a fixed schedule. In Summit&rsquo;s Next
+            Step, the schedule is an output of each student&rsquo;s needs.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
-            Time flexes around each student, starting with the academic core. Educator roles and
-            technology evolve to support it. For Summit, this is a natural next step.
+            Summit&rsquo;s drive for personalization has been right from the start, and many
+            students already experience it through mentoring and career-connected learning. The next
+            step goes deeper. In deep learning experiences, students get more time and the right support
+            in reading, writing, and math when they need it. Educator roles and technology evolve to
+            support it.
           </p>
         </motion.div>
 
 
-        {/* The three pillars: all at every school today; the academic core is next */}
+        {/* The three experiences: all at every school today */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.1 }}
           className="mb-16"
         >
-          <p className="font-bold text-black/80 mb-4">All three pillars exist at every Summit school today.</p>
+          <p className="font-bold text-black/80 mb-4">All three exist at every Summit school today.</p>
           <ul className="grid md:grid-cols-3 gap-5">
             {ELEMENT_KEYS.map((k) => {
               const st = elementStatus[k]
@@ -121,8 +124,8 @@ export default function NextStep() {
             Time Flexes by Day, by Week, and Across the Year
           </h3>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-6 max-w-3xl">
-            The academic core is personalized by flexing time, so students get different amounts of
-            what they need, when they need it.
+            Flexing time is how deep learning experiences become more personal: students get different
+            amounts of what they need, when they need it.
           </p>
           <ul className="grid md:grid-cols-3 gap-5">
             {timescales.map((t) => (
@@ -134,8 +137,8 @@ export default function NextStep() {
           </ul>
           <p className="text-sm md:text-base text-black/75 leading-relaxed mt-5 max-w-3xl">
             <span className="font-bold text-indigo">Live now:</span> Summit Sierra in Seattle is
-            the first proof point of the evolved Summit model, furthest ahead with a more personalized
-            academic core.{' '}
+            the first proof point of the evolved Summit model, furthest ahead in personalizing
+            deep learning experiences.{' '}
             <a href="#sierra" className="font-bold text-indigo underline underline-offset-2 hover:text-indigo/80">
               See how below.
             </a>
