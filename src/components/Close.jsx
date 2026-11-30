@@ -99,8 +99,8 @@ export default function Close() {
             the data shows students are getting there.
           </p>
           <p className="border-l-4 border-orange pl-5">
-            Every Summit school already brings academic foundations, mentoring, and
-            career-connected learning together, and many students already experience them in
+            Every Summit school already brings mentoring, career-connected learning, and deep
+            learning experiences together, and many students already experience them in
             personal and powerful ways. Summit will prove a school model where every choice about
             teaching, learning, time, and resources is aligned to what students need to know, do,
             and become. Proving it takes investment in time, talent, and technology, and partners

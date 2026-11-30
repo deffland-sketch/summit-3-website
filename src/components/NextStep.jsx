@@ -6,7 +6,7 @@ import { LearningExperiences } from './LearningExperiences'
 
 /*
  * The Next Step: the school model, the three model elements (all at every
- * Summit school today; academic foundations become as personal as the other two), how
+ * Summit school today; deep learning experiences become as personal as the other two), how
  * time flexes by day, week, and season, and the learning experiences under each
  * element. The "Live now" line points to Sierra (#sierra), the evolved model proof
  * point.
@@ -78,7 +78,7 @@ export default function NextStep() {
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
             Summit&rsquo;s drive for personalization has been right from the start, and many
             students already experience it through mentoring and career-connected learning. The next
-            step goes deeper. In academic foundations, students get more time and the right support
+            step goes deeper. In deep learning experiences, students get more time and the right support
             in reading, writing, and math when they need it. Educator roles and technology evolve to
             support it.
           </p>
@@ -124,7 +124,7 @@ export default function NextStep() {
             Time Flexes by Day, by Week, and Across the Year
           </h3>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-6 max-w-3xl">
-            Flexing time is how academic foundations become more personal: students get different
+            Flexing time is how deep learning experiences become more personal: students get different
             amounts of what they need, when they need it.
           </p>
           <ul className="grid md:grid-cols-3 gap-5">
@@ -138,7 +138,7 @@ export default function NextStep() {
           <p className="text-sm md:text-base text-black/75 leading-relaxed mt-5 max-w-3xl">
             <span className="font-bold text-indigo">Live now:</span> Summit Sierra in Seattle is
             the first proof point of the evolved Summit model, furthest ahead in personalizing
-            academic foundations.{' '}
+            deep learning experiences.{' '}
             <a href="#sierra" className="font-bold text-indigo underline underline-offset-2 hover:text-indigo/80">
               See how below.
             </a>

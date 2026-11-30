@@ -17,16 +17,20 @@ Single-page narrative website for Summit Public Schools' next step (Summit will 
 
 The site is organized around three kinds of experiences (code calls them "elements"; visible copy
 says "the three" or names them, never "pillars"), the one taxonomy and the one color coding:
-**Academic Foundations** (indigo, darkest), **Mentoring** (teal, medium), **Career-Connected Learning**
+**Deep Learning** (indigo, darkest; "deep learning experiences" in prose), **Mentoring** (teal, medium), **Career-Connected Learning**
 (orange, lightest). Lunch is a light neutral gray outside the three, shown in schedules but never
 on a key or legend.
 All three exist at every Summit school today; mentoring and career-connected learning already
-flex around each student, and academic foundations become more personal by flexing time.
+flex around each student, and deep learning experiences become more personal by flexing time. Cady (11/30 C+ session):
+these are today's three buckets, and in Summit's Next Step the buckets go away; every learning
+experience maps to the graduate-level outcomes. Only What Students Get carries that turn so far;
+the rest of the site still organizes by the three (color key, NextStep cards, Learning Experiences
+columns, AWeek, WholeSchool, Close) and is flagged for a second pass.
 
 - `src/elements.js` defines each element's label, fill, ink, and Tailwind classes;
   `ElementTag` / `ElementLegend` (`components/ElementTag.jsx`) pair every swatch with its label.
 - `src/learningExperiences.js` lists the learning experiences under each element (with the
-  learning-science notes used on How It Works). Academic Foundations leads with direct instruction,
+  learning-science notes used on How It Works). Deep Learning leads with direct instruction,
   practice and feedback, and discussion and dialogue, the three Sierra flexes first.
 - Color on the site means an element. Accents that are not elements (argument steps,
   outcomes, stats, progressions, UI chrome) use neutral black tints, with indigo kept for
@@ -46,17 +50,19 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
    Viable Pathway), built on the graduate-level outcomes: knowledge, skills, habits, experiences,
    and a viable pathway,
    neutral accents. Kept separate from the model on purpose
-3b. **WhatStudentsGet** (`#what-students-get`) — the model: the three element cards (The Academic
-   Core; A Long-Term Mentor with one-on-one check-ins and the 91% tile; Career-Connected Learning
-   through Expeditions with expose/explore/pursue and the 2,245 placements), "2 in 3", Keep and
-   Build, sources
+3b. **WhatStudentsGet** (`#what-students-get`, nav "Our foundation") — "Building From the Foundation
+   We Already Have" (deck slides 7 to 9): outcomes persist; today's three buckets as cards (A
+   Long-Term Mentor with 89/93/83%; Career-Connected Learning through Expeditions with
+   expose/explore/pursue and the 2,245 placements; Deep Learning Experiences, growth varies, no
+   starting-point numbers on the public site), "2 in 3", The Results (99%, 92–99%, 193 of 252),
+   Keep and Build, then the turn: in Summit's Next Step the buckets go away
 4. **NextStep** (`#next-step`, nav "What's next") — "Excellent, Personalized Learning for Every
    Student": the school model, the three elements and where each stands (no
-   "what good looks like" framework on the site until it is built as part of codifying the model), time by day/week/season (how academic foundations flex) with the Sierra
+   "what good looks like" framework on the site until it is built as part of codifying the model), time by day/week/season (how deep learning experiences flex) with the Sierra
    "Live now" link, and Learning Experiences in three element columns
 5. **Motivation** (`#purpose-to-motivation`, mint, above Amara's week by choice) — "What Gets Students
    Started, and What Keeps Them Going": Purpose + Relevance = Motivation (relevance built by a
-   personalized academic foundations), then the three needs (relatedness, competence, guided autonomy),
+   personalized deep learning experiences), then the three needs (relatedness, competence, guided autonomy),
    neutral accents, 69% stat, self-determination theory source line
 6. **AWeek** (`#a-week`) — "A Week Built Around Amara", blocks colored by element (Lunch gray, off the key),
    tabbed against a traditional bell schedule
@@ -91,7 +97,7 @@ Defined **twice, intentionally**, and must be kept in sync:
 
 | Token | Hex | Use |
 | --- | --- | --- |
-| Indigo | `#4b4b96` | Academic Foundations; also headings, links, buttons |
+| Indigo | `#4b4b96` | Deep Learning; also headings, links, buttons |
 | Teal | `#508278` | Mentoring |
 | Orange | `#f6aa40` | Career-Connected Learning (and the Close CTA button) |
 | Peach | `#ffd2b4` | soft backgrounds |
@@ -138,8 +144,9 @@ pass there and `-ink` would be wrong.
   is the source of truth for every number on the site.
 - Use universal language over Summit program terms. The graduate outcome is "a viable pathway"
   (never "Concrete Next Step"); Sierra's own measures may still say "a clear next step".
-- Model terms: never "pillars" or "elements" in visible copy; "academic foundations" (Nov 30
-  2026 decision, retiring "academic core"); "Career-Connected Learning" is the
+- Model terms: never "pillars" or "elements" in visible copy; "deep learning experiences" (Cady's
+  term at the Nov 30 2026 C+ session, retiring "academic core" and "academic foundations");
+  "buckets" for the three in today's model; "Career-Connected Learning" is the
   element and Expeditions is Summit's program within it; "practice and feedback" (never "applied
   practice"); "learning experiences" (never "experience types", never "eight"). Educator roles
   are "flexible enough for educators to specialize in certain capacities", never sized ("one or

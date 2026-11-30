@@ -22,7 +22,7 @@ export function LearningExperiences() {
         <p className="text-base md:text-lg text-black/80 leading-relaxed">
           Under each of the three sit a few learning experiences, in the mix each student needs that
           week. Some learning experiences show up in more than one: independent work happens in
-          academic foundations and in Expedition projects, and a partner expert can teach a lesson
+          deep learning experiences and in Expedition projects, and a partner expert can teach a lesson
           during an internship.
         </p>
       </motion.div>
