@@ -20,10 +20,10 @@ export function LearningExperiences() {
       >
         <h3 className="text-xl md:text-2xl font-bold text-indigo mb-3">Learning Experiences</h3>
         <p className="text-base md:text-lg text-black/80 leading-relaxed">
-          Under each pillar sit a few learning experiences, in the mix each student needs that week.
-          Some learning experiences show up in more than one pillar: independent work happens in the
-          academic core and in Expedition projects, and a partner expert can teach a lesson during an
-          internship.
+          Under each of the three sit a few learning experiences, in the mix each student needs that
+          week. Some learning experiences show up in more than one: independent work happens in
+          academic foundations and in Expedition projects, and a partner expert can teach a lesson
+          during an internship.
         </p>
       </motion.div>
 

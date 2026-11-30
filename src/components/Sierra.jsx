@@ -124,26 +124,26 @@ export default function Sierra() {
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
             Summit Sierra in Seattle is the first proof point of the evolved Summit model, furthest
-            ahead with a more personalized academic core. Sierra&rsquo;s design team of teachers and students chose this model together, and
+            ahead in personalizing academic foundations. Sierra&rsquo;s design team of teachers and students chose this model together, and
             they are building it on a strong foundation.
           </p>
         </motion.div>
 
-        {/* 1. Three learning experiences in the academic core */}
+        {/* 1. Three learning experiences in academic foundations */}
         <Sub className="mb-16">
           <div className="grid lg:grid-cols-[2fr_3fr] gap-8 lg:gap-12 items-start">
             <div>
               <h3 className="text-xl md:text-2xl font-bold text-indigo mb-3">
-                Starting With Three Learning Experiences in the Academic Core
+                Starting With Three Learning Experiences in Academic Foundations
               </h3>
               <p className="text-base text-black/80 leading-relaxed">
-                Sierra is starting with three in the academic core: direct instruction, practice and feedback, and discussion and dialogue.
+                Sierra is starting with three in academic foundations: direct instruction, practice and feedback, and discussion and dialogue.
                 Every student gets all three. What flexes is how much of each.
               </p>
             </div>
             <figure className="bg-white rounded-xl border border-black/8 p-5 md:p-6">
               <figcaption className="text-sm font-bold text-black/70 mb-3">
-                Illustrative: one week in the academic core
+                Illustrative: one week in academic foundations
               </figcaption>
               <ul className="flex flex-wrap gap-x-4 gap-y-1 mb-4" aria-label="Legend">
                 {types.map((t) => (

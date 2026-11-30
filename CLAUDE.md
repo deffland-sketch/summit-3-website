@@ -1,6 +1,6 @@
 # Summit's Next Step Website
 
-Single-page narrative website for Summit Public Schools' next step (a school model where every learning experience is excellent and personal, with time flexing around each student, starting with the academic core) — a pitch/concept note for funders and partners.
+Single-page narrative website for Summit Public Schools' next step (Summit will prove a school model where every student gets what they need, when they need it), a pitch and concept note for funders and partners.
 
 **Naming:** the public name is "Summit's Next Step" (nav logo, page title, Hero). Never use "Summit 3.0" in rendered copy; the CEO prefers it retired. Where a sentence needs a subject, describe the model plainly ("flexible time", "Summit's school model"). Internal source documents keep their own titles (e.g. "How Summit 3.0 Works") in code comments.
 
@@ -13,20 +13,20 @@ Single-page narrative website for Summit Public Schools' next step (a school mod
   `src/how-it-works.jsx` → `HowItWorks.jsx`, served at `/how-it-works/`)
 - `npm run dev` / `npm run build` / `npm run lint`
 
-## The model: three pillars
+## The model: three kinds of experiences
 
-The site is organized around three pillars (the visible term, matching the Nov 2026 source of
-truth; code still calls them "elements"), the one taxonomy and the one color coding:
-**Academic Core** (indigo, darkest), **Mentoring** (teal, medium), **Career-Connected Learning**
+The site is organized around three kinds of experiences (code calls them "elements"; visible copy
+says "the three" or names them, never "pillars"), the one taxonomy and the one color coding:
+**Academic Foundations** (indigo, darkest), **Mentoring** (teal, medium), **Career-Connected Learning**
 (orange, lightest). Lunch is a light neutral gray outside the three, shown in schedules but never
 on a key or legend.
 All three exist at every Summit school today; mentoring and career-connected learning already
-flex around each student, and the academic core personalizes next by flexing time.
+flex around each student, and academic foundations become more personal by flexing time.
 
 - `src/elements.js` defines each element's label, fill, ink, and Tailwind classes;
   `ElementTag` / `ElementLegend` (`components/ElementTag.jsx`) pair every swatch with its label.
 - `src/learningExperiences.js` lists the learning experiences under each element (with the
-  learning-science notes used on How It Works). Academic Core leads with direct instruction,
+  learning-science notes used on How It Works). Academic Foundations leads with direct instruction,
   practice and feedback, and discussion and dialogue, the three Sierra flexes first.
 - Color on the site means an element. Accents that are not elements (argument steps,
   outcomes, stats, progressions, UI chrome) use neutral black tints, with indigo kept for
@@ -42,7 +42,9 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
    Community · Health, neutral dots), strategy subhead ("Every student gets what they need, when they need it."), earnings line, stats, quote
 2. **WhyChange** (`#why-change`) — the concern, the 150-years time argument, constraint cards, Gallup stat
 3. **WhatWeWant** (`#what-we-want`, mint) — "What We Want for Every Student": the portrait of a
-   graduate (College-Ready Academic Core, Durable Skills, A Pathway and a Clear Next Step),
+   graduate (Knowledge That Opens Doors, Skills and Habits for Thriving in Life, Experiences and a
+   Viable Pathway), built on the graduate-level outcomes: knowledge, skills, habits, experiences,
+   and a viable pathway,
    neutral accents. Kept separate from the model on purpose
 3b. **WhatStudentsGet** (`#what-students-get`) — the model: the three element cards (The Academic
    Core; A Long-Term Mentor with one-on-one check-ins and the 91% tile; Career-Connected Learning
@@ -50,17 +52,17 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
    Build, sources
 4. **NextStep** (`#next-step`, nav "What's next") — "Excellent, Personalized Learning for Every
    Student": the school model, the three elements and where each stands (no
-   "what good looks like" framework on the site until it is built as part of codifying the model), time by day/week/season (how the academic core flexes) with the Sierra
+   "what good looks like" framework on the site until it is built as part of codifying the model), time by day/week/season (how academic foundations flex) with the Sierra
    "Live now" link, and Learning Experiences in three element columns
 5. **Motivation** (`#purpose-to-motivation`, mint, above Amara's week by choice) — "What Gets Students
    Started, and What Keeps Them Going": Purpose + Relevance = Motivation (relevance built by a
-   personalized academic core), then the three needs (relatedness, competence, guided autonomy),
+   personalized academic foundations), then the three needs (relatedness, competence, guided autonomy),
    neutral accents, 69% stat, self-determination theory source line
 6. **AWeek** (`#a-week`) — "A Week Built Around Amara", blocks colored by element (Lunch gray, off the key),
    tabbed against a traditional bell schedule
 8. **Sierra** (`#sierra`, peach/10) — first proof point of the evolved Summit model (Cady's framing; never "the first school flexing time"), eyebrow "The first proof point" (the one
    exception to the no-eyebrow rule); three academic-core learning experiences in indigo shades
-9. **WhySummit** (`#why-summit`) — the 2030 sentence ("Summit will prove a school model where
+9. **WhySummit** (`#why-summit`) — the strategy sentence ("Summit will prove a school model where
    every student gets what they need, when they need it, to attain economic empowerment and
    lead a fulfilled life."), "prove," why now, outcome stats, track record
 10. **Close** (`#invitation`) — North Star headline, the three-elements investment line, CTA, "Get in touch" email link, bios
@@ -89,7 +91,7 @@ Defined **twice, intentionally**, and must be kept in sync:
 
 | Token | Hex | Use |
 | --- | --- | --- |
-| Indigo | `#4b4b96` | Academic Core; also headings, links, buttons |
+| Indigo | `#4b4b96` | Academic Foundations; also headings, links, buttons |
 | Teal | `#508278` | Mentoring |
 | Orange | `#f6aa40` | Career-Connected Learning (and the Close CTA button) |
 | Peach | `#ffd2b4` | soft backgrounds |
@@ -125,11 +127,19 @@ pass there and `-ink` would be wrong.
   action are used verbatim. No em-dashes, no "not X but Y," no deficit framing of educators. Never:
   landed, deliver(ed/able), spine, ship(ping), seat, "accelerat*" for student outcomes, "pathways"
   for groups of schools, or participant counts for the Fall 2025 focus groups.
+- Hero subline and Close come from strategy slide 4: "Summit will prove a school model where every
+  student gets what they need, when they need it," with its three phrases (a school model; every
+  student, at every school, from wherever they start; different amounts of different supports, by
+  day, by week, and across the year). Never "2030" in rendered copy; say "Summit's Next Step."
+- Personalization is reclaimed: Summit's drive for personalization was right from the start, many
+  students already feel it, and the next step goes deeper. The internal organizational priorities
+  (align, run and improve, build systems) never appear on the site.
 - Numbers: the "Summit's Next Step: Strategy and 3-Year Priorities" source of truth deck (Nov 2026)
   is the source of truth for every number on the site.
-- Use universal language over Summit program terms: "clear next step" (never "Concrete Next Step").
-- Model terms: "pillars" for the three parts of the model in visible copy (never "elements");
-  "academic core" (never "academic foundations"); "Career-Connected Learning" is the
+- Use universal language over Summit program terms. The graduate outcome is "a viable pathway"
+  (never "Concrete Next Step"); Sierra's own measures may still say "a clear next step".
+- Model terms: never "pillars" or "elements" in visible copy; "academic foundations" (Nov 30
+  2026 decision, retiring "academic core"); "Career-Connected Learning" is the
   element and Expeditions is Summit's program within it; "practice and feedback" (never "applied
   practice"); "learning experiences" (never "experience types", never "eight"). Educator roles
   are "flexible enough for educators to specialize in certain capacities", never sized ("one or

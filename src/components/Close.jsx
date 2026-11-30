@@ -12,7 +12,7 @@ const founders = [
     name: 'Cady Ching',
     role: 'Chief Executive Officer',
     photo: null,
-    bio: 'Leads Summit Public Schools and the work toward its 2030 ambition. Brings deep operating experience across public school networks and a long track record of moving systems toward what students actually need.',
+    bio: 'Leads Summit Public Schools and the work of Summit’s Next Step. Brings deep operating experience across public school networks and a long track record of moving systems toward what students actually need.',
   },
   {
     name: 'Dan Effland',
@@ -99,10 +99,12 @@ export default function Close() {
             the data shows students are getting there.
           </p>
           <p className="border-l-4 border-orange pl-5">
-            Every Summit school already has the academic core, mentoring, and career-connected
-            learning. Running that model with excellence at every school, and personalizing it,
-            starting with the academic core, is the next step, and it takes investment.
-            Building the proof point that can move the system takes partners willing to fund it.
+            Every Summit school already brings academic foundations, mentoring, and
+            career-connected learning together, and many students already experience them in
+            personal and powerful ways. Summit will prove a school model where every choice about
+            teaching, learning, time, and resources is aligned to what students need to know, do,
+            and become. Proving it takes investment in time, talent, and technology, and partners
+            willing to fund the proof point that can move the system.
           </p>
           <p className="font-bold">
             The tools exist. The team is in place. The track record is real. We're inviting you to

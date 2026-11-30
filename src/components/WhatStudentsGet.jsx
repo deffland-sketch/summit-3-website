@@ -63,23 +63,24 @@ export default function WhatStudentsGet() {
             What Students Get
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Every Summit student gets three things: the academic core, mentoring, and
-            career-connected learning.
+            Every Summit student has three kinds of experiences today: academic foundations,
+            mentoring, and career-connected learning. Many more learning experiences fit inside and
+            across them, and every one maps to our graduate-level outcomes.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
             Mentoring and career-connected learning are already deeply personal to each student.
             Every Summit student has a mentor from middle school to graduation, takes part in
-            career-connected learning through Expeditions three times a year, and builds a
-            personalized plan for life after high school.
+            career-connected learning through Expeditions three times a year, and builds a viable
+            pathway for life after high school.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
-            That plan is the student&rsquo;s pathway, and it changes as they grow. Before a student
+            That pathway is the student&rsquo;s own, and it changes as they grow. Before a student
             can choose a direction, they have to trust an adult enough to say what they want, and
             they have to try enough real things to know.
           </p>
         </motion.div>
 
-        {/* The three pillars, at every school today */}
+        {/* The three experiences, at every school today */}
         <div className="grid lg:grid-cols-3 lg:items-start gap-5 mb-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -88,14 +89,14 @@ export default function WhatStudentsGet() {
             className="bg-white rounded-xl border border-black/8 border-t-4 border-t-indigo p-6 flex flex-col"
           >
             <ElementTag element="academic" size="xs" className="mb-2" />
-            <h3 className="text-xl font-bold text-indigo mb-1">The Academic Core</h3>
+            <h3 className="text-xl font-bold text-indigo mb-1">Academic Foundations</h3>
             <p className="text-sm font-bold italic text-indigo mb-4">College-ready academics at every school</p>
             <p className="text-sm text-black/70 leading-relaxed mb-3">
               Math, science, reading and writing, and history, taught through direct instruction,
               practice and feedback, and discussion and dialogue.
             </p>
             <p className="text-sm text-black/70 leading-relaxed">
-              It is the pillar that personalizes next, by flexing time around each student.
+              Flexing time around each student makes academic foundations as personal as mentoring and career-connected learning.
             </p>
           </motion.div>
           <motion.div
@@ -230,7 +231,7 @@ export default function WhatStudentsGet() {
           <p className="text-base text-black/75 leading-relaxed mt-5 max-w-3xl">
             These signals match what families across the country are asking for, and what employers
             now expect from graduates. Flexible time brings the same personalization students already
-            get from mentoring and career-connected learning to the academic core.
+            get from mentoring and career-connected learning to academic foundations.
           </p>
         </motion.div>
 

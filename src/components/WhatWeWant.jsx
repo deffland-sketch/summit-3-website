@@ -9,23 +9,23 @@ import { useRef } from 'react'
 
 const outcomes = [
   {
-    title: 'College-Ready Academic Core',
+    title: 'Knowledge That Opens Doors',
     subtitle: 'Understanding the world through math, science, history, and language.',
     body: 'Reading and writing with depth. Mathematical reasoning. Scientific inquiry. Civic and historical understanding. The disciplinary knowledge and ways of thinking that prepare students for college, careers, and a life of continued learning.',
     top: 'border-black/15',
     accent: 'text-black/65',
   },
   {
-    title: 'Durable Skills for Thriving in Life',
-    subtitle: 'The transferable capacities that make knowledge usable and life navigable.',
+    title: 'Skills and Habits for Thriving in Life',
+    subtitle: 'The capacities and habits that make knowledge usable and life navigable.',
     body: 'Communication, collaboration, problem-solving, and critical thinking. Self-direction, curiosity, resilience, agency, and interpersonal awareness. Digital and AI fluency: working with the tools that increasingly shape every field and every life.',
     top: 'border-black/15',
     accent: 'text-black/65',
   },
   {
-    title: 'A Pathway and a Clear Next Step',
-    subtitle: 'Direction for life after high school, and a real first step toward it.',
-    body: 'Every student leaves with a pathway, their own plan for the life they want, and a clear next step they are ready to take: college, a credential, a first job, or a high-growth career, with the ability to support themselves along the way. The pathway grows out of years of mentoring and career-connected learning through Expeditions, so students can explain why it fits them.',
+    title: 'Experiences and a Viable Pathway',
+    subtitle: 'Real experiences that build direction, and a pathway toward the life a student wants.',
+    body: 'Every student leaves with a viable pathway, their own plan for the life they want, built from real experiences: years of mentoring and career-connected learning through Expeditions, so students can explain why it fits them. The first step on it is one they are ready to take: college, a credential, a first job, or a high-growth career, with the ability to support themselves along the way.',
     note: 'Economic empowerment means a strong first job or credential, earnings that support independence, and real options.',
     top: 'border-black/15',
     accent: 'text-black/65',
@@ -58,11 +58,10 @@ export default function WhatWeWant() {
             What We Want for Every Student
           </h2>
           <p className="text-lg text-black/70 max-w-3xl mx-auto leading-relaxed">
-            Every Summit student builds the foundations of a fulfilled life: purposeful work,
-            financial independence, strong relationships, community, and health. They leave with
-            three things: the academics that open doors, the skills that make a life navigable, and
-            a pathway toward what comes next. We measure graduate readiness through the skills,
-            knowledge, and habits students develop and demonstrate.
+            Every Summit student works toward a fulfilled life: purposeful work, financial
+            independence, strong relationships, community, and health. What persists at Summit is
+            our graduate-level outcomes. Every student leaves with knowledge, skills, habits,
+            experiences, and a viable pathway, and every learning experience at Summit maps to them.
           </p>
         </motion.div>
 

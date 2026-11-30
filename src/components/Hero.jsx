@@ -50,7 +50,7 @@ export default function Hero() {
               className="text-lg md:text-xl text-black leading-relaxed mb-6"
             >
               <span className="block font-bold text-indigo mb-2">Every student gets what they need, when they need it.</span>
-              Summit’s next step is a school model where every learning experience is excellent and personal to each student. Time flexes around each student, starting with the academic core.
+              Summit will prove a school model where every student, at every school, from wherever they start, gets different amounts of different supports, by day, by week, and across the year.
             </motion.p>
 
 
