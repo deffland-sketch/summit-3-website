@@ -3,7 +3,7 @@ import { useRef } from 'react'
 import { LearningExperiences } from './LearningExperiences'
 
 /*
- * Made Precise: the second half of the framework. Same outcomes and a strong
+ * A School That Adapts to Every Student (nav "How it adapts"): the second half of the framework. Same outcomes and a strong
  * foundation (sections above), made precise through time, talent, and technology,
  * with relationships at the center and learning beyond the walls of the school.
  * Academics personalize first. Then how time flexes by day, week, and season, the
@@ -19,12 +19,12 @@ const levers = [
   },
   {
     name: 'Talent',
-    body: 'Roles flexible enough for educators to specialize in certain capacities: mentoring, content expertise, learning strategies coaching, and project facilitation, alongside partner educators in the community.',
+    body: 'Roles flexible enough for educators to specialize in certain capacities, so each student works with the right adult at the right time, alongside partner educators in the community.',
     link: { href: '/how-it-works/#educators', label: 'How educator roles work' },
   },
   {
     name: 'Technology',
-    body: 'A knowledge graph links every outcome to the experiences that build it, and each student’s week is built from their goals and progress. Technology recommends. People decide.',
+    body: 'Technology handles the measuring and scheduling, so educators can spend their time with students. Each student’s week is built from their goals and progress. Technology recommends. People decide.',
     link: { href: '/how-it-works/#technology', label: 'How the technology works' },
   },
 ]
@@ -63,21 +63,19 @@ export default function NextStep() {
           className="max-w-3xl mb-10"
         >
           <h2 id="next-step-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
-            Made Precise Through Time, Talent, and Technology
+            A School That Adapts to Every Student
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Different students need different amounts of different supports, by day, by week, and
-            across the year. Summit&rsquo;s next step makes the foundation precise, so every student
-            gets the right experience at the right time, with relationships at the center.
+            We are no longer asking students to adapt to the school. We are building a school that
+            adapts to them. Different students need different amounts of different supports, by day,
+            by week, and across the year, and time, talent, and technology work together so every
+            student gets the right experience at the right time, with relationships at the center.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Today, student needs must largely be met within a fixed schedule. In Summit&rsquo;s Next
-            Step, the schedule is built from each student&rsquo;s needs, and learning reaches beyond
-            the walls of the school: a student can leave for an internship when it&rsquo;s the right
-            opportunity for them, any week of the year.
-          </p>
-          <p className="text-base md:text-lg text-black/80 leading-relaxed">
-            We start with academics, making them deeply personalized and more flexible.
+            Anything that supports a student&rsquo;s outcomes counts, at school or beyond its walls. A
+            student can leave for an internship when it&rsquo;s the right opportunity for them, any
+            week of the year, take a college course, or build something real with a partner in the
+            community.
           </p>
         </motion.div>
 
@@ -115,8 +113,8 @@ export default function NextStep() {
             Time Flexes by Day, by Week, and Across the Year
           </h3>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-6 max-w-3xl">
-            Academics personalize first by flexing time, so students get different amounts of what
-            they need, when they need it.
+            Time flexes around each student, so they get different amounts of what they need, when
+            they need it.
           </p>
           <ul className="grid md:grid-cols-3 gap-5">
             {timescales.map((t) => (

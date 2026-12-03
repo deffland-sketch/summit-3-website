@@ -14,7 +14,7 @@ import { HOW_IT_WORKS_HREF } from '../links'
 const sections = [
   { id: 'why-change', label: 'Why change' },
   { id: 'what-students-get', label: 'Foundation' },
-  { id: 'next-step', label: 'Made precise' },
+  { id: 'next-step', label: 'How it adapts' },
   { id: 'a-week', label: 'A week' },
   { id: 'sierra', label: 'Sierra' },
   { id: 'why-summit', label: 'Why Summit' },

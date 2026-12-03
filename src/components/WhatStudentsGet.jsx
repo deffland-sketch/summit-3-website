@@ -91,14 +91,11 @@ export default function WhatStudentsGet() {
             <ElementTag element="academic" size="xs" className="mb-2" />
             <h3 className="text-xl font-bold text-indigo mb-1">Academics</h3>
             <p className="text-sm font-bold italic text-indigo mb-4">Built around what each student needs</p>
-            <p className="text-sm text-black/70 leading-relaxed mb-3">
+            <p className="text-sm text-black/70 leading-relaxed">
               Math, science, reading and writing, and history, with college-ready expectations.
               Students learn together when that&rsquo;s what&rsquo;s needed and on their own when
               that&rsquo;s what&rsquo;s needed, so no one is waiting for help or waiting for the
               next challenge.
-            </p>
-            <p className="text-sm text-black/70 leading-relaxed">
-              Academics are where Summit&rsquo;s next step starts.
             </p>
           </motion.div>
           <motion.div

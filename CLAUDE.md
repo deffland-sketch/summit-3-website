@@ -53,10 +53,11 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
    built around what each student needs; A Long-Term Mentor with one-on-one check-ins and the 91% tile; Career-Connected Learning
    through Expeditions with expose/explore/pursue and the 2,245 placements), "2 in 3", Keep and
    Build, sources
-4. **NextStep** (`#next-step`, nav "Made precise") — "Made Precise Through Time, Talent, and
-   Technology": the three levers (neutral cards, Talent and Technology link to How It Works),
-   beyond the walls, academics first, time by day/week/season with the Sierra "Live now" link,
-   and "Every Experience Builds Toward Our Outcomes" (the learning experiences table)
+4. **NextStep** (`#next-step`, nav "How it adapts") — "A School That Adapts to Every Student":
+   Cady's line ("We are no longer asking students to adapt to the school..."), "anything that
+   supports a student's outcomes counts, at school or beyond its walls," the three levers (neutral
+   cards, Talent and Technology link to How It Works), time by day/week/season with the Sierra
+   "Live now" link, and "Every Experience Builds Toward Our Outcomes" (the learning experiences table)
 5. **Motivation** (`#purpose-to-motivation`, mint, above Amara's week by choice) — "What Gets Students
    Started, and What Keeps Them Going": Purpose + Relevance = Motivation (relevance built by a
    personalized academics), then the three needs (relatedness, competence, guided autonomy),
@@ -127,6 +128,11 @@ pass there and `-ink` would be wrong.
   slide deck. Only `StudentAvatar` is currently used; the rest are kept as an
   asset library.
 - `Chevron.jsx` — the shared disclosure chevron for all expandable cards.
+- Register (Dec 3, 2026): the site is long-term and student-centered, closer to Cady's voice than
+  Dan's. Lead with students and what they need. Keep tactical parts of the three-year priorities
+  off the site: no order of operations ("we start with academics"), commitments, measures, or
+  priority names. The source of truth deck is the grounded tool; the site sits between the deck and
+  the CEO's 60-second articulation.
 - Copy follows the 2030 Strategy Source of Truth (Oct 2026). Vision, 2030 ambition, and theory of
   action are used verbatim. No em-dashes, no "not X but Y," no deficit framing of educators. Never:
   landed, deliver(ed/able), spine, ship(ping), seat, "accelerat*" for student outcomes, "pathways"
