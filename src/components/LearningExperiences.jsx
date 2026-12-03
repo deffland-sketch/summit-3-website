@@ -12,14 +12,14 @@ import { motion } from 'framer-motion'
 const OUTCOMES = ['Knowledge', 'Skills', 'Habits', 'Viable Pathway']
 
 const experiences = [
-  { name: 'Direct instruction', builds: ['Knowledge', 'Skills'], where: 'School, online' },
-  { name: 'Practice and feedback', builds: ['Knowledge', 'Skills', 'Habits'], where: 'School, online, with a tutor' },
-  { name: 'Discussion and dialogue', builds: ['Knowledge', 'Skills'], where: 'School, college courses' },
-  { name: 'Independent work and creation', builds: ['Knowledge', 'Skills', 'Habits'], where: 'School, community, online' },
-  { name: 'Presentation and performance', builds: ['Skills', 'Viable Pathway'], where: 'School, community, workplaces' },
-  { name: 'Reflection and goal setting', builds: ['Habits', 'Viable Pathway'], where: 'With a mentor, anywhere' },
-  { name: 'Real-world experience', builds: ['Skills', 'Habits', 'Viable Pathway'], where: 'Workplaces, colleges, community organizations' },
-  { name: 'Well-being and community', builds: ['Habits'], where: 'School, teams and clubs, community' },
+  { name: 'Direct instruction', builds: ['Knowledge', 'Skills'], where: 'School, college campuses, expert workshops' },
+  { name: 'Practice and feedback', builds: ['Knowledge', 'Skills', 'Habits'], where: 'School, tutoring sessions, libraries' },
+  { name: 'Discussion and dialogue', builds: ['Knowledge', 'Skills'], where: 'School, college courses, museums, community forums' },
+  { name: 'Independent work and creation', builds: ['Knowledge', 'Skills', 'Habits'], where: 'School, libraries, makerspaces, home' },
+  { name: 'Presentation and performance', builds: ['Skills', 'Viable Pathway'], where: 'School, workplaces, community events, competitions' },
+  { name: 'Reflection and goal setting', builds: ['Habits', 'Viable Pathway'], where: 'With a mentor, at school, at home, anywhere' },
+  { name: 'Real-world experience', builds: ['Skills', 'Habits', 'Viable Pathway'], where: 'Workplaces, college campuses, hospitals and labs, community organizations' },
+  { name: 'Well-being and community', builds: ['Habits'], where: 'School, teams and clubs, community centers, parks' },
 ]
 
 function Check() {
