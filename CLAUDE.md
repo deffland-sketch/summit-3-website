@@ -51,10 +51,12 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
    (Knowledge, Skills, Habits, A Viable Pathway), neutral accents. Kept separate from the model on purpose
 3b. **WhatStudentsGet** (`#what-students-get`, nav "Foundation") — "A Strong Foundation for Every Student": the three cards (Academics,
    built around what each student needs; A Long-Term Mentor with one-on-one check-ins and the 91% tile; Career-Connected Learning
-   through Expeditions with expose/explore/pursue and the 2,245 placements), "2 in 3", Keep and
-   Build, sources
+   through Expeditions with expose/explore/pursue and the 2,245 placements), "2 in 3", the
+   Experiences Beyond School card (white, dashed teal border: the fourth part around each student,
+   open by design, as on slide 10), Keep and Build, sources
 4. **NextStep** (`#next-step`, nav "How it adapts") — "A School That Adapts to Every Student":
-   Cady's line ("We are no longer asking students to adapt to the school..."), "anything that
+   `StudentCircle` beside the opening (the slide 10 circle as labeled SVG: three solid foundation
+   quadrants plus a dashed Experiences Beyond School quadrant around a Summit character), Cady's line ("We are no longer asking students to adapt to the school..."), "anything that
    supports a student's outcomes counts, at school or beyond its walls," the three levers (neutral
    cards, People and Technology link to How It Works), time by day/week/season with the Sierra
    "Live now" link, and "Every Experience Builds Toward Our Outcomes" (the learning experiences table)
@@ -125,7 +127,7 @@ pass there and `-ink` would be wrong.
 
 - `SummitCharacters.jsx` — SVG character illustration library (Person, Rug,
   StudentAvatar, StudentGroup, ExperienceScene, Character), matched to the brand
-  slide deck. Only `StudentAvatar` is currently used; the rest are kept as an
+  slide deck. `StudentAvatar` and `Character` (inside `StudentCircle`) are used; the rest are kept as an
   asset library.
 - `Chevron.jsx` — the shared disclosure chevron for all expandable cards.
 - Register (Dec 3, 2026): the site is long-term and student-centered, closer to Cady's voice than

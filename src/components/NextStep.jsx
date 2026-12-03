@@ -1,12 +1,13 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
 import { LearningExperiences } from './LearningExperiences'
+import StudentCircle from './StudentCircle'
 
 /*
  * A School That Adapts to Every Student (nav "How it adapts"): the second half of the framework. Same outcomes and a strong
  * foundation (sections above), made precise through time, people, and technology,
  * with relationships at the center and learning beyond the walls of the school.
- * Academics personalize first. Then how time flexes by day, week, and season, the
+ * The StudentCircle graphic (slide 10) sits beside the opening. Academics personalize first. Then how time flexes by day, week, and season, the
  * Sierra "Live now" line (#sierra), and the learning experiences mapped to the
  * four outcomes. The three levers use neutral accents: brand color on the site
  * means a part of the foundation.
@@ -60,8 +61,9 @@ export default function NextStep() {
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="max-w-3xl mb-10"
+          className="grid md:grid-cols-[minmax(0,1fr)_280px] lg:grid-cols-[minmax(0,1fr)_320px] gap-8 md:gap-12 items-center mb-10"
         >
+          <div>
           <h2 id="next-step-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
             A School That Adapts to Every Student
           </h2>
@@ -77,6 +79,8 @@ export default function NextStep() {
             week of the year, take a college course, or build something real with a partner in the
             community.
           </p>
+          </div>
+          <StudentCircle className="w-full max-w-[300px] mx-auto md:max-w-none" />
         </motion.div>
 
         {/* The three levers */}

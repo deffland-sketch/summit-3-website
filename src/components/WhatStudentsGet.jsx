@@ -5,7 +5,8 @@ import { ElementTag } from './ElementTag'
 /*
  * A Strong Foundation: the three parts of the foundation every Summit student is
  * guaranteed (academics, a long-term mentor, and career-connected learning through
- * Expeditions), the 2-in-3 stat, and what the community asked us to keep and build.
+ * Expeditions), the 2-in-3 stat, the fourth part around each student (Experiences Beyond
+ * School, dashed and open by design, as on slide 10), and what the community asked us to keep and build.
  * The portrait of a graduate is its own section (WhatWeWant.jsx).
  *
  * Sources: 2030 Strategy Source of Truth (Oct 2026); Summit Sierra and Summit 780
@@ -65,7 +66,7 @@ export default function WhatStudentsGet() {
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
             Every Summit student is guaranteed a strong foundation: academics, mentoring, and
             career-connected learning. It is the floor every student stands on, and the ceiling
-            stays open.
+            stays open. Around it, experiences beyond school count too.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
             Mentoring and career-connected learning are already deeply personal to each student.
@@ -182,13 +183,38 @@ export default function WhatStudentsGet() {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.1 }}
-          className="bg-mint rounded-xl p-5 md:p-6 flex flex-col md:flex-row md:items-center gap-3 md:gap-6 mb-16"
+          className="bg-mint rounded-xl p-5 md:p-6 flex flex-col md:flex-row md:items-center gap-3 md:gap-6 mb-6"
         >
           <p className="text-4xl md:text-5xl font-bold text-indigo shrink-0">2 in 3</p>
           <p className="text-sm md:text-base text-black/70 leading-relaxed">
             More than two thirds of Summit students name Expeditions as a top influence on
             their plan after high school.
           </p>
+        </motion.div>
+
+        {/* The fourth part around each student: open by design (slide 10) */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
+          transition={{ duration: 0.5 }}
+          className="bg-white rounded-xl border-2 border-dashed border-teal/70 p-6 md:p-8 grid md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-4 md:gap-8 mb-16"
+        >
+          <div>
+            <h3 className="text-xl font-bold text-indigo mb-1">Experiences Beyond School</h3>
+            <p className="text-sm font-bold italic text-teal-ink">Anything that supports a student&rsquo;s outcomes counts</p>
+          </div>
+          <div>
+            <p className="text-sm md:text-base text-black/70 leading-relaxed mb-3">
+              Around the foundation, there is room for everything else that helps a student grow: a
+              college course, a first job, a sports team, a project with a partner in the community.
+              Anything that supports a student&rsquo;s outcomes counts, at school or beyond its walls.
+            </p>
+            <p className="text-sm md:text-base text-black/70 leading-relaxed">
+              Mentors help each student connect these experiences to their pathway, so learning
+              outside the building builds the same knowledge, skills, and habits as learning inside it.
+            </p>
+          </div>
         </motion.div>
 
         {/* What our community told us */}
