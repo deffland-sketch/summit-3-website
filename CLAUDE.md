@@ -1,6 +1,6 @@
 # Summit's Next Step Website
 
-Single-page narrative website for Summit Public Schools' next step (same outcomes, a strong foundation of academics, mentoring, and career-connected learning, made precise through time, talent, and technology, starting with academics) — a pitch/concept note for funders and partners.
+Single-page narrative website for Summit Public Schools' next step (same outcomes, a strong foundation of academics, mentoring, and career-connected learning, made precise through time, people, and technology, starting with academics) — a pitch/concept note for funders and partners.
 
 **Naming:** the public name is "Summit's Next Step" (nav logo, page title, Hero). Never use "Summit 3.0" in rendered copy; the CEO prefers it retired. Where a sentence needs a subject, describe the model plainly ("flexible time", "Summit's school model"). Internal source documents keep their own titles (e.g. "How Summit 3.0 Works") in code comments.
 
@@ -17,7 +17,7 @@ Single-page narrative website for Summit Public Schools' next step (same outcome
 
 The framework, in order: **same outcomes** (knowledge, skills, habits, a viable pathway),
 **a strong foundation** (academics, mentoring, career-connected learning: what every student is
-guaranteed, the floor with the ceiling open), **made precise** through time, talent, and
+guaranteed, the floor with the ceiling open), **made precise** through time, people, and
 technology, with relationships at the center and learning beyond the walls of the school.
 Academics personalize first. The academics line: "Students learn together when that's what's
 needed and on their own when that's what's needed, so no one is waiting for help or waiting for
@@ -56,7 +56,7 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
 4. **NextStep** (`#next-step`, nav "How it adapts") — "A School That Adapts to Every Student":
    Cady's line ("We are no longer asking students to adapt to the school..."), "anything that
    supports a student's outcomes counts, at school or beyond its walls," the three levers (neutral
-   cards, Talent and Technology link to How It Works), time by day/week/season with the Sierra
+   cards, People and Technology link to How It Works), time by day/week/season with the Sierra
    "Live now" link, and "Every Experience Builds Toward Our Outcomes" (the learning experiences table)
 5. **Motivation** (`#purpose-to-motivation`, mint, above Amara's week by choice) — "What Gets Students
    Started, and What Keeps Them Going": Purpose + Relevance = Motivation (relevance built by a
@@ -139,6 +139,10 @@ pass there and `-ink` would be wrong.
   for groups of schools, or participant counts for the Fall 2025 focus groups.
 - Numbers: the "Summit's Next Step: Strategy and 3-Year Priorities" source of truth deck (Nov 2026)
   is the source of truth for every number on the site.
+- "People" over "talent" (Dec 3, 2026): the levers are time, people, and technology. Talent read cold while
+  people feel threatened by AI. Slide 10 of the source of truth deck adds a fourth part around the student,
+  "Experiences Beyond School" (anything that supports a student's outcomes counts, at school or beyond its
+  walls); `public/model/student-center.png` is the slide's circle graphic.
 - Use universal language over Summit program terms: "clear next step" (never "Concrete Next Step").
 - Model terms: "the foundation" for the three parts of the model in visible copy (never "pillars",
   never "elements"); "academics" (never "academic core", never "academic foundations"); "Career-Connected Learning" is the

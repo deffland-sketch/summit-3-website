@@ -4,7 +4,7 @@ import { LearningExperiences } from './LearningExperiences'
 
 /*
  * A School That Adapts to Every Student (nav "How it adapts"): the second half of the framework. Same outcomes and a strong
- * foundation (sections above), made precise through time, talent, and technology,
+ * foundation (sections above), made precise through time, people, and technology,
  * with relationships at the center and learning beyond the walls of the school.
  * Academics personalize first. Then how time flexes by day, week, and season, the
  * Sierra "Live now" line (#sierra), and the learning experiences mapped to the
@@ -18,8 +18,8 @@ const levers = [
     body: 'The schedule follows each student’s needs. Students learn together when that’s what’s needed and on their own when that’s what’s needed, so no one is waiting for help or waiting for the next challenge.',
   },
   {
-    name: 'Talent',
-    body: 'Roles flexible enough for educators to specialize in certain capacities, so each student works with the right adult at the right time, alongside partner educators in the community.',
+    name: 'People',
+    body: 'Adults who know each student well and bring deep expertise. Roles are flexible enough for educators to specialize in certain capacities, so each student works with the right adult at the right time, alongside partner educators in the community.',
     link: { href: '/how-it-works/#educators', label: 'How educator roles work' },
   },
   {
@@ -68,7 +68,7 @@ export default function NextStep() {
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
             We are no longer asking students to adapt to the school. We are building a school that
             adapts to them. Different students need different amounts of different supports, by day,
-            by week, and across the year, and time, talent, and technology work together so every
+            by week, and across the year, and time, people, and technology work together so every
             student gets the right experience at the right time, with relationships at the center.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
