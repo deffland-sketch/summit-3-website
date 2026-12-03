@@ -50,7 +50,7 @@ export default function Hero() {
               className="text-lg md:text-xl text-black leading-relaxed mb-6"
             >
               <span className="block font-bold text-indigo mb-2">Every student gets what they need, when they need it.</span>
-              Summit is building a school that adapts to every student: a strong foundation of academics, mentoring, and career-connected learning, with time, people, and technology working together so no student is left waiting for help or waiting for the next challenge.
+              Summit is building a school that adapts to every student: the same four outcomes for everyone, and limitless learning experiences, on campus and in the community, designed around each student, so no one is left waiting for help or waiting for the next challenge.
             </motion.p>
 
 

@@ -3,10 +3,12 @@ import { useRef } from 'react'
 import { ElementTag } from './ElementTag'
 
 /*
- * A Strong Foundation: the three parts of the foundation every Summit student is
- * guaranteed (academics, a long-term mentor, and career-connected learning through
- * Expeditions), the 2-in-3 stat, the fourth part around each student (Experiences Beyond
- * School, dashed and open by design, as on slide 10), and what the community asked us to keep and build.
+ * Building From the Foundation We Already Have (nav "Foundation"): Cady's Point A, slide 7
+ * of the source of truth deck (Dec 3, 2026). Today's model is built on three pillars
+ * (academics, a long-term mentor, and career-connected learning through Expeditions);
+ * mentoring and career-connected learning are strengths that carry forward, and the
+ * next step makes academic growth consistent for every student. Then the 2-in-3 stat and
+ * what the community asked us to keep and build. The model itself is WhatWeWant.jsx.
  * The portrait of a graduate is its own section (WhatWeWant.jsx).
  *
  * Sources: 2030 Strategy Source of Truth (Oct 2026); Summit Sierra and Summit 780
@@ -61,23 +63,23 @@ export default function WhatStudentsGet() {
           className="max-w-3xl mb-10"
         >
           <h2 id="what-students-get-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5">
-            A Strong Foundation for Every Student
+            Building From the Foundation We Already Have
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Every Summit student is guaranteed a strong foundation: academics, mentoring, and
-            career-connected learning. It is the floor every student stands on, and the ceiling
-            stays open. Around it, experiences beyond school count too.
+            For more than twenty years, Summit has built a school model on three pillars: academics
+            with college-ready expectations, a long-term mentor for every student, and
+            career-connected learning through Expeditions. That foundation carries into what comes next.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Mentoring and career-connected learning are already deeply personal to each student.
+            Mentoring and career-connected learning already help young people discover what matters to
+            them, understand who they want to become, and begin building a pathway toward that future.
             Every Summit student has a mentor from middle school to graduation, takes part in
-            career-connected learning through Expeditions three times a year, and builds a
-            personalized plan for life after high school.
+            Expeditions three times a year, and builds a personalized plan for life after high school.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
-            That plan is the student&rsquo;s pathway, and it changes as they grow. Before a student
-            can choose a direction, they have to trust an adult enough to say what they want, and
-            they have to try enough real things to know.
+            Students can experience extraordinary academic growth at Summit, too. The next step is
+            making that growth consistent for every student, so no one is waiting for help or waiting
+            for the next challenge.
           </p>
         </motion.div>
 
@@ -91,12 +93,12 @@ export default function WhatStudentsGet() {
           >
             <ElementTag element="academic" size="xs" className="mb-2" />
             <h3 className="text-xl font-bold text-indigo mb-1">Academics</h3>
-            <p className="text-sm font-bold italic text-indigo mb-4">Built around what each student needs</p>
+            <p className="text-sm font-bold italic text-indigo mb-4">College-ready expectations for every student</p>
             <p className="text-sm text-black/70 leading-relaxed">
-              Math, science, reading and writing, and history, with college-ready expectations.
-              Students learn together when that&rsquo;s what&rsquo;s needed and on their own when
-              that&rsquo;s what&rsquo;s needed, so no one is waiting for help or waiting for the
-              next challenge.
+              Math, science, reading and writing, and history, taught by great educators with
+              high expectations. Some students make extraordinary gains here, and the next step brings
+              that growth to every student: learning together when that&rsquo;s what&rsquo;s needed
+              and on their own when that&rsquo;s what&rsquo;s needed.
             </p>
           </motion.div>
           <motion.div
@@ -183,38 +185,13 @@ export default function WhatStudentsGet() {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.1 }}
-          className="bg-mint rounded-xl p-5 md:p-6 flex flex-col md:flex-row md:items-center gap-3 md:gap-6 mb-6"
+          className="bg-mint rounded-xl p-5 md:p-6 flex flex-col md:flex-row md:items-center gap-3 md:gap-6 mb-16"
         >
           <p className="text-4xl md:text-5xl font-bold text-indigo shrink-0">2 in 3</p>
           <p className="text-sm md:text-base text-black/70 leading-relaxed">
             More than two thirds of Summit students name Expeditions as a top influence on
             their plan after high school.
           </p>
-        </motion.div>
-
-        {/* The fourth part around each student: open by design (slide 10) */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.5 }}
-          className="bg-white rounded-xl border-2 border-dashed border-teal/70 p-6 md:p-8 grid md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-4 md:gap-8 mb-16"
-        >
-          <div>
-            <h3 className="text-xl font-bold text-indigo mb-1">Experiences Beyond School</h3>
-            <p className="text-sm font-bold italic text-teal-ink">Anything that supports a student&rsquo;s outcomes counts</p>
-          </div>
-          <div>
-            <p className="text-sm md:text-base text-black/70 leading-relaxed mb-3">
-              Around the foundation, there is room for everything else that helps a student grow: a
-              college course, a first job, a sports team, a project with a partner in the community.
-              Anything that supports a student&rsquo;s outcomes counts, at school or beyond its walls.
-            </p>
-            <p className="text-sm md:text-base text-black/70 leading-relaxed">
-              Mentors help each student connect these experiences to their pathway, so learning
-              outside the building builds the same knowledge, skills, and habits as learning inside it.
-            </p>
-          </div>
         </motion.div>
 
         {/* What our community told us */}
@@ -255,8 +232,7 @@ export default function WhatStudentsGet() {
           </div>
           <p className="text-base text-black/75 leading-relaxed mt-5 max-w-3xl">
             These signals match what families across the country are asking for, and what employers
-            now expect from graduates. Flexible time brings the same personalization students already
-            get from mentoring and career-connected learning to academics.
+            now expect from graduates. They co-developed and affirmed the next step.
           </p>
         </motion.div>
 

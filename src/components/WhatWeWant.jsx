@@ -1,11 +1,13 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
+import ModelVisual from './ModelVisual'
 
 /*
- * What We Want for Every Student: the four graduate-level outcomes (knowledge,
- * skills, habits, a viable pathway). Outcomes, kept
- * separate from the model (What Students Get), so the cards use neutral accents
- * rather than element colors.
+ * Shared Outcomes. Limitless Learning Experiences. (nav "Our model"): Cady's framing from
+ * slide 9 of the source of truth deck and her script (Dec 3, 2026). The four
+ * graduate-level outcomes stay the same for every student; the learning experiences that
+ * build them are limitless, on campus and in the community (ModelVisual). Outcome cards use
+ * neutral accents.
  */
 
 const outcomes = [
@@ -63,17 +65,39 @@ export default function WhatWeWant() {
             id="what-we-want-heading"
             className="text-3xl md:text-4xl font-bold text-indigo mb-6"
           >
-            What We Want for Every Student
+            Shared Outcomes. Limitless Learning Experiences.
           </h2>
+          <p className="text-lg text-black/70 max-w-3xl mx-auto leading-relaxed mb-4">
+            At the heart of Summit&rsquo;s next step are four graduate-level outcomes: knowledge,
+            skills, habits, and a viable pathway. They are what every young person develops and
+            demonstrates by the time they graduate, on the way to a fulfilled life of purposeful
+            work, financial independence, strong relationships, community, and health.
+          </p>
           <p className="text-lg text-black/70 max-w-3xl mx-auto leading-relaxed">
-            Every Summit student builds the foundations of a fulfilled life: purposeful work,
-            financial independence, strong relationships, community, and health. They leave with
-            four outcomes: knowledge, skills, habits, and a viable pathway toward what comes next.
-            Every learning experience builds toward one or more of them.
+            There are an infinite number of learning experiences that can help young people reach
+            those outcomes. A chemistry lab, a math workshop, an internship, a conversation with a
+            mentor, a counseling session, a college course, or a season on an athletic team. Any one
+            of them can build more than one outcome. Our commitment to the outcomes is unwavering.
+            How each student gets there can be different.
           </p>
         </motion.div>
 
+        {/* Each student at the center of limitless learning experiences */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.6, delay: 0.1 }}
+          className="mb-8"
+        >
+          <ModelVisual />
+        </motion.div>
+        <p className="text-base md:text-lg text-black/75 max-w-3xl mx-auto leading-relaxed text-center mb-14">
+          When we define school this way, the walls of our buildings no longer set the boundaries of
+          a Summit education. Our entire community becomes a resource for student learning.
+        </p>
+
         {/* Four outcomes */}
+        <h3 className="text-xl md:text-2xl font-bold text-indigo mb-6 text-center">The Four Outcomes Every Student Builds</h3>
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
           {outcomes.map((o, i) => (
             <motion.div
@@ -83,7 +107,7 @@ export default function WhatWeWant() {
               transition={{ duration: 0.5, delay: 0.1 * (i + 1) }}
               className={`bg-white border-t-4 ${o.top} rounded-xl p-6 md:p-7`}
             >
-              <h3 className="text-xl font-bold text-indigo mb-2 leading-snug">{o.title}</h3>
+              <h4 className="text-xl font-bold text-indigo mb-2 leading-snug">{o.title}</h4>
               <p className={`text-sm font-bold italic ${o.accent} mb-4`}>{o.subtitle}</p>
               <p className="text-base text-black/70 leading-relaxed">{o.body}</p>
               {o.note && <p className="text-sm font-bold text-black/75 leading-relaxed mt-4">{o.note}</p>}

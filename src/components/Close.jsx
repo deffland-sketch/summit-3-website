@@ -99,9 +99,9 @@ export default function Close() {
             the data shows students are getting there.
           </p>
           <p className="border-l-4 border-orange pl-5">
-            Every Summit school already stands on a strong foundation of academics, mentoring, and
-            career-connected learning. Building a school that adapts to every student, on that
-            foundation, is the next step, and it takes investment.
+            Every Summit school already builds on twenty years of mentoring, career-connected
+            learning, and college-ready academics. Building a school that adapts to every student,
+            with our whole community as a resource for learning, is the next step, and it takes investment.
             Building the proof point that can move the system takes partners willing to fund it.
           </p>
           <p className="font-bold">

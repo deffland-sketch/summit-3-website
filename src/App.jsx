@@ -36,8 +36,8 @@ function App() {
           <main id="main">
             <Hero />
             <WhyChange />
-            <WhatWeWant />
             <WhatStudentsGet />
+            <WhatWeWant />
             <NextStep />
             <Motivation />
             <AWeek />

@@ -51,6 +51,13 @@ export default function WhySummit() {
             for the first time the technology exists to make flexible time possible for every student
             at the scale of a real public system.
           </p>
+          <p>
+            And this is about more than better Summit schools. Our democracy needs people who can
+            think critically, engage across differences, exercise agency, care for one another, and
+            take responsibility for something bigger than themselves. When students spend years
+            making meaningful decisions, solving real problems, and contributing to their
+            communities, school becomes the place where they practice building it.
+          </p>
         </motion.div>
 
         {/* Who we are */}

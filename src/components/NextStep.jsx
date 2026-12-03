@@ -1,31 +1,29 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { LearningExperiences } from './LearningExperiences'
-import StudentCircle from './StudentCircle'
 
 /*
- * A School That Adapts to Every Student (nav "How it adapts"): the second half of the framework. Same outcomes and a strong
- * foundation (sections above), made precise through time, people, and technology,
- * with relationships at the center and learning beyond the walls of the school.
- * The StudentCircle graphic (slide 10) sits beside the opening. Academics personalize first. Then how time flexes by day, week, and season, the
- * Sierra "Live now" line (#sierra), and the learning experiences mapped to the
- * four outcomes. The three levers use neutral accents: brand color on the site
- * means a part of the foundation.
+ * A School That Adapts to Every Student (nav "How it adapts"), in Cady's words from the
+ * Dec 3, 2026 script: start with the student and design the learning journey around their
+ * needs; a Wednesday morning in a Summit school a few years from now (slides 10 to 12);
+ * then the three resources we organize differently (time, people, technology, as on slide 9
+ * and the slide 14 contrasts), how time flexes, and the Sierra "Live now" line. The levers
+ * use neutral accents. The learning experiences table (LearningExperiences.jsx) was retired
+ * from this page on Dec 3, 2026, when Cady's limitless experiences replaced the eight types.
  */
 
 const levers = [
   {
     name: 'Time',
-    body: 'The schedule follows each student’s needs. Students learn together when that’s what’s needed and on their own when that’s what’s needed, so no one is waiting for help or waiting for the next challenge.',
+    body: 'We organize time around students. Students learn together when that’s what they need and on their own when that’s what they need, and the schedule becomes an output of student needs, rather than a constraint those needs must fit inside.',
   },
   {
     name: 'People',
-    body: 'Adults from the school and throughout the community who know each student well and bring specialized expertise. Roles are flexible enough for educators to specialize in certain capacities, so each student works with the right adult at the right time, alongside partner educators in the community.',
+    body: 'We organize adult expertise around student needs: the specialized expertise and relationships each student needs, drawing on adults throughout our schools and communities. Roles are flexible enough for educators to specialize in certain capacities, so each student works with the right adult at the right time.',
     link: { href: '/how-it-works/#educators', label: 'How educator roles work' },
   },
   {
     name: 'Technology',
-    body: 'Technology handles the measuring and scheduling, so educators can spend their time with students. Each student’s week is built from their goals and progress. Technology recommends. People decide.',
+    body: 'Technology becomes the infrastructure that helps us understand each student’s needs, connect them with the right learning experiences, and create more time for meaningful human-to-human learning. Technology recommends. People decide.',
     link: { href: '/how-it-works/#technology', label: 'How the technology works' },
   },
 ]
@@ -61,38 +59,80 @@ export default function NextStep() {
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="grid md:grid-cols-[minmax(0,1fr)_280px] lg:grid-cols-[minmax(0,1fr)_320px] gap-8 md:gap-12 items-center mb-10"
+          className="max-w-3xl mb-10"
         >
-          <div>
           <h2 id="next-step-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
             A School That Adapts to Every Student
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
+            Rather than starting with a fixed set of experiences and figuring out how to meet student
+            needs within them, we start with the student, understand what they need to reach their
+            outcomes, and design their learning journey around those needs.
+          </p>
+          <p className="text-base md:text-lg text-black/80 leading-relaxed">
             We are no longer asking students to adapt to the school. We are building a school that
-            adapts to them. Different students need different amounts of different supports, by day,
-            by week, and across the year, and time, people, and technology work together so every
-            student gets the right experience at the right time, with relationships at the center.
+            adapts to them.
           </p>
-          <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Anything that supports a student&rsquo;s outcomes counts, at school or beyond its walls. A
-            student can leave for an internship when it&rsquo;s the right opportunity for them, any
-            week of the year, take a college course, or build something real with a partner in the
-            community.
-          </p>
-          </div>
-          <StudentCircle className="w-full max-w-[300px] mx-auto md:max-w-none" />
         </motion.div>
 
+        {/* A Wednesday morning, a few years from now (Cady's script, slides 10 to 12) */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
+          transition={{ duration: 0.5 }}
+          className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/20 p-6 md:p-10 mb-16"
+        >
+          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-5">A Wednesday Morning in a Summit School</h3>
+          <div className="space-y-4 text-base md:text-lg text-black/80 leading-relaxed max-w-3xl">
+            <p>
+              Imagine walking into a Summit school on a Wednesday morning, a few years from now. It&rsquo;s
+              9 a.m. Some students are already working. Others are coming in alongside you, and
+              educators greet them by name. One asks about last night&rsquo;s basketball game. Another
+              checks in on a college application. A third notices a student who seems quieter than
+              usual and takes a moment to check in.
+            </p>
+            <p>
+              Young people gather in mentor communities, reflecting on their goals, supporting one
+              another, and laughing together. Every student is known. Every student belongs. That part
+              of Summit hasn&rsquo;t changed. But as you walk further in, you notice that not every
+              student is doing the same thing at the same time. That is intentional.
+            </p>
+            <p>
+              A student meets with their mentor to talk through a challenge at home. Seven students work
+              with a science educator to get ready for tomorrow&rsquo;s chemistry lab. One of them
+              entered Summit years behind in foundational skills, and today they&rsquo;re getting the
+              instruction they need to take part fully alongside their peers. Nearby, a math specialist
+              helps students strengthen the skills they need next, while others who have shown mastery
+              take on harder problems. No one is waiting to learn.
+            </p>
+            <p>
+              Down the hall, a career coach helps a student prepare for an interview. This student has
+              always loved building things but never imagined it could become a career. Later today,
+              they&rsquo;ll leave campus for an internship, because this is the right opportunity for
+              this student, at this moment.
+            </p>
+            <p>
+              Now imagine a young person experiencing this for years. They learn that struggling
+              doesn&rsquo;t mean they aren&rsquo;t capable, that their interests matter, and that they
+              have something meaningful to contribute. They graduate with academic mastery, meaningful
+              relationships, a sense of purpose, and the agency to pursue the life they want to lead.
+            </p>
+          </div>
+        </motion.div>
+
+        <h3 className="text-xl md:text-2xl font-bold text-indigo mb-5">How We Organize Our Resources</h3>
         {/* The three levers */}
         <motion.ul
           initial={{ opacity: 0, y: 20 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6, delay: 0.1 }}
           className="grid md:grid-cols-3 gap-5 mb-16"
         >
           {levers.map((l) => (
             <li key={l.name} className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/20 p-6 flex flex-col">
-              <h3 className="text-xl font-bold text-indigo mb-2">{l.name}</h3>
+              <h4 className="text-xl font-bold text-indigo mb-2">{l.name}</h4>
               <p className="text-sm md:text-base text-black/70 leading-relaxed">{l.body}</p>
               {l.link && (
                 <a
@@ -138,7 +178,6 @@ export default function NextStep() {
           </p>
         </motion.div>
 
-        <LearningExperiences />
       </div>
     </section>
   )

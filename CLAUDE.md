@@ -1,6 +1,6 @@
 # Summit's Next Step Website
 
-Single-page narrative website for Summit Public Schools' next step (same outcomes, a strong foundation of academics, mentoring, and career-connected learning, made precise through time, people, and technology, starting with academics) — a pitch/concept note for funders and partners.
+Single-page narrative website for Summit Public Schools' next step (shared outcomes, limitless learning experiences designed around each student, on campus and in the community, enabled by time, people, and technology) — a pitch/concept note for funders and partners.
 
 **Naming:** the public name is "Summit's Next Step" (nav logo, page title, Hero). Never use "Summit 3.0" in rendered copy; the CEO prefers it retired. Where a sentence needs a subject, describe the model plainly ("flexible time", "Summit's school model"). Internal source documents keep their own titles (e.g. "How Summit 3.0 Works") in code comments.
 
@@ -13,19 +13,26 @@ Single-page narrative website for Summit Public Schools' next step (same outcome
   `src/how-it-works.jsx` → `HowItWorks.jsx`, served at `/how-it-works/`)
 - `npm run dev` / `npm run build` / `npm run lint`
 
-## The model: same outcomes, a strong foundation, made precise (Dec 3, 2026)
+## The model: shared outcomes, limitless learning experiences (Cady, Dec 3, 2026)
 
-The framework, in order: **same outcomes** (knowledge, skills, habits, a viable pathway),
-**a strong foundation** (academics, mentoring, career-connected learning: what every student is
-guaranteed, the floor with the ceiling open), **made precise** through time, people, and
-technology, with relationships at the center and learning beyond the walls of the school.
-Academics personalize first. The academics line: "Students learn together when that's what's
-needed and on their own when that's what's needed, so no one is waiting for help or waiting for
-the next challenge." Never call the three "pillars" in visible copy (the CEO found the word
-limiting); call them the foundation. The three parts are the one color coding:
-**Academics** (indigo, darkest), **Mentoring** (teal, medium), **Career-Connected Learning**
-(orange, lightest). Lunch is a light neutral gray outside the three, shown in schedules but never
-on a key or legend.
+Cady's framing from the source of truth deck (slides 5 to 14) and her script, which replaced
+the "strong foundation, made precise" framing the same day. **A school is three things**: the
+young people it serves, the outcomes we want for them, and the resources we organize. **The
+four graduate-level outcomes** (knowledge, skills, habits, a viable pathway) are the constant.
+**Learning experiences are limitless** (a chemistry lab, a math workshop, an internship, a
+mentor conversation, a counseling session, a college course, an athletic team) and designed
+around each student, on campus and in the community; the walls of the building no longer set
+the boundaries of a Summit education. What gets redesigned is how we organize **time, people
+(adult expertise), and technology**: time around students (the schedule is an output of student
+needs), expertise around student needs, technology as infrastructure for human-to-human
+learning. "We are no longer asking students to adapt to the school. We are building a school
+that adapts to them." Today's model rests on three pillars (academics or "deep learning
+experiences," mentoring, career-connected learning through Expeditions); "pillars" is fine when
+it describes today's model, never as the frame for the future. Mentoring and career-connected
+learning are named strengths; academics is where growth becomes consistent for every student.
+The three parts keep the one color coding: **Academics** (indigo, darkest), **Mentoring** (teal,
+medium), **Career-Connected Learning** (orange, lightest). Lunch is a light neutral gray, never on
+a key. On campus and in community (ModelVisual) are soft mint and peach panels labeled in text.
 
 - `src/elements.js` defines each part's label, fill, ink, and Tailwind classes;
   `ElementTag` / `ElementLegend` (`components/ElementTag.jsx`) pair every swatch with its label.
@@ -47,19 +54,21 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
    fulfilled-life pills (Purposeful Work · Financial Independence · Strong Relationships ·
    Community · Health, neutral dots), strategy subhead ("Every student gets what they need, when they need it."), earnings line, stats, quote
 2. **WhyChange** (`#why-change`) — "Students Spend So Much Time Waiting, for Help or for the Next Challenge": the concern, the 150-years time argument, constraint cards, Gallup stat
-3. **WhatWeWant** (`#what-we-want`, mint) — "What We Want for Every Student": the four outcomes
-   (Knowledge, Skills, Habits, A Viable Pathway), neutral accents. Kept separate from the model on purpose
-3b. **WhatStudentsGet** (`#what-students-get`, nav "Foundation") — "A Strong Foundation for Every Student": the three cards (Academics,
-   built around what each student needs; A Long-Term Mentor with one-on-one check-ins and the 91% tile; Career-Connected Learning
-   through Expeditions with expose/explore/pursue and the 2,245 placements), "2 in 3", the
-   Experiences Beyond School card (white, dashed teal border: the fourth part around each student,
-   open by design, as on slide 10), Keep and Build, sources
+3. **WhatStudentsGet** (`#what-students-get`, nav "Foundation") — "Building From the Foundation We
+   Already Have" (Cady's Point A, slide 7): today's three pillars as cards (Academics with
+   college-ready expectations; A Long-Term Mentor with the 89% tile; Career-Connected Learning
+   through Expeditions with expose/explore/pursue and the 2,245 placements), "2 in 3", Keep and
+   Build, sources
+3b. **WhatWeWant** (`#what-we-want`, mint, nav "Our model") — "Shared Outcomes. Limitless Learning
+   Experiences." (slide 9): the outcomes and limitless experiences intro in Cady's words,
+   `ModelVisual` (each student at the center, mentoring across everything, On Campus and In
+   Community panels of experiences), the walls line, then the four outcome cards
 4. **NextStep** (`#next-step`, nav "How it adapts") — "A School That Adapts to Every Student":
-   `StudentCircle` beside the opening (the slide 10 circle as labeled SVG: three solid foundation
-   quadrants plus a dashed Experiences Beyond School quadrant around a Summit character), Cady's line ("We are no longer asking students to adapt to the school..."), "anything that
-   supports a student's outcomes counts, at school or beyond its walls," the three levers (neutral
-   cards, People and Technology link to How It Works), time by day/week/season with the Sierra
-   "Live now" link, and "Every Experience Builds Toward Our Outcomes" (the learning experiences table)
+   start with the student, "A Wednesday Morning in a Summit School" (Cady's slides 10 to 12
+   narrative), "How We Organize Our Resources" (time, people, technology in her slide 14
+   contrasts; People and Technology link to How It Works), time by day/week/season with the
+   Sierra "Live now" link. `LearningExperiences.jsx` and `StudentCircle.jsx` are no longer
+   rendered (kept in the repo)
 5. **Motivation** (`#purpose-to-motivation`, mint, above Amara's week by choice) — "What Gets Students
    Started, and What Keeps Them Going": Purpose + Relevance = Motivation (relevance built by a
    personalized academics), then the three needs (relatedness, competence, guided autonomy),
@@ -68,7 +77,7 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
    tabbed against a traditional bell schedule
 8. **Sierra** (`#sierra`, peach/10) — first proof point of the evolved Summit model (Cady's framing; never "the first school flexing time"), eyebrow "The first proof point" (the one
    exception to the no-eyebrow rule); three academic-core learning experiences in indigo shades
-9. **WhySummit** (`#why-summit`) — the 2030 sentence ("Summit will prove a school model where
+9. **WhySummit** (`#why-summit`) — the democracy paragraph from Cady's slide 13, the 2030 sentence ("Summit will prove a school model where
    every student gets what they need, when they need it, to attain economic empowerment and
    lead a fulfilled life."), "prove," why now, outcome stats, track record
 10. **Close** (`#invitation`) — North Star headline, the three-elements investment line, CTA, "Get in touch" email link, bios
@@ -142,12 +151,12 @@ pass there and `-ink` would be wrong.
 - Numbers: the "Summit's Next Step: Strategy and 3-Year Priorities" source of truth deck (Nov 2026)
   is the source of truth for every number on the site.
 - "People" over "talent" (Dec 3, 2026): the levers are time, people, and technology. Talent read cold while
-  people feel threatened by AI. Slide 10 of the source of truth deck adds a fourth part around the student,
-  "Experiences Beyond School" (anything that supports a student's outcomes counts, at school or beyond its
-  walls); `public/model/student-center.png` is the slide's circle graphic.
+  people feel threatened by AI (Cady's slide 9 image still says Talent; pending her call). The
+  foundation-plus-fourth-part circle (`public/model/student-center*.png`, `StudentCircle.jsx`) was
+  retired the same day when Cady skipped that slide.
 - Use universal language over Summit program terms: "clear next step" (never "Concrete Next Step").
-- Model terms: "the foundation" for the three parts of the model in visible copy (never "pillars",
-  never "elements"); "academics" (never "academic core", never "academic foundations"); "Career-Connected Learning" is the
+- Model terms: "limitless learning experiences" and "shared outcomes" for the model; "three pillars"
+  only for today's model; never "elements" in copy; "academics" (never "academic core", never "academic foundations"); "Career-Connected Learning" is the
   element and Expeditions is Summit's program within it; "practice and feedback" (never "applied
   practice"); "learning experiences" (never "experience types", never "eight"). No acronyms in
   copy (spell out English language arts, Personalized Learning Plan, school years). Educator roles
