@@ -13,8 +13,8 @@ import { HOW_IT_WORKS_HREF } from '../links'
 // links point back to the main page (`/#id`).
 const sections = [
   { id: 'why-change', label: 'Why change' },
-  { id: 'what-students-get', label: 'What students get' },
-  { id: 'next-step', label: 'What’s next' },
+  { id: 'what-students-get', label: 'Foundation' },
+  { id: 'next-step', label: 'Made precise' },
   { id: 'a-week', label: 'A week' },
   { id: 'sierra', label: 'Sierra' },
   { id: 'why-summit', label: 'Why Summit' },

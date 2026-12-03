@@ -1,33 +1,33 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { ELEMENTS, ELEMENT_KEYS } from '../elements'
-import { ElementTag } from './ElementTag'
 import { LearningExperiences } from './LearningExperiences'
 
 /*
- * The Next Step: the school model, the three model elements (all at every
- * Summit school today; the academic core personalizes next), how
- * time flexes by day, week, and season, and the learning experiences under each
- * element. The "Live now" line points to Sierra (#sierra), the evolved model proof
- * point.
+ * Made Precise: the second half of the framework. Same outcomes and a strong
+ * foundation (sections above), made precise through time, talent, and technology,
+ * with relationships at the center and learning beyond the walls of the school.
+ * Academics personalize first. Then how time flexes by day, week, and season, the
+ * Sierra "Live now" line (#sierra), and the learning experiences mapped to the
+ * four outcomes. The three levers use neutral accents: brand color on the site
+ * means a part of the foundation.
  */
 
-const elementStatus = {
-  academic: {
-    what: 'Math, science, reading and writing, and history.',
-    status: 'Personalizes next, by flexing time around each student',
-    next: true,
+const levers = [
+  {
+    name: 'Time',
+    body: 'The schedule follows each student’s needs. Students learn together when that’s what’s needed and on their own when that’s what’s needed, so no one is waiting for help or waiting for the next challenge.',
   },
-  mentoring: {
-    what: 'A long-term mentor and a constant mentor group.',
-    status: 'Already personal to each student, and still improving',
+  {
+    name: 'Talent',
+    body: 'Roles flexible enough for educators to specialize in certain capacities: mentoring, content expertise, learning strategies coaching, and project facilitation, alongside partner educators in the community.',
+    link: { href: '/how-it-works/#educators', label: 'How educator roles work' },
   },
-  ccl: {
-    what: 'Expeditions, internships, college courses, and industry credentials.',
-    status: 'Already personal to each student, and still improving',
-    future: 'Over time, a student can leave for an internship when it’s the right opportunity for them, any week of the year.',
+  {
+    name: 'Technology',
+    body: 'A knowledge graph links every outcome to the experiences that build it, and each student’s week is built from their goals and progress. Technology recommends. People decide.',
+    link: { href: '/how-it-works/#technology', label: 'How the technology works' },
   },
-}
+]
 
 const timescales = [
   {
@@ -63,52 +63,46 @@ export default function NextStep() {
           className="max-w-3xl mb-10"
         >
           <h2 id="next-step-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
-            Excellent, Personalized Learning for Every Student
+            Made Precise Through Time, Talent, and Technology
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
             Different students need different amounts of different supports, by day, by week, and
-            across the year, and we are building a school model where they get that. Every choice
-            about teaching, learning, time, and resources is intentionally aligned to what we want
-            students to know, do, and become.
+            across the year. Summit&rsquo;s next step makes the foundation precise, so every student
+            gets the right experience at the right time, with relationships at the center.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Today, student needs must largely be met within a fixed schedule. In the next model, the
-            schedule is built from each student&rsquo;s needs.
+            Today, student needs must largely be met within a fixed schedule. In Summit&rsquo;s Next
+            Step, the schedule is built from each student&rsquo;s needs, and learning reaches beyond
+            the walls of the school: a student can leave for an internship when it&rsquo;s the right
+            opportunity for them, any week of the year.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
-            Time flexes around each student, starting with the academic core. Educator roles and
-            technology evolve to support it. For Summit, this is a natural next step.
+            We start with academics, making them deeply personalized and more flexible.
           </p>
         </motion.div>
 
-
-        {/* The three pillars: all at every school today; the academic core is next */}
-        <motion.div
+        {/* The three levers */}
+        <motion.ul
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mb-16"
+          className="grid md:grid-cols-3 gap-5 mb-16"
         >
-          <p className="font-bold text-black/80 mb-4">All three pillars exist at every Summit school today.</p>
-          <ul className="grid md:grid-cols-3 gap-5">
-            {ELEMENT_KEYS.map((k) => {
-              const st = elementStatus[k]
-              return (
-                <li
-                  key={k}
-                  className={`rounded-xl border-t-4 ${ELEMENTS[k].topBorder} p-6 ${
-                    st.next ? 'bg-white ring-2 ring-indigo/30' : 'bg-white border border-black/8'
-                  }`}
+          {levers.map((l) => (
+            <li key={l.name} className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/20 p-6 flex flex-col">
+              <h3 className="text-xl font-bold text-indigo mb-2">{l.name}</h3>
+              <p className="text-sm md:text-base text-black/70 leading-relaxed">{l.body}</p>
+              {l.link && (
+                <a
+                  href={l.link.href}
+                  className="mt-auto pt-4 text-sm font-bold text-indigo underline underline-offset-2 hover:text-indigo/80"
                 >
-                  <ElementTag element={k} size="base" />
-                  <p className="text-sm md:text-base text-black/70 leading-relaxed mt-2">{st.what}</p>
-                  <p className={`mt-4 text-sm font-bold ${st.next ? 'text-indigo' : 'text-black/65'}`}>{st.status}</p>
-                  {st.future && <p className="mt-2 text-sm text-black/70 leading-relaxed">{st.future}</p>}
-                </li>
-              )
-            })}
-          </ul>
-        </motion.div>
+                  {l.link.label}
+                </a>
+              )}
+            </li>
+          ))}
+        </motion.ul>
 
         {/* How time flexes */}
         <motion.div
@@ -121,12 +115,12 @@ export default function NextStep() {
             Time Flexes by Day, by Week, and Across the Year
           </h3>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-6 max-w-3xl">
-            The academic core is personalized by flexing time, so students get different amounts of
-            what they need, when they need it.
+            Academics personalize first by flexing time, so students get different amounts of what
+            they need, when they need it.
           </p>
           <ul className="grid md:grid-cols-3 gap-5">
             {timescales.map((t) => (
-              <li key={t.name} className="bg-white rounded-xl border border-black/8 border-t-4 border-t-indigo p-6">
+              <li key={t.name} className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/20 p-6">
                 <h4 className="text-lg font-bold text-indigo mb-2">{t.name}</h4>
                 <p className="text-sm md:text-base text-black/70 leading-relaxed">{t.body}</p>
               </li>
@@ -134,8 +128,8 @@ export default function NextStep() {
           </ul>
           <p className="text-sm md:text-base text-black/75 leading-relaxed mt-5 max-w-3xl">
             <span className="font-bold text-indigo">Live now:</span> Summit Sierra in Seattle is
-            the first proof point of the evolved Summit model, furthest ahead with a more personalized
-            academic core.{' '}
+            the first proof point of the evolved Summit model, furthest ahead with more personalized
+            academics.{' '}
             <a href="#sierra" className="font-bold text-indigo underline underline-offset-2 hover:text-indigo/80">
               See how below.
             </a>

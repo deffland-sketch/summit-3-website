@@ -58,7 +58,7 @@ export const learningExperiences = {
     {
       name: 'Personalized Learning Plan meetings',
       description: 'A student, their mentor, and their family look at the student’s Personalized Learning Plan and pathway together.',
-      eg: 'e.g., PLP check-in, family conference',
+      eg: 'e.g., Personalized Learning Plan check-in, family conference',
       science: 'Goals do the most for learning when they are specific, chosen by the learner, and revisited often. Bringing families into these conversations connects what a student works on at school to the life they want outside it.',
     },
   ],

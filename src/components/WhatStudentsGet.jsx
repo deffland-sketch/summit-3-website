@@ -3,8 +3,8 @@ import { useRef } from 'react'
 import { ElementTag } from './ElementTag'
 
 /*
- * What Students Get: the model. The three elements every Summit student gets
- * (the academic core, a long-term mentor, and career-connected learning through
+ * A Strong Foundation: the three parts of the foundation every Summit student is
+ * guaranteed (academics, a long-term mentor, and career-connected learning through
  * Expeditions), the 2-in-3 stat, and what the community asked us to keep and build.
  * The portrait of a graduate is its own section (WhatWeWant.jsx).
  *
@@ -60,11 +60,12 @@ export default function WhatStudentsGet() {
           className="max-w-3xl mb-10"
         >
           <h2 id="what-students-get-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5">
-            What Students Get
+            A Strong Foundation for Every Student
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Every Summit student gets three things: the academic core, mentoring, and
-            career-connected learning.
+            Every Summit student is guaranteed a strong foundation: academics, mentoring, and
+            career-connected learning. It is the floor every student stands on, and the ceiling
+            stays open.
           </p>
           <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
             Mentoring and career-connected learning are already deeply personal to each student.
@@ -79,7 +80,7 @@ export default function WhatStudentsGet() {
           </p>
         </motion.div>
 
-        {/* The three pillars, at every school today */}
+        {/* The foundation, at every school today */}
         <div className="grid lg:grid-cols-3 lg:items-start gap-5 mb-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -88,14 +89,16 @@ export default function WhatStudentsGet() {
             className="bg-white rounded-xl border border-black/8 border-t-4 border-t-indigo p-6 flex flex-col"
           >
             <ElementTag element="academic" size="xs" className="mb-2" />
-            <h3 className="text-xl font-bold text-indigo mb-1">The Academic Core</h3>
-            <p className="text-sm font-bold italic text-indigo mb-4">College-ready academics at every school</p>
+            <h3 className="text-xl font-bold text-indigo mb-1">Academics</h3>
+            <p className="text-sm font-bold italic text-indigo mb-4">Built around what each student needs</p>
             <p className="text-sm text-black/70 leading-relaxed mb-3">
-              Math, science, reading and writing, and history, taught through direct instruction,
-              practice and feedback, and discussion and dialogue.
+              Math, science, reading and writing, and history, with college-ready expectations.
+              Students learn together when that&rsquo;s what&rsquo;s needed and on their own when
+              that&rsquo;s what&rsquo;s needed, so no one is waiting for help or waiting for the
+              next challenge.
             </p>
             <p className="text-sm text-black/70 leading-relaxed">
-              It is the pillar that personalizes next, by flexing time around each student.
+              Academics are where Summit&rsquo;s next step starts.
             </p>
           </motion.div>
           <motion.div
@@ -230,12 +233,12 @@ export default function WhatStudentsGet() {
           <p className="text-base text-black/75 leading-relaxed mt-5 max-w-3xl">
             These signals match what families across the country are asking for, and what employers
             now expect from graduates. Flexible time brings the same personalization students already
-            get from mentoring and career-connected learning to the academic core.
+            get from mentoring and career-connected learning to academics.
           </p>
         </motion.div>
 
         <p className="text-xs text-black/60 mt-10">
-          Sources: SY26&ndash;27 verified Expeditions roster data; Summit SY25 and SY26 spring student surveys.
+          Sources: verified Expeditions roster data, 2026&ndash;27 school year; Summit spring student surveys, 2024&ndash;25 and 2025&ndash;26 school years.
         </p>
       </div>
     </section>

@@ -2,30 +2,38 @@ import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
 
 /*
- * What We Want for Every Student: the portrait of a graduate. Outcomes, kept
+ * What We Want for Every Student: the four graduate-level outcomes (knowledge,
+ * skills, habits, a viable pathway). Outcomes, kept
  * separate from the model (What Students Get), so the cards use neutral accents
  * rather than element colors.
  */
 
 const outcomes = [
   {
-    title: 'College-Ready Academic Core',
+    title: 'Knowledge',
     subtitle: 'Understanding the world through math, science, history, and language.',
     body: 'Reading and writing with depth. Mathematical reasoning. Scientific inquiry. Civic and historical understanding. The disciplinary knowledge and ways of thinking that prepare students for college, careers, and a life of continued learning.',
     top: 'border-black/15',
     accent: 'text-black/65',
   },
   {
-    title: 'Durable Skills for Thriving in Life',
-    subtitle: 'The transferable capacities that make knowledge usable and life navigable.',
-    body: 'Communication, collaboration, problem-solving, and critical thinking. Self-direction, curiosity, resilience, agency, and interpersonal awareness. Digital and AI fluency: working with the tools that increasingly shape every field and every life.',
+    title: 'Skills',
+    subtitle: 'The transferable capacities that make knowledge usable.',
+    body: 'Communication, collaboration, problem-solving, and critical thinking. Digital and AI fluency: working with the tools that increasingly shape every field and every life.',
     top: 'border-black/15',
     accent: 'text-black/65',
   },
   {
-    title: 'A Pathway and a Clear Next Step',
-    subtitle: 'Direction for life after high school, and a real first step toward it.',
-    body: 'Every student leaves with a pathway, their own plan for the life they want, and a clear next step they are ready to take: college, a credential, a first job, or a high-growth career, with the ability to support themselves along the way. The pathway grows out of years of mentoring and career-connected learning through Expeditions, so students can explain why it fits them.',
+    title: 'Habits',
+    subtitle: 'What carries students through hard work and a changing world.',
+    body: 'Self-direction, curiosity, resilience, agency, and interpersonal awareness. Setting goals, reflecting on progress, and keeping going when the work gets hard.',
+    top: 'border-black/15',
+    accent: 'text-black/65',
+  },
+  {
+    title: 'A Viable Pathway',
+    subtitle: 'Direction for life after high school, and a clear next step toward it.',
+    body: 'Every student leaves with a pathway, their own plan for the life they want, and a clear next step they are ready to take: college, a credential, a first job, or a high-growth career, with the ability to support themselves along the way. The pathway grows out of years of mentoring and career-connected learning, so students can explain why it fits them.',
     note: 'Economic empowerment means a strong first job or credential, earnings that support independence, and real options.',
     top: 'border-black/15',
     accent: 'text-black/65',
@@ -60,14 +68,13 @@ export default function WhatWeWant() {
           <p className="text-lg text-black/70 max-w-3xl mx-auto leading-relaxed">
             Every Summit student builds the foundations of a fulfilled life: purposeful work,
             financial independence, strong relationships, community, and health. They leave with
-            three things: the academics that open doors, the skills that make a life navigable, and
-            a pathway toward what comes next. We measure graduate readiness through the skills,
-            knowledge, and habits students develop and demonstrate.
+            four outcomes: knowledge, skills, habits, and a viable pathway toward what comes next.
+            Every learning experience builds toward one or more of them.
           </p>
         </motion.div>
 
-        {/* Three cards */}
-        <div className="grid md:grid-cols-3 gap-6 mb-10">
+        {/* Four outcomes */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
           {outcomes.map((o, i) => (
             <motion.div
               key={o.title}

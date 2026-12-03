@@ -39,14 +39,14 @@ const foundation = [
   {
     label: 'Academics',
     stat: '+10 points',
-    body: 'in students meeting the ELA standard, SY25 to SY26. Math proficiency also rose by 4%.',
+    body: 'in students meeting the English language arts standard, from the 2024–25 to the 2025–26 school year. Math proficiency also rose by 4%.',
     top: 'border-t-black/15',
     ink: 'text-black/65',
   },
   {
     label: 'A clear next step',
     stat: '100%',
-    body: 'of SY26 graduates graduated and were accepted to at least one college. More than 80% of first-generation graduates have enrolled in college for three straight years.',
+    body: 'of 2025–26 graduates graduated and were accepted to at least one college. More than 80% of first-generation graduates have enrolled in college for three straight years.',
     top: 'border-t-black/15',
     ink: 'text-black/65',
   },
@@ -79,7 +79,7 @@ const examples = [
 ]
 
 const measures = [
-  { label: 'Academic growth', body: 'Growth on MAP for students who start below grade level' },
+  { label: 'Academic growth', body: 'Growth on MAP Growth assessments for students who start below grade level' },
   { label: 'Belonging', body: 'Students feel they belong and can name a trusted adult' },
   { label: 'Ownership', body: 'Students identify what they need and choose the right support' },
   { label: 'Teacher time', body: 'More of teachers’ time goes to high-impact work' },
@@ -124,7 +124,7 @@ export default function Sierra() {
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
             Summit Sierra in Seattle is the first proof point of the evolved Summit model, furthest
-            ahead with a more personalized academic core. Sierra&rsquo;s design team of teachers and students chose this model together, and
+            ahead with more personalized academics. Sierra&rsquo;s design team of teachers and students chose this model together, and
             they are building it on a strong foundation.
           </p>
         </motion.div>
@@ -134,16 +134,16 @@ export default function Sierra() {
           <div className="grid lg:grid-cols-[2fr_3fr] gap-8 lg:gap-12 items-start">
             <div>
               <h3 className="text-xl md:text-2xl font-bold text-indigo mb-3">
-                Starting With Three Learning Experiences in the Academic Core
+                Starting With Three Learning Experiences in Academics
               </h3>
               <p className="text-base text-black/80 leading-relaxed">
-                Sierra is starting with three in the academic core: direct instruction, practice and feedback, and discussion and dialogue.
+                Sierra is starting with three in academics: direct instruction, practice and feedback, and discussion and dialogue.
                 Every student gets all three. What flexes is how much of each.
               </p>
             </div>
             <figure className="bg-white rounded-xl border border-black/8 p-5 md:p-6">
               <figcaption className="text-sm font-bold text-black/70 mb-3">
-                Illustrative: one week in the academic core
+                Illustrative: one week in academics
               </figcaption>
               <ul className="flex flex-wrap gap-x-4 gap-y-1 mb-4" aria-label="Legend">
                 {types.map((t) => (
@@ -315,8 +315,8 @@ export default function Sierra() {
           <div className="bg-white rounded-xl border-l-4 border-black/25 p-5 md:p-6">
             <h4 className="text-lg font-bold text-indigo mb-2">How Results Set the Pace</h4>
             <p className="text-sm md:text-base text-black/75 leading-relaxed">
-              Winter MAP is the early signal. If it shows slower growth than peers, we adjust. If it
-              shows faster growth, we build on what&rsquo;s working. The LEAP survey gives us regular
+              Winter MAP Growth results are the early signal. If they show slower growth than peers, we adjust. If they
+              show faster growth, we build on what&rsquo;s working. The LEAP survey gives us regular
               student feedback along the way.
             </p>
           </div>

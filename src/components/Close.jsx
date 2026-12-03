@@ -99,9 +99,9 @@ export default function Close() {
             the data shows students are getting there.
           </p>
           <p className="border-l-4 border-orange pl-5">
-            Every Summit school already has the academic core, mentoring, and career-connected
-            learning. Running that model with excellence at every school, and personalizing it,
-            starting with the academic core, is the next step, and it takes investment.
+            Every Summit school already stands on a strong foundation of academics, mentoring, and
+            career-connected learning. Making that foundation precise at every school, starting with
+            academics, is the next step, and it takes investment.
             Building the proof point that can move the system takes partners willing to fund it.
           </p>
           <p className="font-bold">

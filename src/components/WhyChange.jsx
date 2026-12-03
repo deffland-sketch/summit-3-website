@@ -14,7 +14,7 @@ const constraints = [
   },
   {
     title: 'The Same Pace for Every Student',
-    body: 'Students arrive with different strengths, interests, and unfinished learning. A fixed pace can’t plan for that.',
+    body: 'Students arrive with different strengths, interests, and unfinished learning. At one pace, some wait for help and others wait for the next challenge.',
     top: 'border-t-black/15',
   },
   {
@@ -43,11 +43,16 @@ export default function WhyChange() {
           className="max-w-3xl mb-10"
         >
           <h2 id="why-change-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
-            Time Is a School&rsquo;s Most Valuable Resource, and 150 Years In, We Still Treat It as Static
+            Students Spend So Much Time Waiting, for Help or for the Next Challenge
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
             Young people are disengaged from school, and recent graduates are underemployed.
             Unemployment for ages 22 to 27 is at a decade high, excluding pandemic years.
+          </p>
+          <p className="text-base md:text-lg text-black/80 leading-relaxed mt-4">
+            Time is a school&rsquo;s most valuable resource, and 150 years in, most schools still treat
+            it as fixed. When every student moves at the same pace, some wait for help while others
+            wait for the next challenge.
           </p>
         </motion.div>
 
