@@ -19,7 +19,7 @@ const levers = [
   },
   {
     name: 'People',
-    body: 'Adults who know each student well and bring deep expertise. Roles are flexible enough for educators to specialize in certain capacities, so each student works with the right adult at the right time, alongside partner educators in the community.',
+    body: 'Adults from the school and throughout the community who know each student well and bring specialized expertise. Roles are flexible enough for educators to specialize in certain capacities, so each student works with the right adult at the right time, alongside partner educators in the community.',
     link: { href: '/how-it-works/#educators', label: 'How educator roles work' },
   },
   {
