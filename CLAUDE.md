@@ -61,7 +61,7 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
    Build, sources
 3b. **WhatWeWant** (`#what-we-want`, mint, nav "Our model") — "Shared Outcomes. Limitless Learning
    Experiences." (slide 9): the outcomes and limitless experiences intro in Cady's words,
-   `ModelVisual` (each student at the center, mentoring across everything, On Campus and In
+   `ModelVisual` (each student at the center, caring adult guidance across everything, On Campus and In
    Community panels of experiences), the walls line, then the four outcome cards
 4. **NextStep** (`#next-step`, nav "How it adapts") — "A School That Adapts to Every Student":
    start with the student, "A Wednesday Morning in a Summit School" (Cady's slides 10 to 12

@@ -3,7 +3,7 @@ import { Character } from './SummitCharacters'
 /*
  * Shared Outcomes, Limitless Learning Experiences: the site version of slide 9 of the
  * source of truth deck (Cady, Dec 3, 2026). Each student sits at the center; learning
- * experiences surround them on campus and in the community, with mentoring spanning both.
+ * experiences surround them on campus and in the community, with caring adult guidance spanning both (Dan, Dec 3: the floor every student is guaranteed).
  * The two settings are soft background tints labeled in text (place, not a part of the
  * model), so color is never the only signal. Stacks to one column on small screens.
  */
@@ -23,13 +23,13 @@ export default function ModelVisual() {
   return (
     <figure className="mx-auto max-w-5xl">
       <figcaption className="sr-only">
-        Each student at the center. Mentoring spans everything. On campus: lab and maker
+        Each student at the center. Caring adult guidance spans everything. On campus: lab and maker
         experiences, tutoring and practice, counseling and wellness, athletics and arts. In the
         community: college courses, internships and work-based learning, and community projects.
       </figcaption>
       <div className="flex justify-center mb-4">
         <span className="bg-white rounded-full border-2 border-indigo px-5 py-2 text-sm font-bold text-indigo">
-          Mentoring, across everything
+          Caring adult guidance, across everything
         </span>
       </div>
       <div className="grid md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-4 md:gap-0">
