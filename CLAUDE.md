@@ -158,6 +158,10 @@ pass there and `-ink` would be wrong.
   action are used verbatim. No em-dashes, no "not X but Y," no deficit framing of educators. Never:
   landed, deliver(ed/able), spine, ship(ping), seat, "accelerat*" for student outcomes, "pathways"
   for groups of schools, or participant counts for the Fall 2025 focus groups.
+  Approved exceptions (Dan, Dec 2026): "flexible groupings and flexible time to accelerate
+  learning" in Why Summit's "How we get there"; and the "rather than" lines in What's Next
+  (the intro "Rather than starting with a fixed set of experiences..." and the Time card's
+  "rather than a constraint those needs must fit inside"). Leave these as written.
 - Numbers: the "Summit's Next Step: Strategy and 3-Year Priorities" source of truth deck (Nov 2026)
   is the source of truth for every number on the site.
 - "People" over "talent" (Dec 3, 2026): the levers are time, people, and technology. Talent read cold while
