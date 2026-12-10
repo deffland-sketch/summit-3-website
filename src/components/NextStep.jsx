@@ -8,8 +8,26 @@ import { useRef } from 'react'
  * then the three resources we organize differently (time, people, technology, as on slide 9
  * and the slide 14 contrasts), how time flexes, and the Sierra "Live now" line. The levers
  * use neutral accents. The learning experiences table (LearningExperiences.jsx) was retired
- * from this page on Dec 3, 2026, when Cady's limitless experiences replaced the eight types.
+ * from this page on Dec 3, 2026, when learning experiences curated with each student replaced
+ * the eight types. The three "for each student" items follow the Dec 2026 strategy language.
  */
+
+// What a school that adapts to every student means for each student. Not model
+// elements, so neutral accents.
+const forEachStudent = [
+  {
+    lead: 'Learning experiences curated for them',
+    body: 'students and adults choose together the experiences each student needs, on campus and in the community.',
+  },
+  {
+    lead: 'A schedule that changes with them',
+    body: 'by the day, the week and across the year, so no one waits for help or for the next challenge.',
+  },
+  {
+    lead: 'A pathway they own',
+    body: 'with their mentor, every experience connects to their goals and their next step.',
+  },
+]
 
 const levers = [
   {
@@ -38,7 +56,7 @@ const timescales = [
     body: 'Each student’s week is built from goal-setting, progress, and which educators and spaces are open. Student and mentor look it over and confirm it.',
   },
   {
-    name: 'Season',
+    name: 'Year',
     body: 'Stretches of the year built around one experience, with academic work pausing and resuming around it: an internship, then a math intensive.',
   },
 ]
@@ -74,6 +92,22 @@ export default function NextStep() {
             adapts to them.
           </p>
         </motion.div>
+
+        {/* What that means for each student */}
+        <motion.ul
+          initial={{ opacity: 0, y: 20 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.6, delay: 0.1 }}
+          className="grid md:grid-cols-3 gap-6 mb-14"
+        >
+          {forEachStudent.map((x) => (
+            <li key={x.lead} className="border-l-2 border-black/20 pl-4">
+              <p className="text-sm md:text-base text-black/75 leading-relaxed">
+                <span className="font-bold text-black">{x.lead}:</span> {x.body}
+              </p>
+            </li>
+          ))}
+        </motion.ul>
 
         {/* A Wednesday morning, a few years from now (Cady's script, slides 10 to 12) */}
         <motion.div
@@ -170,8 +204,7 @@ export default function NextStep() {
           </ul>
           <p className="text-sm md:text-base text-black/75 leading-relaxed mt-5 max-w-3xl">
             <span className="font-bold text-indigo">Live now:</span> Summit Sierra in Seattle is
-            the first proof point of the evolved Summit model, furthest ahead with more personalized
-            academics.{' '}
+            building and proving the full model, starting with personalized academics.{' '}
             <a href="#sierra" className="font-bold text-indigo underline underline-offset-2 hover:text-indigo/80">
               See how below.
             </a>

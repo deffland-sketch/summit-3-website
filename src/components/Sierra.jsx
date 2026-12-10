@@ -120,12 +120,12 @@ export default function Sierra() {
         >
           <p className="text-sm font-bold text-black/60 mb-2">The first proof point</p>
           <h2 id="sierra-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
-            Summit Sierra: The First Proof Point of Summit&rsquo;s Next Step
+            Summit Sierra: Where We Prove the Model
           </h2>
           <p className="text-base md:text-lg text-black/80 leading-relaxed">
-            Summit Sierra in Seattle is the first proof point of the evolved Summit model, furthest
-            ahead with more personalized academics. Sierra&rsquo;s design team of teachers and students chose this model together, and
-            they are building it on a strong foundation.
+            Summit Sierra in Seattle is building and proving the full model: a fully personalized
+            high school. Sierra&rsquo;s design team of teachers and students chose this model
+            together, and they are building it on a strong foundation.
           </p>
         </motion.div>
 
