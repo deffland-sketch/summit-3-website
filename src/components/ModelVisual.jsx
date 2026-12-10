@@ -1,7 +1,7 @@
 import { Character } from './SummitCharacters'
 
 /*
- * Shared Outcomes, Limitless Learning Experiences: the site version of slide 9 of the
+ * Shared outcomes, learning experiences curated with each student: the site version of slide 9 of the
  * source of truth deck (Cady, Dec 3, 2026). Each student sits at the center; learning
  * experiences surround them on campus and in the community, with caring adult guidance spanning both (Dan, Dec 3: the floor every student is guaranteed).
  * The two settings are soft background tints labeled in text (place, not a part of the

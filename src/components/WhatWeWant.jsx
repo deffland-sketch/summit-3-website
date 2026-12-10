@@ -3,10 +3,11 @@ import { useRef } from 'react'
 import ModelVisual from './ModelVisual'
 
 /*
- * Shared Outcomes. Limitless Learning Experiences. (nav "Our model"): Cady's framing from
+ * Shared Outcomes. Learning Experiences Curated for Each Student. (nav "Our model"): Cady's framing from
  * slide 9 of the source of truth deck and her script (Dec 3, 2026). The four
  * graduate-level outcomes stay the same for every student; the learning experiences that
- * build them are limitless, on campus and in the community (ModelVisual). Outcome cards use
+ * build them are learning experiences curated with each student, on campus and in the
+ * community (ModelVisual). Outcome cards use
  * neutral accents.
  */
 
@@ -65,7 +66,7 @@ export default function WhatWeWant() {
             id="what-we-want-heading"
             className="text-3xl md:text-4xl font-bold text-indigo mb-6"
           >
-            Shared Outcomes. Limitless Learning Experiences.
+            Shared Outcomes. Learning Experiences Curated for Each Student.
           </h2>
           <p className="text-lg text-black/70 max-w-3xl mx-auto leading-relaxed mb-4">
             At the heart of Summit&rsquo;s next step are four graduate-level outcomes: knowledge,
@@ -74,15 +75,16 @@ export default function WhatWeWant() {
             work, financial independence, strong relationships, community, and health.
           </p>
           <p className="text-lg text-black/70 max-w-3xl mx-auto leading-relaxed">
-            There are an infinite number of learning experiences that can help young people reach
-            those outcomes. A chemistry lab, a math workshop, an internship, a conversation with a
-            mentor, a counseling session, a college course, or a season on an athletic team. Any one
-            of them can build more than one outcome. Our commitment to the outcomes is unwavering.
-            How each student gets there can be different.
+            Many different learning experiences can help young people reach those outcomes: a
+            chemistry lab, a math workshop, an internship, a conversation with a mentor, a counseling
+            session, a college course, or a season on an athletic team. Students and adults choose
+            together the experiences each student needs, and any one of them can build more than one
+            outcome. Our commitment to the outcomes is unwavering. How each student gets there can be
+            different.
           </p>
         </motion.div>
 
-        {/* Each student at the center of limitless learning experiences */}
+        {/* Each student at the center of learning experiences curated with each student */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}

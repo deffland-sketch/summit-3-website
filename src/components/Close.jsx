@@ -102,7 +102,8 @@ export default function Close() {
             Every Summit school already builds on twenty years of mentoring, career-connected
             learning, and college-ready academics. Building a school that adapts to every student,
             with our whole community as a resource for learning, is the next step, and it takes investment.
-            Building the proof point that can move the system takes partners willing to fund it.
+            Proving the model at Sierra, and building the talent system and infrastructure to bring
+            it to every school, takes partners willing to invest in it.
           </p>
           <p className="font-bold">
             The tools exist. The team is in place. The track record is real. We're inviting you to

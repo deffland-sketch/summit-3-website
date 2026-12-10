@@ -39,17 +39,24 @@ export default function WhySummit() {
             another significant step.
           </p>
           <p>
-            Summit will prove a school model where every student gets what they need, when they
-            need it, to attain economic empowerment and lead a fulfilled life.
+            By 2030, Summit will prove a model where every student gets what they need, when they
+            need it, to attain economic empowerment and lead a fulfilled life in a rapidly changing
+            world.
           </p>
           <p>
             We mean <span className="font-bold text-indigo">prove</span>, deliberately: a model we
             build, operate in public schools, measure, and share with the field.
           </p>
           <p>
+            How we get there: Summit Sierra proves the full model, every other Summit school begins
+            using flexible groupings and flexible time to accelerate learning, and as an organization
+            we build one coherent talent system and the infrastructure for the AI era to bring the
+            model to every school.
+          </p>
+          <p>
             And the moment is right. The demand for this kind of school has never been clearer, and
-            for the first time the technology exists to make flexible time possible for every student
-            at the scale of a real public system.
+            for the first time, AI makes it possible to handle the complexity of flexible time for
+            every student at the scale of a real public system.
           </p>
           <p>
             And this is about more than better Summit schools. Our democracy needs people who can

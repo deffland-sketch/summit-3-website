@@ -1,6 +1,6 @@
 # Summit's Next Step Website
 
-Single-page narrative website for Summit Public Schools' next step (shared outcomes, limitless learning experiences designed around each student, on campus and in the community, enabled by time, people, and technology) — a pitch/concept note for funders and partners.
+Single-page narrative website for Summit Public Schools' next step (shared outcomes, learning experiences curated with each student, on campus and in the community, enabled by time, people, and technology) — a pitch/concept note for funders and partners.
 
 **Naming:** the public name is "Summit's Next Step" (nav logo, page title, Hero). Never use "Summit 3.0" in rendered copy; the CEO prefers it retired. Where a sentence needs a subject, describe the model plainly ("flexible time", "Summit's school model"). Internal source documents keep their own titles (e.g. "How Summit 3.0 Works") in code comments.
 
@@ -13,15 +13,15 @@ Single-page narrative website for Summit Public Schools' next step (shared outco
   `src/how-it-works.jsx` → `HowItWorks.jsx`, served at `/how-it-works/`)
 - `npm run dev` / `npm run build` / `npm run lint`
 
-## The model: shared outcomes, limitless learning experiences (Cady, Dec 3, 2026)
+## The model: shared outcomes, learning experiences curated with each student (Cady, Dec 3, 2026; language updated Dec 2026)
 
 Cady's framing from the source of truth deck (slides 5 to 14) and her script, which replaced
 the "strong foundation, made precise" framing the same day. **A school is three things**: the
 young people it serves, the outcomes we want for them, and the resources we organize. **The
 four graduate-level outcomes** (knowledge, skills, habits, a viable pathway) are the constant.
-**Learning experiences are limitless** (a chemistry lab, a math workshop, an internship, a
-mentor conversation, a counseling session, a college course, an athletic team) and designed
-around each student, on campus and in the community; the walls of the building no longer set
+**Learning experiences are curated with each student** (a chemistry lab, a math workshop, an
+internship, a mentor conversation, a counseling session, a college course, an athletic team):
+students and adults choose them together, on campus and in the community; the walls of the building no longer set
 the boundaries of a Summit education. What gets redesigned is how we organize **time, people
 (adult expertise), and technology**: time around students (the schedule is an output of student
 needs), expertise around student needs, technology as infrastructure for human-to-human
@@ -33,6 +33,10 @@ learning are named strengths; academics is where growth becomes consistent for e
 The three parts keep the one color coding: **Academics** (indigo, darkest), **Mentoring** (teal,
 medium), **Career-Connected Learning** (orange, lightest). Lunch is a light neutral gray, never on
 a key. On campus and in community (ModelVisual) are soft mint and peach panels labeled in text.
+
+**Strategy (Dec 2026):** Sierra proves the model while every other school begins using flexible
+groupings and flexible time, and the organization builds one coherent talent system and the
+infrastructure for the AI era. The word "limitless" is retired (and "infinite" with it).
 
 - `src/elements.js` defines each part's label, fill, ink, and Tailwind classes;
   `ElementTag` / `ElementLegend` (`components/ElementTag.jsx`) pair every swatch with its label.
@@ -52,22 +56,27 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
 
 1. **Hero** — H1 "Every student is equipped to lead a fulfilled life." with the five
    fulfilled-life pills (Purposeful Work · Financial Independence · Strong Relationships ·
-   Community · Health, neutral dots), strategy subhead ("Every student gets what they need, when they need it."), earnings line, stats, quote
+   Community · Health, neutral dots), strategy subhead ("Every student gets what they need, when they need it."
+   then "a school that adapts to every student": the same four outcomes, learning experiences
+   curated with each student, and a schedule that changes with them), earnings line, stats, quote
 2. **WhyChange** (`#why-change`) — "Students Spend So Much Time Waiting, for Help or for the Next Challenge": the concern, the 150-years time argument, constraint cards, Gallup stat
 3. **WhatStudentsGet** (`#what-students-get`, nav "Foundation") — "Building From the Foundation We
    Already Have" (Cady's Point A, slide 7): today's three pillars as cards (Academics with
    college-ready expectations; A Long-Term Mentor with the 89% tile; Career-Connected Learning
    through Expeditions with expose/explore/pursue and the 2,245 placements), "2 in 3", Keep and
    Build, sources
-3b. **WhatWeWant** (`#what-we-want`, mint, nav "Our model") — "Shared Outcomes. Limitless Learning
-   Experiences." (slide 9): the outcomes and limitless experiences intro in Cady's words,
+3b. **WhatWeWant** (`#what-we-want`, mint, nav "Our model") — "Shared Outcomes. Learning Experiences
+   Curated for Each Student." (slide 9): the outcomes, then the learning experiences students and
+   adults choose together,
    `ModelVisual` (each student at the center, caring adult guidance across everything, On Campus and In
    Community panels of experiences), the walls line, then the four outcome cards
 4. **NextStep** (`#next-step`, nav "How it adapts") — "A School That Adapts to Every Student":
-   start with the student, "A Wednesday Morning in a Summit School" (Cady's slides 10 to 12
+   start with the student, three neutral "for each student" items (learning experiences curated
+   for them, a schedule that changes with them, a pathway they own), "A Wednesday Morning in a
+   Summit School" (Cady's slides 10 to 12
    narrative), "How We Organize Our Resources" (time, people, technology in her slide 14
-   contrasts; People and Technology link to How It Works), time by day/week/season with the
-   Sierra "Live now" link. `LearningExperiences.jsx` and `StudentCircle.jsx` are no longer
+   contrasts; People and Technology link to How It Works), time by day/week/year with the
+   Sierra "Live now" link (Sierra is building and proving the full model). `LearningExperiences.jsx` and `StudentCircle.jsx` are no longer
    rendered (kept in the repo)
 5. **Motivation** (`#purpose-to-motivation`, mint, above Amara's week by choice) — "What Gets Students
    Started, and What Keeps Them Going": Purpose + Relevance = Motivation (relevance built by a
@@ -75,11 +84,12 @@ a skip link, a sticky `Nav` (section links plus How It Works), and `SiteFooter`:
    neutral accents, 69% stat, self-determination theory source line
 6. **AWeek** (`#a-week`) — "A Week Built Around Amara", blocks colored by element (Lunch gray, off the key),
    tabbed against a traditional bell schedule
-8. **Sierra** (`#sierra`, peach/10) — first proof point of the evolved Summit model (Cady's framing; never "the first school flexing time"), eyebrow "The first proof point" (the one
+8. **Sierra** (`#sierra`, peach/10) — "Summit Sierra: Where We Prove the Model": building and proving the full model, a fully personalized high school (never "the first school flexing time"), eyebrow "The first proof point" (the one
    exception to the no-eyebrow rule); three academic-core learning experiences in indigo shades
-9. **WhySummit** (`#why-summit`) — the democracy paragraph from Cady's slide 13, the 2030 sentence ("Summit will prove a school model where
+9. **WhySummit** (`#why-summit`) — the democracy paragraph from Cady's slide 13, the 2030 sentence ("By 2030, Summit will prove a model where
    every student gets what they need, when they need it, to attain economic empowerment and
-   lead a fulfilled life."), "prove," why now, outcome stats, track record
+   lead a fulfilled life in a rapidly changing world."), "prove," "How we get there" (Sierra,
+   flexible groupings and time at every other school, talent system and AI-era infrastructure), why now (AI), outcome stats, track record
 10. **Close** (`#invitation`) — North Star headline, the three-elements investment line, CTA, "Get in touch" email link, bios
 
 How It Works page (`HowItWorks.jsx`): **WholeSchool** (`#whole-school`, mint, 200 students across a
@@ -148,6 +158,10 @@ pass there and `-ink` would be wrong.
   action are used verbatim. No em-dashes, no "not X but Y," no deficit framing of educators. Never:
   landed, deliver(ed/able), spine, ship(ping), seat, "accelerat*" for student outcomes, "pathways"
   for groups of schools, or participant counts for the Fall 2025 focus groups.
+  Approved exceptions (Dan, Dec 2026): "flexible groupings and flexible time to accelerate
+  learning" in Why Summit's "How we get there"; and the "rather than" lines in What's Next
+  (the intro "Rather than starting with a fixed set of experiences..." and the Time card's
+  "rather than a constraint those needs must fit inside"). Leave these as written.
 - Numbers: the "Summit's Next Step: Strategy and 3-Year Priorities" source of truth deck (Nov 2026)
   is the source of truth for every number on the site.
 - "People" over "talent" (Dec 3, 2026): the levers are time, people, and technology. Talent read cold while
@@ -155,7 +169,8 @@ pass there and `-ink` would be wrong.
   foundation-plus-fourth-part circle (`public/model/student-center*.png`, `StudentCircle.jsx`) was
   retired the same day when Cady skipped that slide.
 - Use universal language over Summit program terms: "clear next step" (never "Concrete Next Step").
-- Model terms: "limitless learning experiences" and "shared outcomes" for the model; "three pillars"
+- Model terms: "learning experiences curated with each student" and "shared outcomes" for the
+  model (never "limitless" or "infinite"); "three pillars"
   only for today's model; never "elements" in copy; "academics" (never "academic core", never "academic foundations"); "Career-Connected Learning" is the
   element and Expeditions is Summit's program within it; "practice and feedback" (never "applied
   practice"); "learning experiences" (never "experience types", never "eight"). No acronyms in
