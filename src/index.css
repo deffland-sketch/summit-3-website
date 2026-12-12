@@ -11,6 +11,11 @@
   --color-tan-grey: #96a0ab;
   /* Pale teal-tinted section background */
   --color-mint: #ebf5f0;
+  /* Brand tints used as full-width section fields (Dec 11, 2026 design pass) */
+  --color-peach-tint: #faf0e6;
+  --color-blue-tint: #f0f7fa;
+  /* Light blue tint 1 from the brand guide: Sierra's field, a clear turn from the white sections around it */
+  --color-blue-mid: #b9dce6;
   /* Lunch: the one light neutral outside the three model elements */
   --color-lunch: #d5d9de;
 

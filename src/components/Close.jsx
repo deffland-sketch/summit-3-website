@@ -12,7 +12,7 @@ const founders = [
     name: 'Cady Ching',
     role: 'Chief Executive Officer',
     photo: null,
-    bio: 'Leads Summit Public Schools and the work toward its 2030 ambition. Brings deep operating experience across public school networks and a long track record of moving systems toward what students actually need.',
+    bio: 'Leads Summit Public Schools and its next step. Brings deep operating experience across public school networks and a long track record of moving systems toward what students actually need.',
   },
   {
     name: 'Dan Effland',
@@ -77,7 +77,7 @@ export default function Close() {
       id="invitation"
       aria-labelledby="invitation-heading"
     >
-      <div className="max-w-4xl mx-auto">
+      <div className="max-w-6xl mx-auto"><div className="max-w-4xl">
         <motion.h2
           initial={{ opacity: 0, y: 16 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -147,13 +147,13 @@ export default function Close() {
           initial={{ opacity: 0 }}
           animate={inView ? { opacity: 1 } : {}}
           transition={{ duration: 0.6, delay: 0.7 }}
-          className="mt-14 text-center"
+          className="mt-14"
         >
-          <span className="text-white font-bold text-lg tracking-wide">
+          <span className="text-white font-bold text-lg">
             Summit Public Schools
           </span>
         </motion.div>
-      </div>
+      </div></div>
     </section>
   )
 }

@@ -10,7 +10,7 @@ import { ElementTag } from './ElementTag'
  */
 export default function LearningScience() {
   return (
-    <section className="py-16 md:py-24 px-6 bg-white" id="learning-science" aria-labelledby="learning-science-heading">
+    <section className="py-24 md:py-32 px-6 bg-white" id="learning-science" aria-labelledby="learning-science-heading">
       <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -19,7 +19,7 @@ export default function LearningScience() {
           transition={{ duration: 0.5 }}
           className="max-w-3xl mb-10"
         >
-          <h2 id="learning-science-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
+          <h2 id="learning-science-heading" className="text-4xl md:text-5xl font-bold text-indigo leading-[1.08] mb-6">
             The Learning Science Behind Each Learning Experience
           </h2>
         </motion.div>

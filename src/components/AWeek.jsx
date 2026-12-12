@@ -108,7 +108,7 @@ export default function AWeek() {
 
   return (
     <section
-      className="py-20 md:py-28 px-6 bg-white"
+      className="py-24 md:py-32 px-6 bg-white"
       ref={ref}
       id="a-week"
       aria-labelledby="a-week-heading"
@@ -120,10 +120,10 @@ export default function AWeek() {
           transition={{ duration: 0.6 }}
           className="max-w-3xl mb-10"
         >
-          <h2 id="a-week-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5">
+          <h2 id="a-week-heading" className="text-4xl md:text-5xl font-bold text-indigo leading-[1.08] mb-6">
             A Week Built Around Amara
           </h2>
-          <p className="text-base md:text-lg text-black/80 leading-relaxed">
+          <p className="text-lg text-black leading-relaxed">
             Amara&rsquo;s week is built around her goals, her progress, and her mentor. She is
             curious about journalism, so her argument essay and a day in a newsroom sit in the same
             week, and the writing has a reason to be good.
@@ -138,11 +138,11 @@ export default function AWeek() {
               initial={{ opacity: 0, y: 20 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: 0.1 * (i + 1) }}
-              className="bg-black/[0.03] rounded-xl border-t-4 border-black/15 p-6"
+              className="bg-mint rounded-2xl p-6"
             >
               <p className="text-sm font-bold text-black/65 mb-1">{s.when}</p>
               <h3 className="text-lg font-bold text-indigo mb-2">{s.title}</h3>
-              <p className="text-sm md:text-base text-black/75 leading-relaxed">{s.body}</p>
+              <p className="text-sm md:text-base text-black leading-relaxed">{s.body}</p>
             </motion.li>
           ))}
         </ol>
@@ -206,12 +206,12 @@ export default function AWeek() {
                 ))}
               </div>
               <div className="grid md:grid-cols-2 gap-4 mt-6">
-                <p className="text-sm md:text-base text-black/75 leading-relaxed border-l-4 border-black/20 pl-4">
+                <p className="text-sm md:text-base text-black leading-relaxed border-l-4 border-orange pl-4">
                   <span className="font-bold text-black">Tuesday, 10:30.</span> Her draft showed two
                   writing skills within reach, so a small-group lesson was added overnight. Her phone
                   showed the change that morning.
                 </p>
-                <p className="text-sm md:text-base text-black/75 leading-relaxed border-l-4 border-black/20 pl-4">
+                <p className="text-sm md:text-base text-black leading-relaxed border-l-4 border-orange pl-4">
                   <span className="font-bold text-black">Thursday, 11:30.</span> AI scored her essay
                   against the writing rubric, her content expert agreed, and the assessment was booked.
                 </p>

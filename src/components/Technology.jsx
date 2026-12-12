@@ -33,22 +33,22 @@ export default function Technology() {
 
   return (
     <section
-      className="py-16 md:py-24 px-6 bg-peach/10"
+      className="py-24 md:py-32 px-6 bg-blue-tint"
       ref={ref}
       id="technology"
       aria-labelledby="technology-heading"
     >
-      <div className="max-w-5xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
           className="max-w-3xl mb-10"
         >
-          <h2 id="technology-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5">
+          <h2 id="technology-heading" className="text-4xl md:text-5xl font-bold text-indigo leading-[1.08] mb-6">
             Technology Recommends. People Decide.
           </h2>
-          <p className="text-base md:text-lg text-black/80 leading-relaxed">
+          <p className="text-lg text-black leading-relaxed">
             Technology does the measuring, connecting, and scheduling, so educators spend their time
             on mentoring, content expertise, and facilitation. Some of the most important parts of
             the day have no screen at all: community, discussion, real-world experience, and time to
@@ -64,10 +64,10 @@ export default function Technology() {
               initial={{ opacity: 0, y: 20 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: 0.08 * (i + 1) }}
-              className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/15 p-6"
+              className="bg-white rounded-xl border border-black/8 p-6"
             >
               <h3 className="text-lg font-bold text-indigo mb-2">{l.name}</h3>
-              <p className="text-sm md:text-base text-black/70 leading-relaxed">{l.body}</p>
+              <p className="text-base text-black leading-relaxed">{l.body}</p>
             </motion.li>
           ))}
         </ul>
@@ -75,7 +75,7 @@ export default function Technology() {
         <div className="grid md:grid-cols-2 gap-5">
           <div className="bg-white rounded-xl border border-black/8 p-6">
             <h3 className="text-lg font-bold text-indigo mb-2">How We Keep Students Safe</h3>
-            <p className="text-sm md:text-base text-black/70 leading-relaxed">
+            <p className="text-base text-black leading-relaxed">
               The system runs on student data, so protecting it is part of the design. Families own
               their student&rsquo;s information. The model checks its own recommendations for bias, and
               an educator is always in the loop to make the final decision about a student.
@@ -83,7 +83,7 @@ export default function Technology() {
           </div>
           <div className="bg-white rounded-xl border border-black/8 p-6">
             <h3 className="text-lg font-bold text-indigo mb-2">How Learning Is Verified</h3>
-            <p className="text-sm md:text-base text-black/70 leading-relaxed">
+            <p className="text-base text-black leading-relaxed">
               AI evaluates student work against Summit&rsquo;s rubrics and exemplars, and educators
               review it, add their own feedback, and override when needed. The diploma comes when every
               required competency is validated, on each student&rsquo;s own timeline.
@@ -91,7 +91,7 @@ export default function Technology() {
           </div>
         </div>
 
-        <p className="text-sm md:text-base text-black/75 leading-relaxed mt-6 max-w-3xl">
+        <p className="text-base text-black leading-relaxed mt-6 max-w-3xl">
           <span className="font-bold text-indigo">Live now:</span> adaptive practice tools, a
           student-facing scheduling tool co-built with a partner, an AI-enabled career exploration
           platform, and an AI literacy program across schools.

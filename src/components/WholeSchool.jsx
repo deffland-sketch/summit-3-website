@@ -356,7 +356,7 @@ export default function WholeSchool() {
 
   return (
     <section
-      className="py-16 md:py-24 px-6 bg-mint text-black"
+      className="py-24 md:py-32 px-6 bg-mint text-black"
       ref={ref}
       id="whole-school"
       aria-labelledby="whole-school-heading"
@@ -366,12 +366,12 @@ export default function WholeSchool() {
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="text-center mb-6"
+          className="grid lg:grid-cols-12 gap-8 lg:gap-12 mb-12"
         >
-          <h2 id="whole-school-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-4">
+          <h2 id="whole-school-heading" className="lg:col-span-6 text-4xl md:text-5xl font-bold text-indigo leading-[1.08]">
             The Whole School in a Day
           </h2>
-          <p className="text-black/80 max-w-2xl mx-auto">
+          <p className="lg:col-span-6 lg:pt-2 text-lg text-black leading-relaxed">
             200 students. 16 educators and about 50 partner educators. A home base, with the city as
             the rest of the campus.
           </p>
