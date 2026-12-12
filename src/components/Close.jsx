@@ -147,9 +147,9 @@ export default function Close() {
           initial={{ opacity: 0 }}
           animate={inView ? { opacity: 1 } : {}}
           transition={{ duration: 0.6, delay: 0.7 }}
-          className="mt-14 text-center"
+          className="mt-14"
         >
-          <span className="text-white font-bold text-lg tracking-wide">
+          <span className="text-white font-bold text-lg">
             Summit Public Schools
           </span>
         </motion.div>

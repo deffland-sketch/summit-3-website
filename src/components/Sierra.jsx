@@ -1,18 +1,16 @@
-import { motion, useInView } from 'framer-motion'
-import { Fragment, useRef } from 'react'
-import { ElementTag } from './ElementTag'
+import { LoopIcon } from './Icons'
 
 /*
- * Summit Sierra: the first proof point. Sits after Technology and right before
- * Why Summit, so the model is fully described before the proof point. Copy is from Dan's Nov 2026 spec, drawn from the Sierra 11/9
- * site visit deck. Visuals vary on purpose (stacked bars, a day-shape strip, a
- * progression strip, stat tiles, a three-step loop) so the section does not read
- * as a wall of cards. Every color is paired with a text label.
+ * Summit Sierra: the first proof point (Dec 11, 2026 redesign). Copy is from Dan's Nov 2026
+ * spec, drawn from the Sierra 11/9 site visit deck. One light blue field; the heading and
+ * intro, then the foundation as a band of big numbers; then four rows, each with its
+ * heading and short text on the left and one picture on the right: the week in academics
+ * (stacked bars), the shape of a day (morning and afternoon in academics shades with
+ * mentoring running under the whole day, then the rising steps of student ownership), the
+ * listen, adjust, check again loop with what we heard and changed, and the five measures.
+ * Every color is paired with a text label.
  */
 
-// The three academic-core learning experiences Sierra starts with, in three shades
-// of the Academic Core indigo (darkest to lightest), each with its label in the
-// legend. `text` is the segment label color chosen for contrast against the fill.
 const types = [
   { key: 'di', label: 'Direct instruction', color: '#4b4b96', text: 'text-white' },
   { key: 'pf', label: 'Practice and feedback', color: '#8585bf', text: 'text-black' },
@@ -25,14 +23,13 @@ const students = [
   { name: 'Student C', mix: { di: 20, pf: 30, dd: 50 } },
 ]
 
-const progression = ['Structured', 'Guided choice', 'More independence', 'Student ownership']
-// Rising neutral intensity carries the progression (it is not a model element);
-// each step also has its label.
-const progressionStyle = [
-  'bg-black/[0.05] text-black',
-  'bg-black/10 text-black',
-  'bg-black/20 text-black',
-  'bg-black/75 text-white',
+// How student ownership grows, drawn as rising steps: height and darkness carry the
+// order (not a model element), and every step has its label.
+const progression = [
+  { label: 'Structured', h: 'h-8', w: 'w-1/4', fill: 'bg-black/10' },
+  { label: 'Guided choice', h: 'h-14', w: 'w-2/4', fill: 'bg-black/20' },
+  { label: 'More independence', h: 'h-20', w: 'w-3/4', fill: 'bg-black/35' },
+  { label: 'Student ownership', h: 'h-28', w: 'w-full', fill: 'bg-black/75' },
 ]
 
 const foundation = [
@@ -40,22 +37,16 @@ const foundation = [
     label: 'Academics',
     stat: '+10 points',
     body: 'in students meeting the English language arts standard, from the 2024–25 to the 2025–26 school year. Math proficiency also rose by 4%.',
-    top: 'border-t-black/15',
-    ink: 'text-black/65',
   },
   {
     label: 'A clear next step',
     stat: '100%',
     body: 'of 2025–26 graduates graduated and were accepted to at least one college. More than 80% of first-generation graduates have enrolled in college for three straight years.',
-    top: 'border-t-black/15',
-    ink: 'text-black/65',
   },
   {
     label: 'Teams',
     stat: null,
     body: 'Students stayed, key teachers stayed, and the team chose and designed this model together.',
-    top: 'border-t-black/15',
-    ink: 'text-black/65',
   },
 ]
 
@@ -86,243 +77,230 @@ const measures = [
   { label: 'A clear next step', body: 'On-track progress toward high-value credentials, early college credit, and a clear next step before graduation' },
 ]
 
-function Sub({ children, className = '' }) {
+function Row({ title, intro, children }) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.5 }}
-      className={className}
-    >
-      {children}
-    </motion.div>
+    <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 pt-12 md:pt-14 mt-12 md:mt-14 border-t-2 border-indigo/20">
+      <div className="lg:col-span-4">
+        <h3 className="text-2xl md:text-3xl font-bold text-indigo leading-tight mb-4">{title}</h3>
+        <div className="text-lg text-black leading-relaxed space-y-3">{intro}</div>
+      </div>
+      <div className="lg:col-span-8">{children}</div>
+    </div>
   )
 }
 
 export default function Sierra() {
-  const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-100px' })
-
   return (
-    <section
-      className="py-24 md:py-32 px-6 bg-blue-tint"
-      ref={ref}
-      id="sierra"
-      aria-labelledby="sierra-heading"
-    >
+    <section className="py-24 md:py-32 px-6 bg-blue-tint" id="sierra" aria-labelledby="sierra-heading">
       <div className="max-w-6xl mx-auto">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-          className="max-w-3xl mb-14"
-        >
-          <p className="text-sm font-bold text-black/60 mb-2">The first proof point</p>
-          <h2 id="sierra-heading" className="text-4xl md:text-5xl font-bold text-indigo leading-[1.08] mb-6">
-            Summit Sierra: Where We Prove the Model
-          </h2>
-          <p className="text-lg text-black leading-relaxed">
+        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12">
+          <div className="lg:col-span-7">
+            <p className="text-base font-bold text-black/75 mb-3">The first proof point</p>
+            <h2 id="sierra-heading" className="text-4xl md:text-5xl font-bold text-indigo leading-[1.08]">
+              Summit Sierra: Where We Prove the Model
+            </h2>
+          </div>
+          <p className="lg:col-span-5 lg:pt-10 text-lg text-black leading-relaxed">
             Summit Sierra in Seattle is building and proving the full model: a fully personalized
             high school. Sierra&rsquo;s design team of teachers and students chose this model
             together, and they are building it on a strong foundation.
           </p>
-        </motion.div>
+        </div>
 
-        {/* 1. Three learning experiences in the academic core */}
-        <Sub className="mb-16">
-          <div className="grid lg:grid-cols-[2fr_3fr] gap-8 lg:gap-12 items-start">
-            <div>
-              <h3 className="text-xl md:text-2xl font-bold text-indigo mb-3">
-                Starting With Three Learning Experiences in Academics
-              </h3>
-              <p className="text-base text-black/80 leading-relaxed">
-                Sierra is starting with three in academics: direct instruction, practice and feedback, and discussion and dialogue.
-                Every student gets all three. What flexes is how much of each.
-              </p>
-            </div>
-            <figure className="bg-white rounded-xl border border-black/8 p-5 md:p-6">
-              <figcaption className="text-sm font-bold text-black/70 mb-3">
-                Illustrative: one week in academics
-              </figcaption>
-              <ul className="flex flex-wrap gap-x-4 gap-y-1 mb-4" aria-label="Legend">
-                {types.map((t) => (
-                  <li key={t.key} className="flex items-center gap-1.5 text-xs text-black/75">
-                    <span className="w-3 h-3 rounded-sm" style={{ backgroundColor: t.color }} aria-hidden="true" />
-                    {t.label}
+        {/* The foundation, as a band of numbers */}
+        <div className="mt-14 bg-white rounded-[2rem] p-7 md:p-10">
+          <h3 className="text-xl font-bold text-indigo mb-7">The Foundation Sierra Is Building On</h3>
+          <ul className="grid md:grid-cols-3 gap-8 md:gap-10">
+            {foundation.map((f) => (
+              <li key={f.label} className="md:border-l-2 md:border-indigo/20 md:pl-8 first:border-0 first:pl-0">
+                <p className="text-base font-bold text-black mb-2">{f.label}</p>
+                {f.stat ? (
+                  <>
+                    <p className="text-5xl md:text-6xl font-bold text-indigo leading-none mb-3">{f.stat}</p>
+                    <p className="text-base text-black leading-relaxed">{f.body}</p>
+                  </>
+                ) : (
+                  <p className="text-2xl font-bold text-indigo leading-snug">{f.body}</p>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <Row
+          title="Starting With Three Learning Experiences in Academics"
+          intro={
+            <p>
+              Sierra is starting with three in academics: direct instruction, practice and feedback,
+              and discussion and dialogue. Every student gets all three. What flexes is how much of each.
+            </p>
+          }
+        >
+          <figure className="bg-white rounded-[1.5rem] p-6 md:p-8">
+            <figcaption className="text-base font-bold text-black mb-4">Illustrative: one week in academics</figcaption>
+            <ul className="flex flex-wrap gap-x-5 gap-y-1 mb-5" aria-label="Legend">
+              {types.map((t) => (
+                <li key={t.key} className="flex items-center gap-2 text-sm text-black">
+                  <span className="w-3.5 h-3.5 rounded-sm" style={{ backgroundColor: t.color }} aria-hidden="true" />
+                  {t.label}
+                </li>
+              ))}
+            </ul>
+            <ul className="space-y-3">
+              {students.map((s) => {
+                const desc = types.map((t) => `${t.label.toLowerCase()} ${s.mix[t.key]}%`).join(', ')
+                return (
+                  <li key={s.name} className="grid grid-cols-[5rem_1fr] items-center gap-3">
+                    <span className="text-sm font-bold text-black">{s.name}</span>
+                    <div className="flex h-11 rounded-lg overflow-hidden" role="img" aria-label={`${s.name}: ${desc}`}>
+                      {types.map((t) => (
+                        <div
+                          key={t.key}
+                          className={`flex items-center justify-center text-sm font-bold ${t.text}`}
+                          style={{ width: `${s.mix[t.key]}%`, backgroundColor: t.color }}
+                          aria-hidden="true"
+                        >
+                          {s.mix[t.key]}%
+                        </div>
+                      ))}
+                    </div>
                   </li>
-                ))}
-              </ul>
-              <ul className="space-y-3">
-                {students.map((s) => {
-                  const desc = types.map((t) => `${t.label.toLowerCase()} ${s.mix[t.key]}%`).join(', ')
-                  return (
-                    <li key={s.name} className="grid grid-cols-[4.75rem_1fr] items-center gap-3">
-                      <span className="text-sm font-bold text-black/80">{s.name}</span>
-                      <div className="flex h-9 rounded-md overflow-hidden" role="img" aria-label={`${s.name}: ${desc}`}>
-                        {types.map((t) => (
-                          <div
-                            key={t.key}
-                            className={`flex items-center justify-center text-xs font-bold ${t.text}`}
-                            style={{ width: `${s.mix[t.key]}%`, backgroundColor: t.color }}
-                            aria-hidden="true"
-                          >
-                            {s.mix[t.key]}%
-                          </div>
-                        ))}
-                      </div>
-                    </li>
-                  )
-                })}
-              </ul>
-            </figure>
-          </div>
-        </Sub>
+                )
+              })}
+            </ul>
+          </figure>
+        </Row>
 
-        {/* 2. A day at Sierra today: the day's shape, then the progression */}
-        <Sub className="mb-16">
-          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-5">A Day at Sierra Today</h3>
-          <div className="grid md:grid-cols-2 gap-3">
-            <div className="rounded-xl bg-white border-t-4 border-indigo p-5">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <p className="text-sm font-bold text-indigo">Morning</p>
-                <ElementTag element="academic" size="xs" />
-              </div>
-              <p className="text-lg font-bold text-indigo mt-1">Collaborative learning</p>
-              <p className="text-sm text-black/60 mt-0.5">Three 50-minute blocks on an A/B schedule</p>
-              <p className="text-sm md:text-base text-black leading-relaxed mt-3">
-                Socratic seminars, labs, book talks, and peer collaboration
+        <Row
+          title="A Day at Sierra Today"
+          intro={
+            <>
+              <p>
+                Mornings are collaborative learning. Afternoons are student-directed. Mentoring runs
+                through the whole day.
               </p>
-            </div>
-            <div className="rounded-xl bg-white border-t-4 border-indigo p-5">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <p className="text-sm font-bold text-indigo">Afternoon</p>
-                <ElementTag element="academic" size="xs" />
+              <p>Our aim this spring: students build part of their own weekly schedule.</p>
+            </>
+          }
+        >
+          <figure className="bg-white rounded-[1.5rem] p-6 md:p-8">
+            <figcaption className="sr-only">
+              The shape of a day at Sierra: a morning of collaborative learning in three 50-minute blocks on
+              an A/B schedule, an afternoon of student-directed learning in about a 2.5-hour block, and
+              mentoring through the whole day in three touchpoints.
+            </figcaption>
+            <div className="grid sm:grid-cols-[3fr_2.5fr] gap-1.5" aria-hidden="true">
+              <div className="rounded-t-xl bg-indigo text-white p-5">
+                <p className="text-sm font-bold text-white/85">Morning</p>
+                <p className="text-lg font-bold leading-snug mt-1">Collaborative learning</p>
+                <p className="text-sm text-white/90 mt-1">Three 50-minute blocks on an A/B schedule</p>
+                <p className="text-sm text-white mt-3 leading-relaxed">Socratic seminars, labs, book talks, and peer collaboration</p>
               </div>
-              <p className="text-lg font-bold text-indigo mt-1">Student-directed learning</p>
-              <p className="text-sm text-black/60 mt-0.5">About a 2.5-hour block</p>
-              <p className="text-sm md:text-base text-black leading-relaxed mt-3">
-                Focused practice, teacher-led skill workshops, and one-on-one mentor conferences
-              </p>
-            </div>
-            {/* Mentoring spans both halves of the day */}
-            <div className="md:col-span-2 rounded-xl bg-teal/[0.08] border-l-4 border-teal text-black px-5 py-4 flex flex-col md:flex-row md:items-center gap-1 md:gap-6">
-              <div className="shrink-0">
-                <p className="text-sm font-bold text-teal-ink">All day</p>
-                <p className="text-lg font-bold text-teal-ink">Mentoring</p>
-                <p className="text-sm text-black/70">Three daily touchpoints</p>
+              <div className="sm:rounded-t-xl bg-[#c3c3e2] text-black p-5">
+                <p className="text-sm font-bold text-black/80">Afternoon</p>
+                <p className="text-lg font-bold leading-snug mt-1">Student-directed learning</p>
+                <p className="text-sm text-black/85 mt-1">About a 2.5-hour block</p>
+                <p className="text-sm text-black mt-3 leading-relaxed">Focused practice, teacher-led skill workshops, and one-on-one mentor conferences</p>
               </div>
-              <p className="text-sm md:text-base text-black leading-relaxed md:border-l md:border-black/20 md:pl-6 mt-2 md:mt-0">
+            </div>
+            <div className="relative mt-1.5 rounded-b-xl bg-teal/20 px-5 py-4" aria-hidden="true">
+              <div className="flex items-center justify-between mb-2">
+                <span className="w-4 h-4 rounded-full bg-teal" />
+                <span className="w-4 h-4 rounded-full bg-teal" />
+                <span className="w-4 h-4 rounded-full bg-teal" />
+              </div>
+              <p className="text-base font-bold text-teal-ink">Mentoring, all day</p>
+              <p className="text-sm text-black leading-relaxed">
                 Morning launch, midday goal setting, and end-of-day reflection, anchored in each
                 student&rsquo;s learning plan
               </p>
             </div>
-          </div>
+            <ul className="flex mt-5 gap-4 text-xs text-black" aria-hidden="true">
+              <li className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-indigo" />Academics</li>
+              <li className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-teal" />Mentoring</li>
+            </ul>
+          </figure>
 
-          <ol className="mt-6 flex flex-col sm:flex-row sm:items-stretch gap-2" aria-label="How student ownership grows">
-            {progression.map((p, i) => (
-              <Fragment key={p}>
-                {i > 0 && (
-                  <li className="flex items-center justify-center text-black/60 font-bold" aria-hidden="true">
-                    <span className="rotate-90 sm:rotate-0">→</span>
-                  </li>
-                )}
-                <li className={`flex-1 rounded-lg px-4 py-3 text-sm font-bold text-center ${progressionStyle[i]}`}>
-                  {p}
-                </li>
-              </Fragment>
-            ))}
-          </ol>
-          <p className="text-sm md:text-base text-black/75 mt-3">
-            Our aim this spring: students build part of their own weekly schedule.
-          </p>
-        </Sub>
-
-        {/* 3. The foundation */}
-        <Sub className="mb-16">
-          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-5">The Foundation Sierra Is Building On</h3>
-          <ul className="grid md:grid-cols-3 gap-5">
-            {foundation.map((f) => (
-              <li key={f.label} className="bg-white rounded-2xl p-6">
-                <p className={`text-sm font-bold ${f.ink}`}>{f.label}</p>
-                {f.stat && <p className="text-4xl font-bold text-indigo mt-2 mb-2">{f.stat}</p>}
-                <p className={`leading-relaxed ${f.stat ? 'text-sm md:text-base text-black/70' : 'text-base md:text-lg text-black/80 mt-3'}`}>
-                  {f.body}
-                </p>
-              </li>
-            ))}
-          </ul>
-        </Sub>
-
-        {/* 4. Learning as we go */}
-        <Sub className="mb-16">
-          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-2">Learning As We Go</h3>
-          <p className="text-base text-black/80 leading-relaxed mb-6 max-w-3xl">
-            Sierra keeps checking what we built against what students experience, and changes course
-            with them.
-          </p>
-          <div className="relative mb-8">
-            <ol className="grid sm:grid-cols-3 gap-3" aria-label="A three-step loop that repeats">
-              {loop.map((l, i) => (
-                <li key={l.step} className="relative flex items-start gap-3 bg-white rounded-xl p-4">
-                  <span className="w-8 h-8 rounded-full bg-black/75 text-white text-sm font-bold flex items-center justify-center shrink-0" aria-hidden="true">
-                    {i + 1}
-                  </span>
-                  <div>
-                    <p className="font-bold text-indigo">{l.step}</p>
-                    {l.desc && <p className="text-sm text-black/85 leading-snug mt-0.5">{l.desc}</p>}
-                  </div>
-                  {i < loop.length - 1 && (
-                    <span className="hidden sm:flex absolute -right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-white border border-black/20 text-black text-sm font-bold items-center justify-center z-10" aria-hidden="true">
-                      →
-                    </span>
-                  )}
+          <div className="mt-6 bg-white rounded-[1.5rem] p-6 md:p-8">
+            <p className="text-base font-bold text-black mb-5">How student ownership grows</p>
+            {/* Rising steps on wider screens; growing bars on phones */}
+            <ol className="hidden sm:grid grid-cols-4 gap-3 items-end" aria-label="How student ownership grows">
+              {progression.map((p) => (
+                <li key={p.label} className="flex flex-col">
+                  <span className={`${p.h} ${p.fill} rounded-t-lg`} aria-hidden="true" />
+                  <span className="text-sm font-bold text-black mt-2 leading-snug">{p.label}</span>
                 </li>
               ))}
             </ol>
-            {/* Return path from step 3 back to step 1, so the steps read as a loop */}
-            <svg className="hidden sm:block w-full h-6 mt-1" viewBox="0 0 600 24" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M500 2 V14 H100 V4" fill="none" stroke="rgba(0,0,0,0.35)" strokeWidth="2" strokeDasharray="5 4" vectorEffect="non-scaling-stroke" />
-              <path d="M95 9 L100 2 L105 9" fill="none" stroke="rgba(0,0,0,0.35)" strokeWidth="2" vectorEffect="non-scaling-stroke" />
-            </svg>
+            <ol className="sm:hidden space-y-3" aria-label="How student ownership grows">
+              {progression.map((p) => (
+                <li key={p.label}>
+                  <span className="text-sm font-bold text-black">{p.label}</span>
+                  <span className={`block h-4 mt-1 rounded-r-md ${p.w} ${p.fill}`} aria-hidden="true" />
+                </li>
+              ))}
+            </ol>
           </div>
+        </Row>
+
+        <Row
+          title="Learning As We Go"
+          intro={
+            <>
+              <p>
+                Sierra keeps checking what we built against what students experience, and changes course
+                with them.
+              </p>
+              <div className="flex items-center gap-4 pt-2">
+                <LoopIcon className="w-14 h-14 text-indigo shrink-0" />
+                <ol className="text-base text-black space-y-1" aria-label="A three-step loop that repeats">
+                  {loop.map((l) => (
+                    <li key={l.step}>
+                      <span className="font-bold text-indigo">{l.step}</span>
+                      {l.desc && <span>: {l.desc.charAt(0).toLowerCase() + l.desc.slice(1)}</span>}
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            </>
+          }
+        >
           <div className="grid md:grid-cols-2 gap-5">
             {examples.map((e) => (
-              <article key={e.title} className="bg-white rounded-xl border border-black/8 p-6">
-                <h4 className="text-lg font-bold text-indigo mb-4">{e.title}</h4>
-                <p className="text-sm font-bold text-black/60 mb-1">What we heard</p>
-                <p className="text-sm md:text-base text-black leading-relaxed mb-4">{e.heard}</p>
-                <p className="text-sm font-bold text-black/60 mb-1">What we changed</p>
-                <p className="text-sm md:text-base text-black leading-relaxed">{e.changed}</p>
+              <article key={e.title} className="bg-white rounded-[1.5rem] p-6 md:p-7">
+                <h4 className="text-xl font-bold text-indigo mb-5">{e.title}</h4>
+                <p className="text-sm font-bold text-black/75 mb-1">What we heard</p>
+                <p className="text-base text-black leading-relaxed mb-5 pb-5 border-b border-black/10">{e.heard}</p>
+                <p className="text-sm font-bold text-black/75 mb-1">What we changed</p>
+                <p className="text-base text-black leading-relaxed">{e.changed}</p>
               </article>
             ))}
           </div>
-        </Sub>
+        </Row>
 
-        {/* 5. How we'll know it's working */}
-        <Sub>
-          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-2">How We&rsquo;ll Know It&rsquo;s Working</h3>
-          <p className="text-base text-black/80 leading-relaxed mb-6">The first year of evidence looks at five things.</p>
-          <ol className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-6">
-            {measures.map((m, i) => (
-              <li key={m.label} className="border-l-2 border-black/20 pl-4">
-                <p className="text-xs font-bold text-black/60" aria-hidden="true">{i + 1}</p>
-                <p className="font-bold text-indigo mb-1">{m.label}</p>
-                <p className="text-sm text-black/85 leading-relaxed">{m.body}</p>
+        <Row
+          title="How We’ll Know It’s Working"
+          intro={
+            <>
+              <p>The first year of evidence looks at five things.</p>
+              <p>
+                Winter MAP Growth results are the early signal. If they show slower growth than peers, we
+                adjust. If they show faster growth, we build on what&rsquo;s working. The LEAP survey
+                gives us regular student feedback along the way.
+              </p>
+            </>
+          }
+        >
+          <ul className="bg-white rounded-[1.5rem] px-6 md:px-8 divide-y divide-black/10">
+            {measures.map((m) => (
+              <li key={m.label} className="grid sm:grid-cols-[12rem_1fr] gap-1 sm:gap-6 py-5">
+                <p className="text-lg font-bold text-indigo">{m.label}</p>
+                <p className="text-base text-black leading-relaxed">{m.body}</p>
               </li>
             ))}
-          </ol>
-          <div className="bg-white rounded-2xl border-l-4 border-indigo p-5 md:p-6">
-            <h4 className="text-lg font-bold text-indigo mb-2">How Results Set the Pace</h4>
-            <p className="text-sm md:text-base text-black leading-relaxed">
-              Winter MAP Growth results are the early signal. If they show slower growth than peers, we adjust. If they
-              show faster growth, we build on what&rsquo;s working. The LEAP survey gives us regular
-              student feedback along the way.
-            </p>
-          </div>
-        </Sub>
+          </ul>
+        </Row>
       </div>
     </section>
   )
 }
-

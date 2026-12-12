@@ -61,25 +61,25 @@ export default function Educators() {
 
   return (
     <section
-      className="py-16 md:py-24 px-6 bg-white"
+      className="py-24 md:py-32 px-6 bg-white"
       ref={ref}
       id="educators"
       aria-labelledby="educators-heading"
     >
-      <div className="max-w-5xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
           className="max-w-3xl mb-10"
         >
-          <h2 id="educators-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
+          <h2 id="educators-heading" className="text-4xl md:text-5xl font-bold text-indigo leading-[1.08] mb-6">
             Four Capacities, and Roles Flexible Enough to Specialize
           </h2>
           <p className="text-xl md:text-2xl font-bold text-indigo leading-snug mb-5">
             The right adult, in the right role, at the right moment.
           </p>
-          <p className="text-base md:text-lg text-black/80 leading-relaxed">
+          <p className="text-lg text-black leading-relaxed">
             Great educators are the foundation of every Summit school, and our community asked us to
             keep them at the center. Over time, one role has been asked to carry nearly everything.
             Summit is developing expertise along four capacities, with roles flexible enough for
@@ -101,8 +101,8 @@ export default function Educators() {
                 {capacities.filter((c) => c.element === k).map((c) => (
                   <li key={c.name}>
                     <h3 className="text-lg font-bold text-indigo">{c.name}</h3>
-                    {c.gloss && <p className="text-sm font-bold italic text-black/75 mb-2">{c.gloss}</p>}
-                    <p className="text-sm md:text-base text-black/70 leading-relaxed">{c.body}</p>
+                    {c.gloss && <p className="text-sm font-bold italic text-black mb-2">{c.gloss}</p>}
+                    <p className="text-base text-black leading-relaxed">{c.body}</p>
                   </li>
                 ))}
               </ul>
@@ -113,7 +113,7 @@ export default function Educators() {
         <div className="grid md:grid-cols-2 gap-5">
           <div className="bg-black/[0.03] rounded-xl p-6">
             <h3 className="font-bold text-indigo mb-3">AI Handles</h3>
-            <ul className="space-y-2 text-sm md:text-base text-black/75">
+            <ul className="space-y-2 text-sm md:text-base text-black">
               {aiHandles.map((x) => (
                 <li key={x} className="flex gap-2">
                   <span className="text-black/50" aria-hidden="true">-</span>
@@ -124,7 +124,7 @@ export default function Educators() {
           </div>
           <div className="bg-black/[0.03] rounded-xl p-6">
             <h3 className="font-bold text-indigo mb-3">Adults Do More Of</h3>
-            <ul className="space-y-2 text-sm md:text-base text-black/75">
+            <ul className="space-y-2 text-sm md:text-base text-black">
               {adultsDo.map((x) => (
                 <li key={x} className="flex gap-2">
                   <span className="text-black/50" aria-hidden="true">+</span>
@@ -135,7 +135,7 @@ export default function Educators() {
           </div>
         </div>
 
-        <p className="text-sm md:text-base text-black/75 leading-relaxed mt-6 max-w-3xl">
+        <p className="text-base text-black leading-relaxed mt-6 max-w-3xl">
           <span className="font-bold text-indigo">Live now:</span> mentors anchor community,
           literacy, and goal setting, and workshops pull students by need.
         </p>

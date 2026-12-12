@@ -1,7 +1,7 @@
 /*
- * Why Change (Dec 11, 2026 design pass): the question, on a full-width brown band with
- * the pace diagram (one pace, with students waiting behind it for help and ahead of it
- * for the next challenge), the three constraints, and the Gallup stat. Then "What Our
+ * Why Change (Dec 11, 2026 design pass): the question, on a full-width teal band (the
+ * text-safe teal, so white body text clears 4.5:1), with the three constraints and the
+ * Gallup stat; no diagram (Dan found the brown and the pace dots unclear). Then "What Our
  * Community Told Us" on a peach field as its own section. Language follows the 2030
  * Strategy Source of Truth and the Sierra deck. Never cite focus group participant counts.
  */
@@ -33,61 +33,11 @@ const build = [
   'AI literacy for the world students are entering',
 ]
 
-// One pace for everyone: the lesson moves along a fixed track. Students who need more
-// time fall behind it and wait for help; students who are ready wait ahead of it.
-function PaceDiagram() {
-  const behind = [70, 104, 138, 172]
-  const atPace = [318, 352, 386]
-  const ahead = [540, 574, 608]
-  const dot = (x, i, fill) => <circle key={`${x}-${i}`} cx={x} cy={92} r={12} fill={fill} />
-  return (
-    <figure className="mt-14 md:mt-16">
-      <svg viewBox="0 0 700 170" className="hidden md:block w-full h-auto" role="img" aria-labelledby="pace-title">
-        <title id="pace-title">
-          One pace for every student: the lesson moves along a fixed track, some students fall
-          behind it waiting for help, and others are ahead of it waiting for the next challenge.
-        </title>
-        {/* the fixed track */}
-        <line x1="20" y1="92" x2="680" y2="92" stroke="#ffd2b4" strokeOpacity="0.35" strokeWidth="2" strokeDasharray="2 8" strokeLinecap="round" />
-        {/* the lesson, moving at one pace */}
-        <rect x="290" y="64" width="124" height="56" rx="28" fill="none" stroke="#f6aa40" strokeWidth="2.5" />
-        <path d="M424 92h34m-10-8 10 8-10 8" stroke="#f6aa40" strokeWidth="2.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        <text x="352" y="146" textAnchor="middle" fill="#ffffff" fontSize="15" fontWeight="700" fontFamily="Arimo, sans-serif">The lesson, at one pace</text>
-        {atPace.map((x, i) => dot(x, i, '#ffffff'))}
-        {behind.map((x, i) => dot(x, i, '#ffd2b4'))}
-        {ahead.map((x, i) => dot(x, i, '#ffd2b4'))}
-        {/* brackets and labels */}
-        <path d="M56 50v-8h130v8" stroke="#ffd2b4" strokeWidth="2" fill="none" />
-        <text x="121" y="30" textAnchor="middle" fill="#ffd2b4" fontSize="15" fontWeight="700" fontFamily="Arimo, sans-serif">Waiting for help</text>
-        <path d="M526 50v-8h96v8" stroke="#ffd2b4" strokeWidth="2" fill="none" />
-        <text x="574" y="30" textAnchor="middle" fill="#ffd2b4" fontSize="15" fontWeight="700" fontFamily="Arimo, sans-serif">Waiting for the next challenge</text>
-      </svg>
-      {/* Phones: the same picture, stacked, so the labels stay readable */}
-      <div className="md:hidden space-y-5" aria-hidden="true">
-        {[
-          { label: 'Waiting for the next challenge', n: 3, ring: false },
-          { label: 'The lesson, at one pace', n: 3, ring: true },
-          { label: 'Waiting for help', n: 4, ring: false },
-        ].map((r) => (
-          <div key={r.label} className="flex items-center gap-4">
-            <div className={`flex gap-2 shrink-0 w-32 ${r.ring ? 'border-2 border-orange rounded-full px-3 py-2' : 'px-3'}`}>
-              {Array.from({ length: r.n }).map((_, i) => (
-                <span key={i} className={`w-5 h-5 rounded-full ${r.ring ? 'bg-white' : 'bg-peach'}`} />
-              ))}
-            </div>
-            <p className={`text-base font-bold ${r.ring ? 'text-white' : 'text-peach'}`}>{r.label}</p>
-          </div>
-        ))}
-      </div>
-    </figure>
-  )
-}
-
 export default function WhyChange() {
   return (
     <>
       <section
-        className="py-24 md:py-32 px-6 bg-brown text-white"
+        className="py-24 md:py-32 px-6 bg-teal-ink text-white"
         id="why-change"
         aria-labelledby="why-change-heading"
       >
@@ -112,11 +62,9 @@ export default function WhyChange() {
             </div>
           </div>
 
-          <PaceDiagram />
-
-          <ul className="grid md:grid-cols-3 gap-8 md:gap-10 mt-14 md:mt-16">
+          <ul className="grid md:grid-cols-3 gap-8 md:gap-10 mt-16 md:mt-20">
             {constraints.map((c) => (
-              <li key={c.title} className="border-t-2 border-peach/40 pt-5">
+              <li key={c.title} className="border-t-2 border-white/40 pt-5">
                 <h3 className="text-xl font-bold text-white mb-2 leading-snug">{c.title}</h3>
                 <p className="text-base text-white/85 leading-relaxed">{c.body}</p>
               </li>
@@ -124,7 +72,7 @@ export default function WhyChange() {
           </ul>
 
           <div className="mt-16 md:mt-20 flex flex-col md:flex-row md:items-end gap-3 md:gap-8">
-            <p className="text-6xl md:text-7xl font-bold text-orange leading-none shrink-0">Under 30%</p>
+            <p className="text-6xl md:text-7xl font-bold text-peach leading-none shrink-0">Under 30%</p>
             <p className="text-lg text-white/90 leading-snug max-w-md">
               of high schoolers feel very prepared for life after graduation.
               <span className="block text-sm text-white/70 mt-1">Gallup, Walton Family Foundation, and JFF, 2025</span>

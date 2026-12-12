@@ -77,7 +77,7 @@ that adapts, Amara's week, Sierra, Why Summit, Close.
    Wednesday Morning in a Summit School"
 7. **AWeek** (`#a-week`): "A Week Built Around Amara", blocks colored by element, tabbed against a
    traditional bell schedule
-8. **Sierra** (`#sierra`, peach/10): "Summit Sierra: Where We Prove the Model"
+8. **Sierra** (`#sierra`, light blue tint): "Summit Sierra: Where We Prove the Model"
 9. **WhySummit** (`#why-summit`): chapters, the 2030 sentence, "prove," how we get there, why now,
    the democracy paragraph, outcome stats, track record, then "Mentoring and Expeditions Today"
    (89% trust their mentor, 2,245 Expeditions placements with the breakdown, 2 in 3; moved from the
@@ -181,18 +181,26 @@ pass there and `-ink` would be wrong.
   elements are "purposeful work, financial independence, strong relationships, community, and
   health" everywhere.
 - Design system (Dec 11, 2026 design pass, after Dan found the site blended together): full-width
-  section fields set the rhythm. Brown band for the question (`WhyChange`), peach tint
+  section fields set the rhythm. Teal band (`bg-teal-ink`, so white body text clears 4.5:1) for the
+  question (`WhyChange`, no diagram: Dan found the earlier brown band and pace dots unclear), peach tint
   (`bg-peach-tint`, #faf0e6) for the community voice and the Wednesday story, indigo band for
   "A School Is Fundamentally Three Things" and the Close, mint for Resources, light blue tint
   (`bg-blue-tint`, #f0f7fa) for Sierra, white for information sections. Every section uses
   `max-w-6xl`, `py-24 md:py-32`, a left-aligned h2 at `text-4xl md:text-5xl` with the intro in
   the right columns of a 12-column grid, and black body text (no lighter than `text-black/85` for
   reading text). New sections use rules, icons (`Icons.jsx`) and drawn diagrams in place of
-  identical cards; no grey `border-t-4` card edges. Diagrams: the pace diagram (stacked version on
-  phones), the "A school" outline holding the three things, outcome and resource icons, and the
+  identical cards; no grey `border-t-4` card edges. Diagrams: the "A school" outline holding the three things, outcome and resource icons, and the
   day, week and year pictures where the changed block carries its model color. `ModelVisual`
   keeps On Campus, Each Student and In Community with no lists of experiences (Dan: reductive).
   New sections are static (no scroll animation); older sections keep their Framer Motion reveals.
+  Sierra (redesigned Dec 11, 2026): heading and intro, the foundation as a band of big numbers, then
+  four rows (heading and short text left, one picture right): the week in academics, the shape of a
+  day with mentoring under it and the rising steps of ownership, the learning loop with what we heard
+  and changed, and the five measures. Why Summit (redesigned the same day) breaks the prose with its
+  data: four facts, a numbered chapters timeline with the numbers behind each chapter, the 2030
+  statement beside "prove" and how we get there, graduates against peers, mentoring and Expeditions
+  today, why now beside beyond Summit, and the proof point. How It Works got the same system: an
+  indigo header with on-page links, then mint, white, light blue, peach and white fields.
 - No eyebrow labels (small colored kicker text) above section `<h2>`s, and no summary
   callouts or punchy taglines closing out a section.
 - Tailwind custom colors are used as utility classes (e.g. `text-indigo`, `bg-teal`).

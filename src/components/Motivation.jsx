@@ -46,7 +46,7 @@ export default function Motivation() {
 
   return (
     <section
-      className="py-20 md:py-28 px-6 bg-mint"
+      className="py-24 md:py-32 px-6 bg-peach-tint"
       ref={ref}
       id="purpose-to-motivation"
       aria-labelledby="purpose-to-motivation-heading"
@@ -58,15 +58,15 @@ export default function Motivation() {
           transition={{ duration: 0.6 }}
           className="max-w-3xl mb-10"
         >
-          <h2 id="purpose-to-motivation-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
+          <h2 id="purpose-to-motivation-heading" className="text-4xl md:text-5xl font-bold text-indigo leading-[1.08] mb-6">
             What Gets Students Started, and What Keeps Them Going
           </h2>
-          <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
+          <p className="text-lg text-black leading-relaxed mb-4">
             Students work hardest when school connects to a future they can picture, and when they
             have the skills to get there. Summit has long built purpose through mentoring and
             career-connected learning.
           </p>
-          <p className="text-base md:text-lg text-black/80 leading-relaxed">
+          <p className="text-lg text-black leading-relaxed">
             Flexible time carries that purpose into academics, so a student&rsquo;s math,
             science, reading and writing connect to the pathway they are building. Our focus now is
             competence: making sure every student builds the skills to direct their own learning.
@@ -80,7 +80,7 @@ export default function Motivation() {
           className="bg-white rounded-xl p-5 md:p-6 flex flex-col md:flex-row md:items-center gap-3 md:gap-6 mb-10"
         >
           <p className="text-3xl md:text-4xl font-bold text-indigo shrink-0">69%</p>
-          <p className="text-sm md:text-base text-black/70 leading-relaxed">
+          <p className="text-base text-black leading-relaxed">
             of young people say their learning isn&rsquo;t connected to the real world.
             <span className="block text-xs text-black/60 mt-1">Transcend, Conversations with Kids, 2022</span>
           </p>
@@ -112,11 +112,11 @@ export default function Motivation() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={inView ? { opacity: 1, y: 0 } : {}}
                   transition={{ duration: 0.5, delay: 0.12 * (i + 1) }}
-                  className={`rounded-xl border-t-4 border-t-black/15 p-6 ${isResult ? 'bg-white ring-2 ring-black/15' : 'bg-white'}`}
+                  className={`rounded-2xl p-6 ${isResult ? 'bg-indigo text-white' : 'bg-white'}`}
                 >
-                  <h4 className="text-xl font-bold text-indigo mb-2">{s.title}</h4>
-                  <p className="text-sm font-bold text-black/65 mb-3">{s.builtBy}</p>
-                  <p className="text-sm md:text-base text-black/70 leading-relaxed">{s.body}</p>
+                  <h4 className={`text-xl font-bold mb-2 ${isResult ? 'text-white' : 'text-indigo'}`}>{s.title}</h4>
+                  <p className={`text-sm font-bold mb-3 ${isResult ? 'text-white/90' : 'text-black/75'}`}>{s.builtBy}</p>
+                  <p className={`text-base leading-relaxed ${isResult ? 'text-white' : 'text-black'}`}>{s.body}</p>
                 </motion.li>
               </Fragment>
             )
@@ -136,7 +136,7 @@ export default function Motivation() {
             {needs.map((n) => (
               <li key={n.title} className="border-l-2 border-black/20 pl-4">
                 <h4 className="font-bold text-black mb-1">{n.title}</h4>
-                <p className="text-sm md:text-base text-black/70 leading-relaxed">{n.body}</p>
+                <p className="text-base text-black leading-relaxed">{n.body}</p>
               </li>
             ))}
           </ul>

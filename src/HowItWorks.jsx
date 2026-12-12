@@ -26,20 +26,36 @@ export default function HowItWorks() {
         <Nav page="how" />
         <div className="overflow-x-clip">
           <main id="main">
-            <div className="px-6 pt-14 md:pt-20 pb-4 bg-white">
-              <div className="max-w-6xl mx-auto">
-                <h1 className="text-4xl md:text-5xl font-bold text-indigo leading-tight mb-4">How It Works</h1>
-                <p className="text-lg md:text-xl text-black/75 leading-relaxed max-w-3xl">
-                  A day across the whole school, and the educators, technology, motivation, and learning
-                  science behind Summit&rsquo;s next step.
-                </p>
-                <ul className="flex flex-wrap gap-x-5 gap-y-2 mt-6 text-sm font-bold">
-                  <li><a href="#whole-school" className="text-indigo underline underline-offset-4">The whole school in a day</a></li>
-                  <li><a href="#educators" className="text-indigo underline underline-offset-4">Educators</a></li>
-                  <li><a href="#technology" className="text-indigo underline underline-offset-4">Technology</a></li>
-                  <li><a href="#purpose-to-motivation" className="text-indigo underline underline-offset-4">Motivation</a></li>
-                  <li><a href="#learning-science" className="text-indigo underline underline-offset-4">Learning science</a></li>
-                </ul>
+            <div className="px-6 pt-20 md:pt-28 pb-20 md:pb-24 bg-indigo text-white">
+              <div className="max-w-6xl mx-auto grid lg:grid-cols-12 gap-8 lg:gap-12">
+                <div className="lg:col-span-7">
+                  <h1 className="text-5xl md:text-6xl font-bold text-white leading-[1.05] mb-6">How It Works</h1>
+                  <p className="text-xl text-white/90 leading-relaxed">
+                    A day across the whole school, and the educators, technology, motivation, and learning
+                    science behind Summit&rsquo;s next step.
+                  </p>
+                </div>
+                <nav aria-label="On this page" className="lg:col-span-5 lg:pt-3">
+                  <ul className="grid sm:grid-cols-2 lg:grid-cols-1 gap-2">
+                    {[
+                      ['#whole-school', 'The whole school in a day'],
+                      ['#educators', 'Educators'],
+                      ['#technology', 'Technology'],
+                      ['#purpose-to-motivation', 'Motivation'],
+                      ['#learning-science', 'Learning science'],
+                    ].map(([href, label]) => (
+                      <li key={href}>
+                        <a
+                          href={href}
+                          className="flex items-center justify-between rounded-xl border-2 border-white/30 px-5 py-3 text-base font-bold text-white hover:bg-white hover:text-indigo transition-colors"
+                        >
+                          {label}
+                          <span aria-hidden="true">&darr;</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
               </div>
             </div>
             <WholeSchool />
