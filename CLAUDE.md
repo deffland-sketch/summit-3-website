@@ -180,13 +180,21 @@ pass there and `-ink` would be wrong.
   Hero H1 and the Close North Star are sentences and stay sentence case. The five fulfilled-life
   elements are "purposeful work, financial independence, strong relationships, community, and
   health" everywhere.
-- Card pattern (set by the retired `WhatStudentsGet.jsx`, used across the site): white cards with a single `border-t-4` brand-color
-  accent, on a tinted section background (or with a `border-black/8` outline on white).
-  Body text at `text-sm` or larger, no lighter than `text-black/60`. Labels are sentence case:
-  no `uppercase`, no letter-spacing.
+- Design system (Dec 11, 2026 design pass, after Dan found the site blended together): full-width
+  section fields set the rhythm. Brown band for the question (`WhyChange`), peach tint
+  (`bg-peach-tint`, #faf0e6) for the community voice and the Wednesday story, indigo band for
+  "A School Is Fundamentally Three Things" and the Close, mint for Resources, light blue tint
+  (`bg-blue-tint`, #f0f7fa) for Sierra, white for information sections. Every section uses
+  `max-w-6xl`, `py-24 md:py-32`, a left-aligned h2 at `text-4xl md:text-5xl` with the intro in
+  the right columns of a 12-column grid, and black body text (no lighter than `text-black/85` for
+  reading text). New sections use rules, icons (`Icons.jsx`) and drawn diagrams in place of
+  identical cards; no grey `border-t-4` card edges. Diagrams: the pace diagram (stacked version on
+  phones), the "A school" outline holding the three things, outcome and resource icons, and the
+  day, week and year pictures where the changed block carries its model color. `ModelVisual`
+  keeps On Campus, Each Student and In Community with no lists of experiences (Dan: reductive).
+  New sections are static (no scroll animation); older sections keep their Framer Motion reveals.
 - No eyebrow labels (small colored kicker text) above section `<h2>`s, and no summary
   callouts or punchy taglines closing out a section.
-- All sections use Framer Motion `useInView` for scroll-triggered animations.
 - Tailwind custom colors are used as utility classes (e.g. `text-indigo`, `bg-teal`).
 
 ## Accessibility invariants

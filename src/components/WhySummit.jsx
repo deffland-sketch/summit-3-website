@@ -23,19 +23,19 @@ export default function WhySummit() {
 
   return (
     <section
-      className="py-20 md:py-28 px-6 bg-white"
+      className="py-24 md:py-32 px-6 bg-white"
       ref={ref}
       id="why-summit"
       aria-labelledby="why-summit-heading"
     >
-      <div className="max-w-5xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="text-center mb-14"
+          className="mb-10"
         >
-          <h2 id="why-summit-heading" className="text-3xl md:text-4xl font-bold text-indigo">
+          <h2 id="why-summit-heading" className="text-4xl md:text-5xl font-bold text-indigo leading-[1.08]">
             Why Summit
           </h2>
         </motion.div>
@@ -45,7 +45,7 @@ export default function WhySummit() {
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.05 }}
-          className="max-w-3xl mx-auto mb-14 space-y-4 text-base md:text-lg text-black leading-relaxed"
+          className="max-w-3xl mb-16 space-y-5 text-lg text-black leading-relaxed"
         >
           <p>
             Summit's first chapter proved that students historically underserved by the education
@@ -84,7 +84,7 @@ export default function WhySummit() {
         </motion.div>
 
         {/* Who we are */}
-        <p className="text-center font-bold text-black/70 mb-8">
+        <p className="font-bold text-black mb-8 text-lg">
           Seven schools &middot; 3,040 students &middot; Grades 6&ndash;12 &middot; California and Washington
         </p>
 
@@ -95,7 +95,7 @@ export default function WhySummit() {
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.4, delay: 0.1 }}
-            className="bg-white rounded-xl p-6 border border-black/8 border-t-4 border-t-black/15"
+            className="bg-white rounded-xl p-6 border-2 border-black/10"
           >
             <p className="text-sm text-black/50 font-bold mb-2">Average graduate annual salary</p>
             <div className="flex items-end gap-4">
@@ -120,7 +120,7 @@ export default function WhySummit() {
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.4, delay: 0.18 }}
-            className="bg-white rounded-xl p-6 border border-black/8 border-t-4 border-t-black/15"
+            className="bg-white rounded-xl p-6 border-2 border-black/10"
           >
             <p className="text-sm text-black/50 font-bold mb-2">Graduates in strong early jobs</p>
             <div className="flex items-end gap-4">
@@ -158,7 +158,7 @@ export default function WhySummit() {
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.4, delay: 0.34 }}
-            className="text-center bg-white rounded-xl p-5 border border-black/8 border-t-4 border-t-black/15"
+            className="text-center bg-white rounded-xl p-5 border-2 border-black/10"
           >
             <p className="text-3xl md:text-4xl font-bold text-indigo mb-1">100K+</p>
             <p className="text-sm text-black/60 font-bold">Students reached via Summit Learning</p>
@@ -186,7 +186,7 @@ export default function WhySummit() {
           transition={{ duration: 0.5 }}
           className="mb-14"
         >
-          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-5 text-center">Mentoring and Expeditions Today</h3>
+          <h3 className="text-2xl md:text-3xl font-bold text-indigo mb-6">Mentoring and Expeditions Today</h3>
           <div className="grid md:grid-cols-3 gap-5">
             <div className="rounded-xl bg-teal/[0.08] p-5">
               <p className="text-4xl font-bold text-teal-ink mb-1">89%</p>
@@ -228,9 +228,9 @@ export default function WhySummit() {
           initial={{ opacity: 0 }}
           animate={inView ? { opacity: 1 } : {}}
           transition={{ delay: 0.5 }}
-          className="max-w-3xl mx-auto"
+          className="max-w-3xl"
         >
-          <p className="text-lg text-black leading-relaxed text-center">
+          <p className="text-xl md:text-2xl font-bold text-indigo leading-snug">
             Summit Learning reached 400+ schools because the model worked. The core vision has
             always been: every student on a personalized pathway within a strong community. Summit
             is the organization with the track record, the relationships, and the institutional
@@ -243,7 +243,7 @@ export default function WhySummit() {
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.5, delay: 0.6 }}
-          className="max-w-3xl mx-auto mt-16"
+          className="max-w-3xl mt-20 pt-12 border-t-2 border-indigo"
         >
           <h3 className="text-xl md:text-2xl font-bold text-indigo mb-4">
             The Proof Point the Field Needs

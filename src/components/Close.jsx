@@ -77,7 +77,7 @@ export default function Close() {
       id="invitation"
       aria-labelledby="invitation-heading"
     >
-      <div className="max-w-4xl mx-auto">
+      <div className="max-w-6xl mx-auto"><div className="max-w-4xl">
         <motion.h2
           initial={{ opacity: 0, y: 16 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -153,7 +153,7 @@ export default function Close() {
             Summit Public Schools
           </span>
         </motion.div>
-      </div>
+      </div></div>
     </section>
   )
 }

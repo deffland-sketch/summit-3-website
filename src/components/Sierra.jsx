@@ -106,7 +106,7 @@ export default function Sierra() {
 
   return (
     <section
-      className="py-20 md:py-28 px-6 bg-peach/10"
+      className="py-24 md:py-32 px-6 bg-blue-tint"
       ref={ref}
       id="sierra"
       aria-labelledby="sierra-heading"
@@ -119,10 +119,10 @@ export default function Sierra() {
           className="max-w-3xl mb-14"
         >
           <p className="text-sm font-bold text-black/60 mb-2">The first proof point</p>
-          <h2 id="sierra-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
+          <h2 id="sierra-heading" className="text-4xl md:text-5xl font-bold text-indigo leading-[1.08] mb-6">
             Summit Sierra: Where We Prove the Model
           </h2>
-          <p className="text-base md:text-lg text-black/80 leading-relaxed">
+          <p className="text-lg text-black leading-relaxed">
             Summit Sierra in Seattle is building and proving the full model: a fully personalized
             high school. Sierra&rsquo;s design team of teachers and students chose this model
             together, and they are building it on a strong foundation.
@@ -190,7 +190,7 @@ export default function Sierra() {
               </div>
               <p className="text-lg font-bold text-indigo mt-1">Collaborative learning</p>
               <p className="text-sm text-black/60 mt-0.5">Three 50-minute blocks on an A/B schedule</p>
-              <p className="text-sm md:text-base text-black/75 leading-relaxed mt-3">
+              <p className="text-sm md:text-base text-black leading-relaxed mt-3">
                 Socratic seminars, labs, book talks, and peer collaboration
               </p>
             </div>
@@ -201,7 +201,7 @@ export default function Sierra() {
               </div>
               <p className="text-lg font-bold text-indigo mt-1">Student-directed learning</p>
               <p className="text-sm text-black/60 mt-0.5">About a 2.5-hour block</p>
-              <p className="text-sm md:text-base text-black/75 leading-relaxed mt-3">
+              <p className="text-sm md:text-base text-black leading-relaxed mt-3">
                 Focused practice, teacher-led skill workshops, and one-on-one mentor conferences
               </p>
             </div>
@@ -243,7 +243,7 @@ export default function Sierra() {
           <h3 className="text-xl md:text-2xl font-bold text-indigo mb-5">The Foundation Sierra Is Building On</h3>
           <ul className="grid md:grid-cols-3 gap-5">
             {foundation.map((f) => (
-              <li key={f.label} className={`bg-white rounded-xl border-t-4 ${f.top} p-6`}>
+              <li key={f.label} className="bg-white rounded-2xl p-6">
                 <p className={`text-sm font-bold ${f.ink}`}>{f.label}</p>
                 {f.stat && <p className="text-4xl font-bold text-indigo mt-2 mb-2">{f.stat}</p>}
                 <p className={`leading-relaxed ${f.stat ? 'text-sm md:text-base text-black/70' : 'text-base md:text-lg text-black/80 mt-3'}`}>
@@ -270,7 +270,7 @@ export default function Sierra() {
                   </span>
                   <div>
                     <p className="font-bold text-indigo">{l.step}</p>
-                    {l.desc && <p className="text-sm text-black/70 leading-snug mt-0.5">{l.desc}</p>}
+                    {l.desc && <p className="text-sm text-black/85 leading-snug mt-0.5">{l.desc}</p>}
                   </div>
                   {i < loop.length - 1 && (
                     <span className="hidden sm:flex absolute -right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-white border border-black/20 text-black text-sm font-bold items-center justify-center z-10" aria-hidden="true">
@@ -291,9 +291,9 @@ export default function Sierra() {
               <article key={e.title} className="bg-white rounded-xl border border-black/8 p-6">
                 <h4 className="text-lg font-bold text-indigo mb-4">{e.title}</h4>
                 <p className="text-sm font-bold text-black/60 mb-1">What we heard</p>
-                <p className="text-sm md:text-base text-black/75 leading-relaxed mb-4">{e.heard}</p>
+                <p className="text-sm md:text-base text-black leading-relaxed mb-4">{e.heard}</p>
                 <p className="text-sm font-bold text-black/60 mb-1">What we changed</p>
-                <p className="text-sm md:text-base text-black/75 leading-relaxed">{e.changed}</p>
+                <p className="text-sm md:text-base text-black leading-relaxed">{e.changed}</p>
               </article>
             ))}
           </div>
@@ -308,13 +308,13 @@ export default function Sierra() {
               <li key={m.label} className="border-l-2 border-black/20 pl-4">
                 <p className="text-xs font-bold text-black/60" aria-hidden="true">{i + 1}</p>
                 <p className="font-bold text-indigo mb-1">{m.label}</p>
-                <p className="text-sm text-black/70 leading-relaxed">{m.body}</p>
+                <p className="text-sm text-black/85 leading-relaxed">{m.body}</p>
               </li>
             ))}
           </ol>
-          <div className="bg-white rounded-xl border-l-4 border-black/25 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border-l-4 border-indigo p-5 md:p-6">
             <h4 className="text-lg font-bold text-indigo mb-2">How Results Set the Pace</h4>
-            <p className="text-sm md:text-base text-black/75 leading-relaxed">
+            <p className="text-sm md:text-base text-black leading-relaxed">
               Winter MAP Growth results are the early signal. If they show slower growth than peers, we adjust. If they
               show faster growth, we build on what&rsquo;s working. The LEAP survey gives us regular
               student feedback along the way.

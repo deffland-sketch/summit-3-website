@@ -1,113 +1,96 @@
-import { motion, useInView } from 'framer-motion'
-import { useRef } from 'react'
 import ModelVisual from './ModelVisual'
+import { StudentGroup } from './SummitCharacters'
+import { CurateIcon, CalendarIcon, PathIcon } from './Icons'
 
 /*
  * A School That Adapts to Every Student (nav "How it adapts"), in Cady's words from the
  * Hub script: start with the student and design the learning journey around their needs;
- * the three "for each student" items; learning experiences curated with each student on
- * campus and in the community (ModelVisual, moved here from the retired "Shared Outcomes"
- * section on Dec 11, 2026); then a Wednesday morning in a Summit school a few years from
- * now. The resources we organize (time, people, technology) are their own section,
- * Resources.jsx, placed before this one.
+ * the three "for each student" items with an icon each; learning experiences curated with
+ * each student on campus and in the community (ModelVisual, without lists of experiences,
+ * Dan, Dec 11, 2026); then a Wednesday morning in a Summit school a few years from now, on
+ * a full-width peach field. The resources we organize (time, people, technology) are their
+ * own section, Resources.jsx, placed before this one.
  */
 
-// What a school that adapts to every student means for each student. Not model
-// elements, so neutral accents.
 const forEachStudent = [
   {
     lead: 'Learning experiences curated for them',
+    Icon: CurateIcon,
     body: 'students and adults choose together the experiences each student needs, on campus and in the community.',
   },
   {
     lead: 'A schedule that changes with them',
+    Icon: CalendarIcon,
     body: 'by the day, the week and across the year, so no one waits for help or for the next challenge.',
   },
   {
     lead: 'A pathway they own',
+    Icon: PathIcon,
     body: 'with their mentor, every experience connects to their goals and their next step.',
   },
 ]
 
 export default function NextStep() {
-  const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-100px' })
-
   return (
-    <section
-      className="py-20 md:py-28 px-6 bg-peach/10"
-      ref={ref}
-      id="next-step"
-      aria-labelledby="next-step-heading"
-    >
-      <div className="max-w-5xl mx-auto">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-          className="max-w-3xl mb-10"
-        >
-          <h2 id="next-step-heading" className="text-3xl md:text-4xl font-bold text-indigo mb-5 leading-tight">
-            A School That Adapts to Every Student
-          </h2>
-          <p className="text-base md:text-lg text-black/80 leading-relaxed mb-4">
-            Rather than starting with a fixed set of experiences and figuring out how to meet student
-            needs within them, we start with the student, understand what they need to reach their
-            outcomes, and design their learning journey around those needs.
-          </p>
-          <p className="text-base md:text-lg text-black/80 leading-relaxed">
-            We are no longer asking students to adapt to the school. We are building a school that
-            adapts to them.
-          </p>
-        </motion.div>
-
-        {/* What that means for each student */}
-        <motion.ul
-          initial={{ opacity: 0, y: 20 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="grid md:grid-cols-3 gap-6 mb-14"
-        >
-          {forEachStudent.map((x) => (
-            <li key={x.lead} className="border-l-2 border-black/20 pl-4">
-              <p className="text-sm md:text-base text-black/75 leading-relaxed">
-                <span className="font-bold text-black">{x.lead}:</span> {x.body}
+    <section id="next-step" aria-labelledby="next-step-heading" className="bg-white">
+      <div className="py-24 md:py-32 px-6">
+        <div className="max-w-6xl mx-auto">
+          <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 mb-14 md:mb-16">
+            <h2 id="next-step-heading" className="lg:col-span-6 text-4xl md:text-5xl font-bold text-indigo leading-[1.08]">
+              A School That Adapts to Every Student
+            </h2>
+            <div className="lg:col-span-6 lg:pt-2 space-y-4 text-lg text-black leading-relaxed">
+              <p>
+                Rather than starting with a fixed set of experiences and figuring out how to meet student
+                needs within them, we start with the student, understand what they need to reach their
+                outcomes, and design their learning journey around those needs.
               </p>
-            </li>
-          ))}
-        </motion.ul>
+              <p className="font-bold">
+                We are no longer asking students to adapt to the school. We are building a school that
+                adapts to them.
+              </p>
+            </div>
+          </div>
 
-        {/* Learning experiences curated with each student, on campus and in the community */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.5 }}
-          className="mb-16"
-        >
-          <p className="text-base md:text-lg text-black/80 leading-relaxed max-w-3xl mb-8">
+          <ul className="grid md:grid-cols-3 gap-10 md:gap-12 mb-20 md:mb-24">
+            {forEachStudent.map((x) => (
+              <li key={x.lead}>
+                <span className="w-16 h-16 rounded-full bg-peach-tint text-indigo flex items-center justify-center mb-5">
+                  <x.Icon className="w-9 h-9" />
+                </span>
+                <h3 className="text-2xl font-bold text-indigo mb-2 leading-snug">{x.lead}</h3>
+                <p className="text-base text-black leading-relaxed">
+                  {x.body.charAt(0).toUpperCase() + x.body.slice(1)}
+                </p>
+              </li>
+            ))}
+          </ul>
+
+          <p className="text-xl md:text-2xl text-black leading-snug max-w-4xl mb-12">
             Many different learning experiences can help young people reach their outcomes: a
             chemistry lab, a math workshop, an internship, a conversation with a mentor, a counseling
             session, a college course, or a season on an athletic team. Any one of them can build more
             than one outcome.
           </p>
           <ModelVisual />
-          <p className="text-base md:text-lg text-black/75 max-w-3xl mx-auto leading-relaxed text-center mt-8">
+          <p className="text-xl md:text-2xl font-bold text-indigo leading-snug text-center max-w-3xl mx-auto mt-12">
             When we define school this way, the walls of our buildings no longer set the boundaries of
             a Summit education. Our entire community becomes a resource for student learning.
           </p>
-        </motion.div>
+        </div>
+      </div>
 
-        {/* A Wednesday morning, a few years from now (Cady's script, slides 10 to 12) */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.5 }}
-          className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/20 p-6 md:p-10"
-        >
-          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-5">A Wednesday Morning in a Summit School</h3>
-          <div className="space-y-4 text-base md:text-lg text-black/80 leading-relaxed max-w-3xl">
+      {/* A Wednesday morning, a few years from now (Cady's script, slides 10 to 12) */}
+      <div className="bg-peach-tint py-20 md:py-28 px-6">
+        <div className="max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 lg:gap-12">
+          <div className="lg:col-span-4">
+            <p className="text-6xl md:text-7xl font-bold text-orange-ink leading-none mb-4">9:00</p>
+            <h3 className="text-3xl font-bold text-indigo leading-tight mb-8">A Wednesday Morning in a Summit School</h3>
+            <div className="w-full max-w-xs h-36" aria-hidden="true">
+              <StudentGroup width={200} height={120} />
+            </div>
+          </div>
+          <div className="lg:col-span-8 space-y-5 text-lg md:text-xl text-black leading-relaxed max-w-[42rem]">
             <p>
               Imagine walking into a Summit school on a Wednesday morning, a few years from now. It&rsquo;s
               9 a.m. Some students are already working. Others are coming in alongside you, and
@@ -142,8 +125,7 @@ export default function NextStep() {
               relationships, a sense of purpose, and the agency to pursue the life they want to lead.
             </p>
           </div>
-        </motion.div>
-
+        </div>
       </div>
     </section>
   )
