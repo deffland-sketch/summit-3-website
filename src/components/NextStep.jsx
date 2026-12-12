@@ -1,15 +1,15 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
+import ModelVisual from './ModelVisual'
 
 /*
  * A School That Adapts to Every Student (nav "How it adapts"), in Cady's words from the
- * Dec 3, 2026 script: start with the student and design the learning journey around their
- * needs; a Wednesday morning in a Summit school a few years from now (slides 10 to 12);
- * then the three resources we organize differently (time, people, technology, as on slide 9
- * and the slide 14 contrasts), how time flexes, and the Sierra "Live now" line. The levers
- * use neutral accents. The learning experiences table (LearningExperiences.jsx) was retired
- * from this page on Dec 3, 2026, when learning experiences curated with each student replaced
- * the eight types. The three "for each student" items follow the Dec 2026 strategy language.
+ * Hub script: start with the student and design the learning journey around their needs;
+ * the three "for each student" items; learning experiences curated with each student on
+ * campus and in the community (ModelVisual, moved here from the retired "Shared Outcomes"
+ * section on Dec 11, 2026); then a Wednesday morning in a Summit school a few years from
+ * now. The resources we organize (time, people, technology) are their own section,
+ * Resources.jsx, placed before this one.
  */
 
 // What a school that adapts to every student means for each student. Not model
@@ -26,38 +26,6 @@ const forEachStudent = [
   {
     lead: 'A pathway they own',
     body: 'with their mentor, every experience connects to their goals and their next step.',
-  },
-]
-
-const levers = [
-  {
-    name: 'Time',
-    body: 'We organize time around students. Students learn together when that’s what they need and on their own when that’s what they need, and the schedule becomes an output of student needs, rather than a constraint those needs must fit inside.',
-  },
-  {
-    name: 'People',
-    body: 'We organize adult expertise around student needs: the specialized expertise and relationships each student needs, drawing on adults throughout our schools and communities. Roles are flexible enough for educators to specialize in certain capacities, so each student works with the right adult at the right time.',
-    link: { href: '/how-it-works/#educators', label: 'How educator roles work' },
-  },
-  {
-    name: 'Technology',
-    body: 'Technology becomes the infrastructure that helps us understand each student’s needs, connect them with the right learning experiences, and create more time for meaningful human-to-human learning. Technology recommends. People decide.',
-    link: { href: '/how-it-works/#technology', label: 'How the technology works' },
-  },
-]
-
-const timescales = [
-  {
-    name: 'Day',
-    body: 'Small adjustments overnight from the day’s evidence: a lesson added, a group reshuffled, a student invited to a workshop her data says she is ready for.',
-  },
-  {
-    name: 'Week',
-    body: 'Each student’s week is built from goal-setting, progress, and which educators and spaces are open. Student and mentor look it over and confirm it.',
-  },
-  {
-    name: 'Year',
-    body: 'Stretches of the year built around one experience, with academic work pausing and resuming around it: an internship, then a math intensive.',
   },
 ]
 
@@ -109,13 +77,34 @@ export default function NextStep() {
           ))}
         </motion.ul>
 
+        {/* Learning experiences curated with each student, on campus and in the community */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
+          transition={{ duration: 0.5 }}
+          className="mb-16"
+        >
+          <p className="text-base md:text-lg text-black/80 leading-relaxed max-w-3xl mb-8">
+            Many different learning experiences can help young people reach their outcomes: a
+            chemistry lab, a math workshop, an internship, a conversation with a mentor, a counseling
+            session, a college course, or a season on an athletic team. Any one of them can build more
+            than one outcome.
+          </p>
+          <ModelVisual />
+          <p className="text-base md:text-lg text-black/75 max-w-3xl mx-auto leading-relaxed text-center mt-8">
+            When we define school this way, the walls of our buildings no longer set the boundaries of
+            a Summit education. Our entire community becomes a resource for student learning.
+          </p>
+        </motion.div>
+
         {/* A Wednesday morning, a few years from now (Cady's script, slides 10 to 12) */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.5 }}
-          className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/20 p-6 md:p-10 mb-16"
+          className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/20 p-6 md:p-10"
         >
           <h3 className="text-xl md:text-2xl font-bold text-indigo mb-5">A Wednesday Morning in a Summit School</h3>
           <div className="space-y-4 text-base md:text-lg text-black/80 leading-relaxed max-w-3xl">
@@ -153,62 +142,6 @@ export default function NextStep() {
               relationships, a sense of purpose, and the agency to pursue the life they want to lead.
             </p>
           </div>
-        </motion.div>
-
-        <h3 className="text-xl md:text-2xl font-bold text-indigo mb-5">How We Organize Our Resources</h3>
-        {/* The three levers */}
-        <motion.ul
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="grid md:grid-cols-3 gap-5 mb-16"
-        >
-          {levers.map((l) => (
-            <li key={l.name} className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/20 p-6 flex flex-col">
-              <h4 className="text-xl font-bold text-indigo mb-2">{l.name}</h4>
-              <p className="text-sm md:text-base text-black/70 leading-relaxed">{l.body}</p>
-              {l.link && (
-                <a
-                  href={l.link.href}
-                  className="mt-auto pt-4 text-sm font-bold text-indigo underline underline-offset-2 hover:text-indigo/80"
-                >
-                  {l.link.label}
-                </a>
-              )}
-            </li>
-          ))}
-        </motion.ul>
-
-        {/* How time flexes */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.5 }}
-        >
-          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-3">
-            Time Flexes by Day, by Week, and Across the Year
-          </h3>
-          <p className="text-base md:text-lg text-black/80 leading-relaxed mb-6 max-w-3xl">
-            Time flexes around each student, so they get different amounts of what they need, when
-            they need it.
-          </p>
-          <ul className="grid md:grid-cols-3 gap-5">
-            {timescales.map((t) => (
-              <li key={t.name} className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/20 p-6">
-                <h4 className="text-lg font-bold text-indigo mb-2">{t.name}</h4>
-                <p className="text-sm md:text-base text-black/70 leading-relaxed">{t.body}</p>
-              </li>
-            ))}
-          </ul>
-          <p className="text-sm md:text-base text-black/75 leading-relaxed mt-5 max-w-3xl">
-            <span className="font-bold text-indigo">Live now:</span> Summit Sierra in Seattle is
-            building and proving the full model, starting with personalized academics.{' '}
-            <a href="#sierra" className="font-bold text-indigo underline underline-offset-2 hover:text-indigo/80">
-              See how below.
-            </a>
-          </p>
         </motion.div>
 
       </div>

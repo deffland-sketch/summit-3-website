@@ -13,8 +13,9 @@ import { HOW_IT_WORKS_HREF } from '../links'
 // links point back to the main page (`/#id`).
 const sections = [
   { id: 'why-change', label: 'Why change' },
-  { id: 'what-students-get', label: 'Foundation' },
-  { id: 'what-we-want', label: 'Our model' },
+  { id: 'what-a-school-is', label: 'What a school is' },
+  { id: 'outcomes', label: 'Outcomes' },
+  { id: 'resources', label: 'Resources' },
   { id: 'next-step', label: 'How it adapts' },
   { id: 'a-week', label: 'A week' },
   { id: 'sierra', label: 'Sierra' },
@@ -46,7 +47,7 @@ export default function Nav({ page = 'home' }) {
           Summit&rsquo;s Next Step
         </a>
 
-        <ul className="hidden lg:flex items-center gap-3 xl:gap-6 text-sm">
+        <ul className="hidden xl:flex items-center gap-5 text-sm">
           {sections.map((l) => (
             <li key={l.id}>
               <a
