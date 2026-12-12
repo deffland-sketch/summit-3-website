@@ -12,7 +12,7 @@ const founders = [
     name: 'Cady Ching',
     role: 'Chief Executive Officer',
     photo: null,
-    bio: 'Leads Summit Public Schools and the work toward its 2030 ambition. Brings deep operating experience across public school networks and a long track record of moving systems toward what students actually need.',
+    bio: 'Leads Summit Public Schools and its next step. Brings deep operating experience across public school networks and a long track record of moving systems toward what students actually need.',
   },
   {
     name: 'Dan Effland',

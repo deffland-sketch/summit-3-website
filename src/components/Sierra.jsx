@@ -1,7 +1,8 @@
 import { LoopIcon } from './Icons'
 
 /*
- * Summit Sierra: the first proof point (Dec 11, 2026 redesign). Copy is from Dan's Nov 2026
+ * Summit Sierra: the first proof point (Dec 11, 2026 redesign; field moved to light blue tint 1,
+ * #b9dce6, so Sierra reads as its own chapter between Amara's week and Why Summit). Copy is from Dan's Nov 2026
  * spec, drawn from the Sierra 11/9 site visit deck. One light blue field; the heading and
  * intro, then the foundation as a band of big numbers; then four rows, each with its
  * heading and short text on the left and one picture on the right: the week in academics
@@ -79,7 +80,7 @@ const measures = [
 
 function Row({ title, intro, children }) {
   return (
-    <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 pt-12 md:pt-14 mt-12 md:mt-14 border-t-2 border-indigo/20">
+    <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 pt-12 md:pt-14 mt-12 md:mt-14 border-t-2 border-indigo/30">
       <div className="lg:col-span-4">
         <h3 className="text-2xl md:text-3xl font-bold text-indigo leading-tight mb-4">{title}</h3>
         <div className="text-lg text-black leading-relaxed space-y-3">{intro}</div>
@@ -91,11 +92,11 @@ function Row({ title, intro, children }) {
 
 export default function Sierra() {
   return (
-    <section className="py-24 md:py-32 px-6 bg-blue-tint" id="sierra" aria-labelledby="sierra-heading">
+    <section className="py-24 md:py-32 px-6 bg-blue-mid" id="sierra" aria-labelledby="sierra-heading">
       <div className="max-w-6xl mx-auto">
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-12">
           <div className="lg:col-span-7">
-            <p className="text-base font-bold text-black/75 mb-3">The first proof point</p>
+            <p className="text-base font-bold text-black mb-3">The first proof point</p>
             <h2 id="sierra-heading" className="text-4xl md:text-5xl font-bold text-indigo leading-[1.08]">
               Summit Sierra: Where We Prove the Model
             </h2>

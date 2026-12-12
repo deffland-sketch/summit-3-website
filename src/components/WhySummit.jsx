@@ -1,5 +1,6 @@
 /*
- * Why Summit (Dec 11, 2026 redesign: Dan found the opening too text-heavy). The prose is
+ * Why Summit (Dec 11, 2026 redesign, second pass: no "By 2030" per Dan; the ambition sits in
+ * its own band, and graduate outcomes with mentoring and Expeditions form one results field). The prose is
  * broken up by the data it rests on: who Summit is as four facts; Summit's chapters as a
  * three-step timeline, each with its numbers (98% and 3,600+ under the first chapter,
  * 100K+ and 400+ schools under the second); graduate outcomes against peer charter
@@ -93,7 +94,7 @@ export default function WhySummit() {
               <h3 className="text-2xl font-bold text-indigo mb-2">{c.name}</h3>
               <p className="text-base md:text-lg text-black leading-relaxed mb-6">{c.body}</p>
               {c.stats.length > 0 && (
-                <ul className="grid grid-cols-2 gap-4 bg-blue-tint rounded-2xl p-5">
+                <ul className="grid grid-cols-2 gap-4 bg-peach-tint rounded-2xl p-5">
                   {c.stats.map((s) => (
                     <li key={s.label}>
                       <p className="text-3xl font-bold text-indigo leading-none">{s.value}</p>
@@ -107,11 +108,10 @@ export default function WhySummit() {
         </ol>
 
         {/* The ambition, with what "prove" means and how we get there */}
-        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 mt-20 md:mt-24 pt-14 border-t-2 border-indigo/20">
+        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 mt-20 md:mt-24 rounded-[2rem] bg-indigo/[0.07] p-7 md:p-12">
           <p className="lg:col-span-6 text-2xl md:text-3xl font-bold text-indigo leading-snug">
-            By 2030, Summit will prove a model where every student gets what they need, when they
-            need it, to attain economic empowerment and lead a fulfilled life in a rapidly changing
-            world.
+            Summit will prove a model where every student gets what they need, when they need it, to
+            attain economic empowerment and lead a fulfilled life in a rapidly changing world.
           </p>
           <div className="lg:col-span-6 space-y-5 text-lg text-black leading-relaxed">
             <p>
@@ -127,63 +127,71 @@ export default function WhySummit() {
           </div>
         </div>
 
-        {/* Graduate outcomes against peers */}
-        <div className="mt-16 md:mt-20 bg-blue-tint rounded-[2rem] p-7 md:p-10">
-          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-7">Where Summit Graduates Are Today</h3>
-          <div className="grid md:grid-cols-2 gap-10">
-            {comparisons.map((c) => (
-              <div key={c.label}>
-                <p className="text-base font-bold text-black mb-3">{c.label}</p>
-                <div className="flex items-end gap-6">
-                  <div>
-                    <p className="text-5xl md:text-6xl font-bold text-indigo leading-none">{c.summit}</p>
-                    <p className="text-sm font-bold text-indigo mt-2">Summit graduates</p>
-                  </div>
-                  <div className="pb-1">
-                    <p className="text-3xl font-bold text-black/60 leading-none">{c.peer}</p>
-                    <p className="text-sm text-black mt-2">Peer charter graduates</p>
-                  </div>
-                </div>
-                <div className="mt-5 space-y-1.5" aria-hidden="true">
-                  <div className="h-3 bg-indigo rounded-full" style={{ width: '100%' }} />
-                  <div className="h-3 bg-black/15 rounded-full" style={{ width: c.width }} />
-                </div>
-              </div>
-            ))}
+        {/* Results today: graduates against peers, then mentoring and Expeditions */}
+        <div className="mt-20 md:mt-24">
+          <div className="grid lg:grid-cols-12 gap-6 lg:gap-12 mb-8">
+            <h3 className="lg:col-span-6 text-3xl md:text-4xl font-bold text-indigo leading-tight">
+              What Summit Students Have Today
+            </h3>
+            <p className="lg:col-span-6 lg:pt-2 text-lg text-black leading-relaxed">
+              The foundation the next step builds on: graduates who outearn their peers, mentors
+              students trust, and real work beyond the walls of the school.
+            </p>
           </div>
-        </div>
-
-        {/* Mentoring and Expeditions today */}
-        <div className="mt-16 md:mt-20">
-          <h3 className="text-2xl md:text-3xl font-bold text-indigo mb-6">Mentoring and Expeditions Today</h3>
-          <div className="grid md:grid-cols-3 gap-5">
-            <div className="rounded-[1.5rem] bg-mint p-6">
-              <p className="text-5xl font-bold text-teal-ink leading-none mb-3">89%</p>
-              <p className="text-base text-black leading-snug">
-                of Summit students trust their mentor, who stays with them from middle school to
-                graduation
-              </p>
+          <div className="rounded-[2rem] bg-mint p-5 md:p-8 space-y-5">
+            <div className="grid md:grid-cols-2 gap-5">
+              {comparisons.map((c) => (
+                <div key={c.label} className="bg-white rounded-[1.5rem] p-6 md:p-7">
+                  <p className="text-base font-bold text-black mb-3">{c.label}</p>
+                  <div className="flex items-end gap-6">
+                    <div>
+                      <p className="text-5xl md:text-6xl font-bold text-indigo leading-none">{c.summit}</p>
+                      <p className="text-sm font-bold text-indigo mt-2">Summit graduates</p>
+                    </div>
+                    <div className="pb-1">
+                      <p className="text-3xl font-bold text-black/60 leading-none">{c.peer}</p>
+                      <p className="text-sm text-black mt-2">Peer charter graduates</p>
+                    </div>
+                  </div>
+                  <div className="mt-5 space-y-1.5" aria-hidden="true">
+                    <div className="h-3 bg-indigo rounded-full" style={{ width: '100%' }} />
+                    <div className="h-3 bg-black/15 rounded-full" style={{ width: c.width }} />
+                  </div>
+                </div>
+              ))}
             </div>
-            <div className="rounded-[1.5rem] bg-peach-tint p-6">
-              <p className="text-5xl font-bold text-orange-ink leading-none mb-3">2,245</p>
-              <p className="text-base text-black leading-snug">
-                personalized Expeditions placements this year in college courses, internships, and
-                industry credentials
-              </p>
-              <ul className="mt-4 pt-4 border-t border-orange/40 space-y-1 text-sm text-black">
-                {placements.map((p) => (
-                  <li key={p} className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-orange shrink-0" aria-hidden="true" />
-                    {p}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="rounded-[1.5rem] bg-peach-tint p-6">
-              <p className="text-5xl font-bold text-orange-ink leading-none mb-3">2 in 3</p>
-              <p className="text-base text-black leading-snug">
-                Summit students name Expeditions as a top influence on their plan after high school
-              </p>
+            <div className="grid md:grid-cols-3 gap-5">
+              <div className="bg-white rounded-[1.5rem] p-6 border-t-4 border-teal">
+                <p className="text-sm font-bold text-teal-ink mb-2">Mentoring</p>
+                <p className="text-5xl font-bold text-teal-ink leading-none mb-3">89%</p>
+                <p className="text-base text-black leading-snug">
+                  of Summit students trust their mentor, who stays with them from middle school to
+                  graduation
+                </p>
+              </div>
+              <div className="bg-white rounded-[1.5rem] p-6 border-t-4 border-orange">
+                <p className="text-sm font-bold text-orange-ink mb-2">Expeditions</p>
+                <p className="text-5xl font-bold text-orange-ink leading-none mb-3">2,245</p>
+                <p className="text-base text-black leading-snug">
+                  personalized placements this year in college courses, internships, and industry
+                  credentials
+                </p>
+                <ul className="mt-4 pt-4 border-t border-orange/40 space-y-1 text-sm text-black">
+                  {placements.map((p) => (
+                    <li key={p} className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-orange shrink-0" aria-hidden="true" />
+                      {p}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="bg-white rounded-[1.5rem] p-6 border-t-4 border-orange">
+                <p className="text-sm font-bold text-orange-ink mb-2">Expeditions</p>
+                <p className="text-5xl font-bold text-orange-ink leading-none mb-3">2 in 3</p>
+                <p className="text-base text-black leading-snug">
+                  Summit students name Expeditions as a top influence on their plan after high school
+                </p>
+              </div>
             </div>
           </div>
           <p className="text-sm text-black/75 mt-4">
@@ -215,7 +223,7 @@ export default function WhySummit() {
         </div>
 
         {/* Track record and the proof point the field needs */}
-        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 mt-16 md:mt-20 bg-indigo/[0.06] rounded-[2rem] p-7 md:p-10">
+        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 mt-16 md:mt-20 bg-peach-tint rounded-[2rem] p-7 md:p-12">
           <div className="lg:col-span-5">
             <h3 className="text-2xl md:text-3xl font-bold text-indigo leading-tight mb-4">The Proof Point the Field Needs</h3>
             <p className="text-lg text-black leading-relaxed">
