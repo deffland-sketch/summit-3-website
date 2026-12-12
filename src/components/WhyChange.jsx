@@ -2,8 +2,10 @@ import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
 
 /*
- * Why Change: the concern, and the time argument that frames the whole site.
- * Language follows the 2030 Strategy Source of Truth and the Sierra deck (Oct 2026).
+ * Why Change: the concern, and the time argument that frames the whole site, then
+ * what our community told us in the fall 2025 focus groups (moved here from the retired
+ * foundation section on Dec 11, 2026). Language follows the 2030 Strategy Source of Truth
+ * and the Sierra deck (Oct 2026). Never cite focus group participant counts.
  */
 
 const constraints = [
@@ -22,6 +24,18 @@ const constraints = [
     body: 'Teaching, grading, reviewing data, planning, and mentoring, all held by one role, with school leaders stretched thin too.',
     top: 'border-t-black/15',
   },
+]
+
+// What the fall 2025 focus groups asked us to keep and build (source of truth deck, slide 6).
+const keep = [
+  'Great educators',
+  'Deep mentoring and relationships',
+  'College-ready academic expectations',
+  'Real-world, career-connected learning',
+]
+const build = [
+  'More flexibility in how and when learning happens',
+  'AI literacy for the world students are entering',
 ]
 
 export default function WhyChange() {
@@ -76,12 +90,47 @@ export default function WhyChange() {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.1 }}
-          className="bg-white rounded-xl p-5 md:p-6 flex flex-col md:flex-row md:items-center gap-3 md:gap-6"
+          className="bg-white rounded-xl p-5 md:p-6 flex flex-col md:flex-row md:items-center gap-3 md:gap-6 mb-16"
         >
           <p className="text-3xl md:text-4xl font-bold text-indigo shrink-0">Fewer than 30%</p>
           <p className="text-sm md:text-base text-black/70 leading-relaxed">
             of high schoolers feel very prepared for life after graduation.
             <span className="block text-xs text-black/60 mt-1">Gallup, Walton Family Foundation, and JFF, 2025</span>
+          </p>
+        </motion.div>
+        {/* What our community told us */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
+          transition={{ duration: 0.5 }}
+        >
+          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-2">What Our Community Told Us</h3>
+          <p className="text-base text-black/75 leading-relaxed mb-5 max-w-3xl">
+            Fall 2025 focus groups with students, caregivers and educators across every Summit
+            community asked us to keep what works and build what students need next.
+          </p>
+          <div className="grid md:grid-cols-2 gap-5">
+            {[
+              { label: 'Keep', items: keep },
+              { label: 'Build', items: build },
+            ].map((col) => (
+              <div key={col.label} className="bg-white rounded-xl border border-black/8 border-t-4 border-t-black/15 p-6">
+                <h4 className="font-bold text-indigo mb-3">{col.label}</h4>
+                <ul className="space-y-2">
+                  {col.items.map((k) => (
+                    <li key={k} className="flex gap-2 text-sm md:text-base text-black/75">
+                      <span className="text-black/50 font-bold" aria-hidden="true">•</span>
+                      {k}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <p className="text-base text-black/75 leading-relaxed mt-5 max-w-3xl">
+            These signals match what families across the country are asking for, and what employers
+            now expect from graduates. They co-developed and affirmed the next step.
           </p>
         </motion.div>
       </div>

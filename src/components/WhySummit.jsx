@@ -1,6 +1,22 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
 
+/*
+ * Why Summit. The "Mentoring and Expeditions Today" proof points (89%, 2,245, 2 in 3)
+ * moved here from the retired foundation section on Dec 11, 2026; numbers come from the
+ * Strategy and 3-Year Priorities source of truth deck and verified Expeditions roster
+ * data. Teal and orange mark mentoring and career-connected learning, as everywhere on
+ * the site.
+ */
+
+// Expeditions placements this year, from 2026-27 verified roster data.
+const placements = [
+  '404 college course enrollments',
+  '369 internships and placements',
+  '203 industry credentials',
+  '113 students in the new healthcare program',
+]
+
 export default function WhySummit() {
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: '-100px' })
@@ -161,6 +177,51 @@ export default function WhySummit() {
             <p className="text-xs text-black/55 mt-1">2026</p>
           </motion.div>
         </div>
+
+        {/* Mentoring and Expeditions today */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
+          transition={{ duration: 0.5 }}
+          className="mb-14"
+        >
+          <h3 className="text-xl md:text-2xl font-bold text-indigo mb-5 text-center">Mentoring and Expeditions Today</h3>
+          <div className="grid md:grid-cols-3 gap-5">
+            <div className="rounded-xl bg-teal/[0.08] p-5">
+              <p className="text-4xl font-bold text-teal-ink mb-1">89%</p>
+              <p className="text-sm md:text-base text-black/75 leading-snug">
+                of Summit students trust their mentor, who stays with them from middle school to
+                graduation
+              </p>
+            </div>
+            <div className="rounded-xl bg-orange/10 p-5">
+              <p className="text-4xl font-bold text-orange-ink mb-1">2,245</p>
+              <p className="text-sm md:text-base text-black/75 leading-snug">
+                personalized Expeditions placements this year in college courses, internships, and
+                industry credentials
+              </p>
+              <ul className="mt-3 pt-3 border-t border-orange/30 space-y-1 text-xs text-black/70">
+                {placements.map((p) => (
+                  <li key={p} className="flex items-center gap-1.5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-orange shrink-0" aria-hidden="true" />
+                    {p}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="rounded-xl bg-orange/10 p-5">
+              <p className="text-4xl font-bold text-orange-ink mb-1">2 in 3</p>
+              <p className="text-sm md:text-base text-black/75 leading-snug">
+                Summit students name Expeditions as a top influence on their plan after high school
+              </p>
+            </div>
+          </div>
+          <p className="text-xs text-black/60 mt-4">
+            Sources: verified Expeditions roster data, 2026&ndash;27 school year; Summit spring student
+            surveys, 2024&ndash;25 and 2025&ndash;26 school years.
+          </p>
+        </motion.div>
 
         {/* Framing */}
         <motion.div

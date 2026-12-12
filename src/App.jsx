@@ -2,10 +2,10 @@ import { MotionConfig } from 'framer-motion'
 import Nav from './components/Nav'
 import Hero from './components/Hero'
 import WhyChange from './components/WhyChange'
-import WhatWeWant from './components/WhatWeWant'
-import WhatStudentsGet from './components/WhatStudentsGet'
+import SchoolIs from './components/SchoolIs'
+import Outcomes from './components/Outcomes'
+import Resources from './components/Resources'
 import NextStep from './components/NextStep'
-import Motivation from './components/Motivation'
 import AWeek from './components/AWeek'
 import Sierra from './components/Sierra'
 import WhySummit from './components/WhySummit'
@@ -36,10 +36,10 @@ function App() {
           <main id="main">
             <Hero />
             <WhyChange />
-            <WhatStudentsGet />
-            <WhatWeWant />
+            <SchoolIs />
+            <Outcomes />
+            <Resources />
             <NextStep />
-            <Motivation />
             <AWeek />
             <Sierra />
             <WhySummit />

@@ -6,8 +6,8 @@ import { Fragment, useRef } from 'react'
  * matching the Strategy and 3-Year Priorities source of truth deck (Nov 2026).
  * Getting started: mentoring and career-connected learning build purpose, a
  * personalized academic core builds relevance, and motivation follows. Keeping going:
- * the three needs from self-determination theory (Ryan and Deci). Placed above
- * Amara's week. Stats: Transcend, Conversations with Kids (2022); Summit SY26 student
+ * the three needs from self-determination theory (Ryan and Deci). On the How It Works
+ * page since Dec 11, 2026 (formerly on the main page above Amara's week). Stats: Transcend, Conversations with Kids (2022); Summit SY26 student
  * survey.
  */
 
