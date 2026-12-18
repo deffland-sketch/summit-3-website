@@ -20,19 +20,19 @@ const steps = [
   },
   {
     title: 'Relevance',
-    builtBy: 'Built by personalized academics',
-    body: 'Personalized academics put academic work next to the experiences that give it meaning. A student headed into a clinical internship gets the biology she needs before she goes, and one back from a design internship gets the geometry it called for.',
+    builtBy: 'Built by personalized learning',
+    body: 'Personalized learning puts each subject next to the experiences that give it meaning. A student headed into a clinical internship gets the biology she needs before she goes, and one back from a design internship gets the geometry it called for.',
   },
   {
     title: 'Motivation',
     builtBy: 'What follows',
-    body: 'Students take on hard academic work because it moves them toward something that is theirs, and they keep at it when it gets hard.',
+    body: 'Students take on hard work because it moves them toward something that is theirs, and they keep at it when it gets hard.',
   },
 ]
 
 // The three needs that keep motivation going (self-determination theory).
 const needs = [
-  { title: 'Relatedness and Strong Relationships', body: 'Known by a mentor who stays with them.' },
+  { title: 'Relatedness and Strong Relationships', body: 'Known by their mentor.' },
   { title: 'Competence and Mastery', body: 'Working at the right level, and seeing their progress.' },
   {
     title: 'Guided Autonomy and Self-Directed Learning',
@@ -67,7 +67,7 @@ export default function Motivation() {
             career-connected learning.
           </p>
           <p className="text-lg text-black leading-relaxed">
-            Flexible time carries that purpose into academics, so a student&rsquo;s math,
+            A flexible schedule carries that purpose into every subject, so a student&rsquo;s math,
             science, reading and writing connect to the pathway they are building. Our focus now is
             competence: making sure every student builds the skills to direct their own learning.
           </p>

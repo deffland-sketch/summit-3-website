@@ -112,7 +112,7 @@ export default function Educators() {
 
         <div className="grid md:grid-cols-2 gap-5">
           <div className="bg-black/[0.03] rounded-xl p-6">
-            <h3 className="font-bold text-indigo mb-3">AI Handles</h3>
+            <h3 className="font-bold text-indigo mb-3">Technology Handles</h3>
             <ul className="space-y-2 text-sm md:text-base text-black">
               {aiHandles.map((x) => (
                 <li key={x} className="flex gap-2">

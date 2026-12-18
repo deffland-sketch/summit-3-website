@@ -57,7 +57,7 @@ const timeSlots = [
       'Mithun Architecture: 4 students in week one of a two-week design internship',
       'Children\'s Hospital: 4 students in a clinical internship',
     ],
-    note: 'The home base fills with small groups. Six content experts each teach a lesson to the five students ready for it this week. Nobody sits through a lesson they\'ve already mastered. Fifty students work in the practice commons with AI tutors and skills clinics while the learning strategies coaches help with planning, persistence, and attention. The projects facilitators run peer critique in the seminar rooms, and mentors coach research projects and prototype builds in the studios.',
+    note: 'The home base fills with small groups. Six content experts each teach a lesson to the five students ready for it this week. Nobody sits through a lesson they\'ve already mastered. Fifty students work in the practice commons with practice tools and skills clinics while the learning strategies coaches help with planning, persistence, and attention. The projects facilitators run peer critique in the seminar rooms, and mentors coach research projects and prototype builds in the studios.',
   },
   {
     time: '10:30 am',
@@ -85,7 +85,7 @@ const timeSlots = [
       'Mithun Architecture: 4 students (continued)',
       'Pacific Science Center: 3 students assisting with exhibit prototyping',
     ],
-    note: 'Content experts shift to writing conferences and feedback. AI has already scored this morning\'s drafts against Summit\'s rubrics and exemplars; educators review those scores, add feedback of their own, and override when they disagree. Mentors hold pathway check-ins in the mentor nooks.',
+    note: 'Content experts shift to writing conferences and feedback. Technology has already lined up this morning\'s drafts against Summit\'s rubrics and exemplars; educators score them and add feedback of their own. Mentors hold pathway check-ins in the mentor nooks.',
   },
   {
     time: '12:30 pm',
@@ -233,7 +233,7 @@ function SpaceBreakdown({ spaces }) {
   const pct = Math.round((total / 14) * 100)
   const rows = [
     { label: 'Small-group rooms', count: spaces.smallGroup, of: 6, element: 'academic', desc: 'lessons for the five students ready this week, writing conferences, demos' },
-    { label: 'Practice commons', count: spaces.commons, of: 2, element: 'academic', desc: 'AI tutors, skills clinics, community launch, lunch' },
+    { label: 'Practice commons', count: spaces.commons, of: 2, element: 'academic', desc: 'practice tools, skills clinics, community launch, lunch' },
     { label: 'Seminar rooms', count: spaces.seminar, of: 2, element: 'academic', desc: 'peer critique, Socratic seminar, reading circles' },
     { label: 'Project studios', count: spaces.studio, of: 2, element: 'ccl', desc: 'research projects, prototype builds, exhibition prep' },
     { label: 'Mentor nooks', count: spaces.nook, of: 2, element: 'mentoring', desc: 'pathway check-ins and goal-setting' },

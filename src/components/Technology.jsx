@@ -15,7 +15,7 @@ const layers = [
   },
   {
     name: 'Connected Tools',
-    body: 'A long-term pathway planning tool, AI-powered curricular tools for precision practice, a scheduling tool, and the college and partner systems that handle credits and placements.',
+    body: 'A long-term pathway planning tool, curricular tools for precision practice, a scheduling tool, and the college and partner systems that handle credits and placements.',
   },
   {
     name: 'Intelligence Layer',
@@ -84,8 +84,8 @@ export default function Technology() {
           <div className="bg-white rounded-xl border border-black/8 p-6">
             <h3 className="text-lg font-bold text-indigo mb-2">How Learning Is Verified</h3>
             <p className="text-base text-black leading-relaxed">
-              AI evaluates student work against Summit&rsquo;s rubrics and exemplars, and educators
-              review it, add their own feedback, and override when needed. The diploma comes when every
+              Technology lines up student work against Summit&rsquo;s rubrics and exemplars, and
+              educators score it and add their own feedback. The diploma comes when every
               required competency is validated, on each student&rsquo;s own timeline.
             </p>
           </div>
@@ -93,8 +93,8 @@ export default function Technology() {
 
         <p className="text-base text-black leading-relaxed mt-6 max-w-3xl">
           <span className="font-bold text-indigo">Live now:</span> adaptive practice tools, a
-          student-facing scheduling tool co-built with a partner, an AI-enabled career exploration
-          platform, and an AI literacy program across schools.
+          student-facing scheduling tool co-built with a partner, a career exploration platform, and
+          a technology literacy program across schools.
         </p>
 
         <motion.p
@@ -104,7 +104,7 @@ export default function Technology() {
           transition={{ delay: 0.2 }}
           className="text-lg md:text-xl font-bold text-indigo leading-snug mt-12 max-w-3xl"
         >
-          Every Summit school is moving toward flexible time at the pace its size allows.
+          Every Summit school is aligning its model at a pace informed by the conditions at each school.
         </motion.p>
       </div>
     </section>
