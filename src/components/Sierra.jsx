@@ -35,7 +35,7 @@ const progression = [
 
 const foundation = [
   {
-    label: 'Academics',
+    label: 'Learning',
     stat: '+10 points',
     body: 'in students meeting the English language arts standard, from the 2024–25 to the 2025–26 school year. Math proficiency also rose by 4%.',
   },
@@ -53,7 +53,7 @@ const foundation = [
 
 const loop = [
   { step: 'Listen', desc: 'Compare what we built with what students experience' },
-  { step: 'Adjust', desc: 'Redesign with teachers and students' },
+  { step: 'Adjust', desc: 'Change course with teachers and students' },
   { step: 'Check again', desc: null },
 ]
 
@@ -66,12 +66,12 @@ const examples = [
   {
     title: 'Student-directed learning',
     heard: 'Students valued independent work and asked for predictable time with teachers and peers.',
-    changed: 'Afternoon focus blocks became targeted skill and academic workshops, guided practice with teachers, and academic extension workshops.',
+    changed: 'Afternoon focus blocks became targeted skill workshops, guided practice with teachers, and extension workshops.',
   },
 ]
 
 const measures = [
-  { label: 'Academic growth', body: 'Growth on MAP Growth assessments for students who start below grade level' },
+  { label: 'Learning growth', body: 'Growth on MAP Growth assessments for students who start below grade level' },
   { label: 'Belonging', body: 'Students feel they belong and can name a trusted adult' },
   { label: 'Ownership', body: 'Students identify what they need and choose the right support' },
   { label: 'Teacher time', body: 'More of teachers’ time goes to high-impact work' },
@@ -129,16 +129,16 @@ export default function Sierra() {
         </div>
 
         <Row
-          title="Starting With Three Learning Experiences in Academics"
+          title="Starting With Three Learning Experiences"
           intro={
             <p>
-              Sierra is starting with three in academics: direct instruction, practice and feedback,
+              Sierra is starting with three learning experiences: direct instruction, practice and feedback,
               and discussion and dialogue. Every student gets all three. What flexes is how much of each.
             </p>
           }
         >
           <figure className="bg-white rounded-[1.5rem] p-6 md:p-8">
-            <figcaption className="text-base font-bold text-black mb-4">Illustrative: one week in academics</figcaption>
+            <figcaption className="text-base font-bold text-black mb-4">Illustrative: one week of learning</figcaption>
             <ul className="flex flex-wrap gap-x-5 gap-y-1 mb-5" aria-label="Legend">
               {types.map((t) => (
                 <li key={t.key} className="flex items-center gap-2 text-sm text-black">
@@ -217,7 +217,7 @@ export default function Sierra() {
               </p>
             </div>
             <ul className="flex mt-5 gap-4 text-xs text-black" aria-hidden="true">
-              <li className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-indigo" />Academics</li>
+              <li className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-indigo" />Classes and workshops</li>
               <li className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-teal" />Mentoring</li>
             </ul>
           </figure>

@@ -21,7 +21,7 @@ const outcomes = [
     title: 'Skills',
     Icon: TalkIcon,
     subtitle: 'The transferable capacities that make knowledge usable.',
-    body: 'Communication, collaboration, problem-solving, and critical thinking. Digital and AI fluency: working with the tools that increasingly shape every field and every life.',
+    body: 'Communication, collaboration, problem-solving, and critical thinking. Digital and technology fluency: working with the tools that increasingly shape every field and every life.',
   },
   {
     title: 'Habits',

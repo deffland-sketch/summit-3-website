@@ -84,7 +84,7 @@ export default function Close() {
           transition={{ duration: 0.7, delay: 0.1 }}
           className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-8 leading-[1.1]"
         >
-          Every student known deeply, challenged academically, and prepared for what comes next.
+          Every student known, challenged, and prepared for what comes next.
         </motion.h2>
 
         <motion.div
@@ -100,7 +100,7 @@ export default function Close() {
           </p>
           <p className="border-l-4 border-orange pl-5">
             Every Summit school already builds on twenty years of mentoring, career-connected
-            learning, and college-ready academics. Building a school that adapts to every student,
+            learning, and high expectations for every student. Building a school that adapts to every student,
             with our whole community as a resource for learning, is the next step, and it takes investment.
             Proving the model at Sierra, and building the talent system and infrastructure to bring
             it to every school, takes partners willing to invest in it.

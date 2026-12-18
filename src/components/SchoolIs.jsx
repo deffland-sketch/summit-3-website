@@ -90,8 +90,8 @@ export default function SchoolIs() {
 
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 mt-16 md:mt-20 items-end">
           <p className="lg:col-span-6 text-2xl md:text-3xl font-bold leading-snug text-white">
-            Our outcomes stay constant. What we redesign is how each student reaches them, by
-            organizing our resources around the young people we serve.
+            Our outcomes stay constant. We align how each student reaches them by organizing our
+            resources around the young people we serve.
           </p>
           <div className="lg:col-span-6 grid grid-cols-2 gap-8">
             <div>

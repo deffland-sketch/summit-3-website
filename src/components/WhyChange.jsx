@@ -30,7 +30,7 @@ const keep = [
 ]
 const build = [
   'More flexibility in how and when learning happens',
-  'AI literacy for the world students are entering',
+  'Technology literacy for the world students are entering',
 ]
 
 export default function WhyChange() {

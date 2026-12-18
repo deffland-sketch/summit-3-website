@@ -76,7 +76,7 @@ const week = [
     day: 'Fri',
     blocks: [
       { time: '8:30', label: 'Community launch', type: 'mentoring' },
-      { time: '9:15', label: 'AI tutor: revision', type: 'academic' },
+      { time: '9:15', label: 'Revision with feedback', type: 'academic' },
       { time: '10:30', label: 'Exhibition prep', type: 'ccl' },
       { time: '12:30', label: 'Lunch', type: 'lunch' },
       { time: '1:00', label: 'Exhibition of learning', type: 'ccl' },
@@ -212,8 +212,9 @@ export default function AWeek() {
                   showed the change that morning.
                 </p>
                 <p className="text-sm md:text-base text-black leading-relaxed border-l-4 border-orange pl-4">
-                  <span className="font-bold text-black">Thursday, 11:30.</span> AI scored her essay
-                  against the writing rubric, her content expert agreed, and the assessment was booked.
+                  <span className="font-bold text-black">Thursday, 11:30.</span> Her content expert scored
+                  her essay against the writing rubric, with technology lining up the evidence, and
+                  booked the assessment.
                 </p>
               </div>
             </>

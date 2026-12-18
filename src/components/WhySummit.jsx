@@ -17,7 +17,7 @@ const placements = [
   '404 college course enrollments',
   '369 internships and placements',
   '203 industry credentials',
-  '113 students in the new healthcare program',
+  '113 students in the new healthcare pathway',
 ]
 
 const facts = [
@@ -110,8 +110,8 @@ export default function WhySummit() {
         {/* The ambition, with what "prove" means and how we get there */}
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 mt-20 md:mt-24 rounded-[2rem] bg-indigo/[0.07] p-7 md:p-12">
           <p className="lg:col-span-6 text-2xl md:text-3xl font-bold text-indigo leading-snug">
-            Summit will prove a model where every student gets what they need, when they need it, to
-            attain economic empowerment and lead a fulfilled life in a rapidly changing world.
+            To achieve our mission and vision in the world as it is now, Summit Public Schools will
+            prove a model where every student gets what they need, when they need it.
           </p>
           <div className="lg:col-span-6 space-y-5 text-lg text-black leading-relaxed">
             <p>
@@ -119,10 +119,9 @@ export default function WhySummit() {
               build, operate in public schools, measure, and share with the field.
             </p>
             <p>
-              <span className="font-bold">How we get there:</span> Summit Sierra proves the full model,
-              every other Summit school begins using flexible groupings and flexible time to accelerate
-              learning, and as an organization we build one coherent talent system and the
-              infrastructure for the AI era to bring the model to every school.
+              We get there by aligning our school
+              model at a pace informed by the conditions at each school and building the talent systems
+              and technology infrastructure necessary to deliver on its promise for every student.
             </p>
           </div>
         </div>
@@ -165,8 +164,7 @@ export default function WhySummit() {
                 <p className="text-sm font-bold text-teal-ink mb-2">Mentoring</p>
                 <p className="text-5xl font-bold text-teal-ink leading-none mb-3">89%</p>
                 <p className="text-base text-black leading-snug">
-                  of Summit students trust their mentor, who stays with them from middle school to
-                  graduation
+                  of Summit students trust their mentor, who knows them
                 </p>
               </div>
               <div className="bg-white rounded-[1.5rem] p-6 border-t-4 border-orange">
@@ -206,8 +204,8 @@ export default function WhySummit() {
             <h3 className="text-2xl font-bold text-indigo mb-3">Why Now</h3>
             <p className="text-lg text-black leading-relaxed">
               The moment is right. The demand for this kind of school has never been clearer, and for
-              the first time, AI makes it possible to handle the complexity of flexible time for every
-              student at the scale of a real public system.
+              the first time, technology makes it possible to handle the complexity of a schedule built
+              around every student at the scale of a real public system.
             </p>
           </div>
           <div>

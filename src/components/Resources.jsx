@@ -42,7 +42,7 @@ const timescales = [
   },
   {
     name: 'Year',
-    body: 'Stretches of the year built around one experience, with academic work pausing and resuming around it: an internship, then a math intensive.',
+    body: 'Stretches of the year built around one experience, with other learning pausing and resuming around it: an internship, then a math intensive.',
   },
 ]
 
@@ -156,7 +156,7 @@ export default function Resources() {
           </ul>
           <p className="text-base text-black leading-relaxed mt-10 pt-6 border-t border-black/10">
             <span className="font-bold text-indigo">Live now:</span> Summit Sierra in Seattle is
-            building and proving the full model, starting with personalized academics.{' '}
+            building and proving the full model, starting with personalized learning.{' '}
             <a href="#sierra" className="font-bold text-indigo underline underline-offset-4 decoration-2 decoration-orange hover:text-indigo/80">
               See how below
             </a>

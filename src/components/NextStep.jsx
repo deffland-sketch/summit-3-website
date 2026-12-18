@@ -121,7 +121,7 @@ export default function NextStep() {
             <p>
               Now imagine a young person experiencing this for years. They learn that struggling
               doesn&rsquo;t mean they aren&rsquo;t capable, that their interests matter, and that they
-              have something meaningful to contribute. They graduate with academic mastery, meaningful
+              have something meaningful to contribute. They graduate with deep knowledge and skills, meaningful
               relationships, a sense of purpose, and the agency to pursue the life they want to lead.
             </p>
           </div>

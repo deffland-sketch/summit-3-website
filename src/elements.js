@@ -15,7 +15,7 @@ import { brand, ink } from './palette'
 export const ELEMENTS = {
   academic: {
     key: 'academic',
-    label: 'Academics',
+    label: 'Classes and workshops',
     color: brand.indigo,
     ink: ink.indigo,
     onFill: '#ffffff',
