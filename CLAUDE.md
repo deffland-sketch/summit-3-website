@@ -95,7 +95,7 @@ hypothetical examples), **Educators** (`#educators`, four capacities and partner
 educators grouped by element, AI handles / adults do more of, "Live now"), **Technology**
 (`#technology`, four-layer stack, safety, verification, "Live now"), **Motivation**
 (`#purpose-to-motivation`, mint, moved from the main page Dec 11, 2026), **LearningScience**
-(`#learning-science`, a note per learning experience plus the research citation).
+**ExperienceTypes** (`#experience-types`, mint, branch `experience-types-taxonomy` only, held until Cady asks: the eight types of learning experience from the Nov 13 site, neutral cards each tagged with the parts of the model it shows up in; the one approved use of "eight"), (`#learning-science`, a note per learning experience plus the research citation).
 
 Never describe forms of flexible time by school type or group schools on the site. Sierra is
 named as the first proof point (its own section and the NextStep "Live now" line); other schools
