@@ -43,7 +43,7 @@ export default function HowItWorks() {
                       ['#educators', 'Educators'],
                       ['#technology', 'Technology'],
                       ['#purpose-to-motivation', 'Motivation'],
-                      ['#experience-types', 'Types of learning experience'],
+                      ['#experience-types', 'Types of learning experiences'],
                       ['#learning-science', 'Learning science'],
                     ].map(([href, label]) => (
                       <li key={href}>
