@@ -4,6 +4,7 @@ import WholeSchool from './components/WholeSchool'
 import Educators from './components/Educators'
 import Technology from './components/Technology'
 import Motivation from './components/Motivation'
+import ExperienceTypes from './components/ExperienceTypes'
 import LearningScience from './components/LearningScience'
 import SiteFooter from './components/SiteFooter'
 
@@ -42,6 +43,7 @@ export default function HowItWorks() {
                       ['#educators', 'Educators'],
                       ['#technology', 'Technology'],
                       ['#purpose-to-motivation', 'Motivation'],
+                      ['#experience-types', 'Types of learning experiences'],
                       ['#learning-science', 'Learning science'],
                     ].map(([href, label]) => (
                       <li key={href}>
@@ -62,6 +64,7 @@ export default function HowItWorks() {
             <Educators />
             <Technology />
             <Motivation />
+            <ExperienceTypes />
             <LearningScience />
           </main>
           <SiteFooter page="how" />
